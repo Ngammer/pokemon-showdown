@@ -2937,7 +2937,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	happyhour: {
 		name: "Happy Hour",
-		shortDesc: "if you hace maxhp for 3 turns, all stats are increased.",
+		desc: "After 3 turns, if the active Pokemon is at maximum HP, raises all its stats by 1 stage.",
+		shortDesc: "After 3 turns, +1 all stats if at max HP.",
 
 		activate: "  Everyone is caught up in the happy atmosphere!",
 	},
@@ -3214,8 +3215,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	holdhands: {
 		name: "Hold Hands",
-		desc: "if you receive a hit when switching. this move increases all stats.",
-		shortDesc: "receive a hit when switching. this move increases all stats.",
+		desc: "User switches out. If the replacement Pokemon is hit by an attack upon entering, all of its stats are raised by 1 stage. Has +1 priority.",
+		shortDesc: "+1 prio switch; replacement hit boosts all.",
 	},
 	honeclaws: {
 		name: "Hone Claws",
@@ -3250,8 +3251,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	howl: {
 		name: "Howl",
-		desc: "Raises the user's and ally's Atk by 1. Heals 25% max HP.",
-		shortDesc: "Raises the user's and ally's Atk by 1. Heals 25% max HP.",
+		desc: "Raises the user's Attack by 1 stage. Restores 25% of the user's maximum HP.",
+		shortDesc: "Heals user 25% max HP; +1 Attack.",
 		gen7: {
 			desc: "Raises the user's Attack by 1 stage.",
 			shortDesc: "Raises the user's Attack by 1.",
@@ -3353,8 +3354,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	iceburn: {
 		name: "Ice Burn",
-		desc: "Has a 100% chance to lower the target's Special Attack by 1 stage. Has 30% chance to burn the target.",
-		shortDesc: "Lower the target's Spa by 1. 30% chance to burn the target.",
+		desc: "Lowers the user's Special Attack by 1 stage. Has a 30% chance to burn the target.",
+		shortDesc: "-1 user SpA; 30% burn chance.",
 
 		prepare: "  [POKEMON] became cloaked in freezing air!",
 	},
@@ -3489,8 +3490,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	instruct: {
 		name: "Instruct",
-		desc: "The target immediately uses its last used move. Fails if the target has not made a move, if the move has 0 PP, if the target is preparing to use Beak Blast, Focus Punch, or Shell Trap, or if the move is Assist, Beak Blast, Belch, Bide, Blazing Torque, Celebrate, Chatter, Combat Torque, Copycat, Dynamax Cannon, Focus Punch, Hold Hands, Ice Ball, Instruct, King's Shield, Magical Torque, Me First, Metronome, Mimic, Mirror Move, Nature Power, Noxious Torque, Obstruct, Outrage, Petal Dance, Rollout, Shell Trap, Sketch, Sleep Talk, Struggle, Thrash, Transform, Uproar, Wicked Torque, any two-turn move, or any recharge move.",
-		shortDesc: "The target immediately uses its last used move.",
+		desc: "Forces the target to repeat its last move. Restores 25% of the target's maximum HP.",
+		shortDesc: "Target repeats last move; heals target 25%.",
 		gen8: {
 			desc: "The target immediately uses its last used move. Fails if the target has not made a move, if the move has 0 PP, if the target is Dynamaxed, if the target is preparing to use Beak Blast, Focus Punch, or Shell Trap, or if the move is Assist, Beak Blast, Belch, Bide, Celebrate, Chatter, Copycat, Dynamax Cannon, Focus Punch, Hold Hands, Ice Ball, Instruct, King's Shield, Me First, Metronome, Mimic, Mirror Move, Nature Power, Obstruct, Outrage, Petal Dance, Rollout, Shell Trap, Sketch, Sleep Talk, Struggle, Thrash, Transform, Uproar, any two-turn move, any recharge move, or any Max or G-Max Move.",
 		},
@@ -3502,8 +3503,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	iondeluge: {
 		name: "Ion Deluge",
-		desc: "Does 12.5% damage to pokémon other than electric or ground types",
-		shortDesc: "Set Ion Deluge trap.",
+		desc: "Sets up a hazard on the opposing side of the field, damaging each opposing Pokemon that switches in. Fails if the effect is already active on the opposing side. Foes lose 1/32, 1/16, 1/8, 1/4, or 1/2 of their maximum HP, rounded down, based on their weakness to the Electric type; 0.25x, 0.5x, neutral, 2x, or 4x, respectively. Removed if an Electric-type Pokemon enters the field, or if any Pokemon uses Tidy Up, or if any opposing Pokemon uses Mortal Spin, Rapid Spin, or Defog successfully, or is hit by Defog.",
+		shortDesc: "Sets Electric hazard; removed by Electric types.",
 
 		activate: "  A deluge of ions showers the battlefield!",
 	},
@@ -3738,8 +3739,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	lifedew: {
 		name: "Life Dew",
-		desc: "Each Pokemon on the user's side restores 1/2 of its maximum HP, rounded half up.",
-		shortDesc: "Heals the user and its allies by 1/2 their max HP.",
+		desc: "The user recovers 50% of its maximum HP. In Double Battles, restores 33% of maximum HP to each Pokemon on the user's side instead.",
+		shortDesc: "Heals user 50%; heals allies 33% in Doubles.",
 	},
 	lightofruin: {
 		name: "Light of Ruin",
@@ -3784,8 +3785,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	lockon: {
 		name: "Lock-On",
-		desc: "Until the end of the next turn, the target cannot avoid the user's moves, even if the target is in the middle of a two-turn move. The effect ends if either the user or the target leaves the field. Fails if this effect is active for the user and its power will increase x1.5",
-		shortDesc: "User's next move will not miss and its power will increase x1.5",
+		desc: "The user's next move cannot miss and has its power increased by 50%.",
+		shortDesc: "User's next move never misses and deals 1.5x damage.",
 		gen4: {
 			desc: "Until the end of the next turn, the target cannot avoid the user's moves, even if the target is in the middle of a two-turn move. When this effect is started against the target, this and Mind Reader's effects end for every other Pokemon against that target. If the target leaves the field using Baton Pass, the replacement remains under this effect. If the user leaves the field using Baton Pass, this effect is restarted against the same target for the replacement. The effect ends if either the user or the target leaves the field.",
 		},
@@ -3848,8 +3849,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	lunge: {
 		name: "Lunge",
-		desc: "Has a 100% chance to lower the target's Attack by 1 stage.",
-		shortDesc: "100% chance to lower the target's Attack by 1.",
+		desc: "The power of this move depends on the user's weight, to a maximum of 300.",
+		shortDesc: "More power heavier user; max 300 power.",
 	},
 	lusterpurge: {
 		name: "Luster Purge",
@@ -3863,8 +3864,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	magicalleaf: {
 		name: "Magical Leaf",
-		desc: "Lowers the target's Special Attack by 1 stage.",
-		shortDesc: "Lowers the target's Spa by 1.",
+		desc: "This move's type effectiveness against Poison and Fight is changed to be super effective no matter what this move's type is.",
+		shortDesc: "Super effective on Poison and Fight.",
 	},
 	magicaltorque: {
 		name: "Magical Torque",
@@ -3982,8 +3983,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	matblock: {
 		name: "Mat Block",
-		desc: "The user and its party members are protected from damaging attacks made by other Pokemon, including allies, during this turn. Fails unless it is the user's first turn on the field, if the user moves last this turn, or if this move is already in effect for the user's side. Reflects 25% of damage",
-		shortDesc: "Protects allies from damaging attacks. Turn 1 only. Reflects damage",
+		desc: "Protects the user and its allies from attacks. Reflects 25% of the damage taken back to the attacker. Can only be used on the turn the user enters the field.",
+		shortDesc: "Protects team; reflects 25% damage; turn 1 only.",
 
 		start: "  [POKEMON] intends to flip up a mat and block incoming attacks!",
 		block: "  [MOVE] was blocked by the kicked-up mat!",
@@ -4119,8 +4120,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	mefirst: {
 		name: "Me First",
-		desc: "The user uses the move the target chose for use this turn against it, if possible, with its power multiplied by 1.5. The move must be a damaging move other than Beak Blast, Belch, Blazing Torque, Combat Torque, Comeuppance, Counter, Covet, Focus Punch, Magical Torque, Me First, Metal Burst, Mirror Coat, Noxious Torque, Shell Trap, Struggle, Thief, or Wicked Torque. Fails if the target moves before the user. Ignores the target's substitute for the purpose of copying the move.",
-		shortDesc: "Copies a foe at 1.5x power. User must be faster.",
+		desc: "Copies the target's intended move and uses it with 50% more power. Fails if the user moves after the target.",
+		shortDesc: "Copies target move with 1.5x power; fails if slower.",
 		gen8: {
 			desc: "The user uses the move the target chose for use this turn against it, if possible, with its power multiplied by 1.5. The move must be a damaging move other than Beak Blast, Belch, Chatter, Counter, Covet, Focus Punch, Me First, Metal Burst, Mirror Coat, Shell Trap, Struggle, or Thief. Fails if the target moves before the user. Ignores the target's substitute for the purpose of copying the move.",
 		},
@@ -4262,8 +4263,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	mimic: {
 		name: "Mimic",
-		desc: "While the user remains active, this move is replaced by the last move used by the target. The copied move has the maximum PP for that move. Fails if the target has not made a move, if the user has Transformed, if the user already knows the move, or if the move is Assist, Behemoth Bash, Behemoth Blade, Belch, Blazing Torque, Celebrate, Chatter, Combat Torque, Copycat, Dynamax Cannon, Hold Hands, Magical Torque, Me First, Metronome, Mimic, Mirror Move, Nature Power, Noxious Torque, Sketch, Sleep Talk, Struggle, Tera Starstorm, Transform, or Wicked Torque.",
-		shortDesc: "The last move the target used replaces this one.",
+		desc: "Replaces this move with the target's last used move. Raises a random stat of the user by 1 stage.",
+		shortDesc: "Replaces move with last target move; boosts random stat.",
 		gen8: {
 			desc: "While the user remains active, this move is replaced by the last move used by the target. The copied move has the maximum PP for that move. Fails if the target has not made a move, if the user has Transformed, if the user already knows the move, or if the move is Behemoth Bash, Behemoth Blade, Chatter, Dynamax Cannon, Mimic, Sketch, Struggle, Transform, or any Max or G-Max Move.",
 		},
@@ -4298,8 +4299,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	mindreader: {
 		name: "Mind Reader",
-		desc: "Until the end of the next turn, the target cannot avoid the user's moves, even if the target is in the middle of a two-turn move. The effect ends if either the user or the target leaves the field. Fails if this effect is active for the user and reduces the target's defense and special defense",
-		shortDesc: "User's next move will not miss and reduces the target's def and spd",
+		desc: "This move cannot miss. Lowers the target's Defense and Special Defense by 1 stage.",
+		shortDesc: "Never misses; lowers target's Defense and Sp. Def.",
 		gen4: {
 			desc: "Until the end of the next turn, the target cannot avoid the user's moves, even if the target is in the middle of a two-turn move. When this effect is started against the target, this and Lock-On's effects end for every other Pokemon against that target. If the target leaves the field using Baton Pass, the replacement remains under this effect. If the user leaves the field using Baton Pass, this effect is restarted against the same target for the replacement. The effect ends if either the user or the target leaves the field.",
 		},
@@ -4312,8 +4313,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	minimize: {
 		name: "Minimize",
-		desc: "Raises the user's evasiveness by 2 stages. Whether or not the user's evasiveness was changed, Body Slam, Dragon Rush, Flying Press, Heat Crash, Heavy Slam, Malicious Moonsault, Steamroller, Stomp, and Supercell Slam will not check accuracy and have their damage doubled if used against the user while it is active.",
-		shortDesc: "Raises the user's evasiveness by 2.",
+		desc: "Raises the user's Speed by 4 stages. Whether or not the user's Speed was changed, Body Slam, Dragon Rush, Flying Press, Heat Crash, Heavy Slam, Malicious Moonsault, Steamroller, Stomp, and Supercell Slam will not check accuracy and have their damage doubled if used against the user while it is active.",
+		shortDesc: "Raises the user's Speed by 4.",
 		gen8: {
 			desc: "Raises the user's evasiveness by 2 stages. Whether or not the user's evasiveness was changed, Body Slam, Dragon Rush, Flying Press, Heat Crash, Heavy Slam, Malicious Moonsault, Steamroller, and Stomp will not check accuracy and have their damage doubled if used against the user while it is active.",
 		},
@@ -4422,8 +4423,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	mistyterrain: {
 		name: "Misty Terrain",
-		desc: "For 5 turns, the terrain becomes Misty Terrain. During the effect, the power of Dragon-type attacks used against grounded Pokemon is multiplied by 0.5 and grounded Pokemon cannot be inflicted with a non-volatile status condition nor confusion. Grounded Pokemon can become affected by Yawn but cannot fall asleep from its effect. Camouflage transforms the user into a Fairy type, Nature Power becomes Moonblast, and Secret Power has a 30% chance to lower Special Attack by 1 stage. Fails if the current terrain is Misty Terrain.",
-		shortDesc: "5 turns. Can't status,-Dragon power vs grounded.",
+		desc: "Raises the user's Defense and Special Defense by 1 stage. For 5 turns, the terrain becomes Misty Terrain. During the effect, the power of Dragon-type attacks used against grounded Pokemon is multiplied by 0.5 and grounded Pokemon cannot be inflicted with a non-volatile status condition nor confusion. Grounded Pokemon can become affected by Yawn but cannot fall asleep from its effect. Camouflage transforms the user into a Fairy type, Nature Power becomes Moonblast, and Secret Power has a 30% chance to lower Special Attack by 1 stage. Fails if the current terrain is Misty Terrain.",
+		shortDesc: "Sets Misty Terrain; boosts Def, Sp. Def 1 stage.",
 		gen6: {
 			desc: "For 5 turns, the terrain becomes Misty Terrain. During the effect, the power of Dragon-type attacks used against grounded Pokemon is multiplied by 0.5 and grounded Pokemon cannot be inflicted with a non-volatile status condition. Grounded Pokemon can become affected by Yawn but cannot fall asleep from its effect. Camouflage transforms the user into a Fairy type, Nature Power becomes Moonblast, and Secret Power has a 30% chance to lower Special Attack by 1 stage. Fails if the current terrain is Misty Terrain.",
 		},
@@ -4509,8 +4510,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	muddywater: {
 		name: "Muddy Water",
-		desc: "Has a 30% chance to lower the target's Attack by 1 stage.",
-		shortDesc: "30% chance to lower the foe(s) Attack by 1.",
+		desc: "This move's type effectiveness against Electric, Steel and Poison is changed to be super effective no matter what this move's type is.",
+		shortDesc: "Super effective on Electric, Steel and Poison.",
 	},
 	mudshot: {
 		name: "Mud Shot",
@@ -4566,7 +4567,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	naturepower: {
 		name: "Nature Power",
 		desc: "the type depends on the terrain of combat. The power is doubled in any weather or field.",
-		shortDesc: "type depends on the terrain of combat. Power x2 in any weather or field.",
+		shortDesc: "type depends on the terrain of combat.",
 		gen6: {
 			desc: "This move calls another move for use based on the battle terrain. Tri Attack on the regular Wi-Fi terrain, Thunderbolt during Electric Terrain, Moonblast during Misty Terrain, and Energy Ball during Grassy Terrain.",
 		},
@@ -4879,8 +4880,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	playnice: {
 		name: "Play Nice",
-		desc: "Lowers the target's Attack by 2 stage.",
-		shortDesc: "Lowers the target's Attack by 2.",
+		desc: "For 3 turns, neither the user nor the target can use status moves. Removes hazards from both sides of the field.",
+		shortDesc: "Prevents status moves for 3 turns; removes hazards.",
 	},
 	playrough: {
 		name: "Play Rough",
@@ -4971,8 +4972,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	powder: {
 		name: "Powder",
-		desc: "If the target uses a Fire-type move this turn, it is prevented from executing and the target loses 1/4 of its maximum HP, rounded half up. This effect does not happen if the Fire-type move is prevented by Primordial Sea. Active for 5 turns",
-		shortDesc: "Using a Fire move, loses 1/4 max HP. Active for 5 turns",
+		desc: "For 5 turns, if a Pokemon on the opponent's side uses a Fire-type move, it loses 25% of its maximum HP.",
+		shortDesc: "For 5 turns, using Fire moves damages opponent 25% HP.",
 		gen6: {
 			desc: "If the target uses a Fire-type move this turn, it is prevented from executing and the target loses 1/4 of its maximum HP, rounded half up. This effect happens before the Fire-type move would be prevented by Primordial Sea.",
 		},
@@ -4983,8 +4984,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	powdersnow: {
 		name: "Powder Snow",
-		desc: "Has a 100% chance to frozen the target.",
-		shortDesc: "100% chance to frozen the target.",
+		desc: "Has a 100% chance to freeze the target.",
+		shortDesc: "100% chance to freeze the target.",
 		gen2: {
 			shortDesc: "10% chance to freeze the target.",
 		},
@@ -4995,28 +4996,27 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	powersplit: {
 		name: "Power Split",
-		desc: "The user and the target have their Attack and Special Attack stats set to be equal to the average of the user and the target's Attack and Special Attack stats, respectively, rounded down. Stat stage changes are unaffected.",
-		shortDesc: "Averages Attack and Sp. Atk stats with target.",
+		desc: "Deals damage to the target based on its Special Defense instead of Defense.",
+		shortDesc: "Damages target based on Sp. Def, not Defense.",
 
-		activate: "  [POKEMON] shared its power with the target!",
 	},
 	powerswap: {
 		name: "Power Swap",
-		desc: "The user swaps its Attack and Special Attack stat stage changes with the target.",
-		shortDesc: "Swaps Attack and Sp. Atk stat stages with target.",
+		desc: "Power increases by 40 for each of the user's stat stage boosts, and removes all of the user's stat boosts after use. Category depends on the user's higher offensive stat.",
+		shortDesc: "+40 power per boost; clears boosts.",
 	},
 	powershift: {
 		name: "Power Shift",
-		desc: "The user swaps its Attack and Defense stats, and stat stage changes remain on their respective stats. This move can be used again to swap the stats back. If the user uses Baton Pass, the replacement will have its Attack and Defense stats swapped if the effect is active. If the user has its stats recalculated by changing forme while its stats are swapped, this effect is ignored but is still active for the purposes of Baton Pass.",
-		shortDesc: "Switches user's Attack and Defense stats.",
+		desc: "Reverses the user's stat decrements into boosts of the same magnitude.",
+		shortDesc: "Turns user's stat drops into boosts.",
 
 		start: "  [POKEMON] swapped its offensive stats with its defensive stats!",
 		end: "#.start",
 	},
 	powertrick: {
 		name: "Power Trick",
-		desc: "The user swaps its Attack and Defense stats, and stat stage changes remain on their respective stats. This move can be used again to swap the stats back. If the user uses Baton Pass, the replacement will have its Attack and Defense stats swapped if the effect is active. If the user has its stats recalculated by changing forme while its stats are swapped, this effect is ignored but is still active for the purposes of Baton Pass.",
-		shortDesc: "Switches user's Attack and Defense stats.",
+		desc: "Damage is calculated using the target's Special Attack stat, including stat stage changes. The user's Ability, item, and burn are used as normal.",
+		shortDesc: "Uses target's Special Attack stat in damage calculation.",
 
 		start: "  [POKEMON] switched its Attack and Defense!",
 		end: "#.start",
@@ -5114,8 +5114,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	psychicterrain: {
 		name: "Psychic Terrain",
-		desc: "For 5 turns, the terrain becomes Psychic Terrain. During the effect, the power of Psychic-type attacks made by grounded Pokemon is multiplied by 1.3 and grounded Pokemon cannot be hit by moves with priority greater than 0, unless the target is an ally. Camouflage transforms the user into a Psychic type, Nature Power becomes Psychic, and Secret Power has a 30% chance to lower the target's Speed by 1 stage. Fails if the current terrain is Psychic Terrain.",
-		shortDesc: "5 turns. Grounded: +Psychic power, priority-safe.",
+		desc: "Raises the user's Special Attack by 1 stage. For 5 turns, the terrain becomes Psychic Terrain. During the effect, the power of Psychic-type attacks made by grounded Pokemon is multiplied by 1.3 and grounded Pokemon cannot be hit by moves with priority greater than 0, unless the target is an ally. Camouflage transforms the user into a Psychic type, Nature Power becomes Psychic, and Secret Power has a 30% chance to lower the target's Speed by 1 stage. Fails if the current terrain is Psychic Terrain.",
+		shortDesc: "Sets Psychic Terrain; boosts Sp. Atk by 1.",
 		gen7: {
 			desc: "For 5 turns, the terrain becomes Psychic Terrain. During the effect, the power of Psychic-type attacks made by grounded Pokemon is multiplied by 1.5 and grounded Pokemon cannot be hit by moves with priority greater than 0, unless the target is an ally. Camouflage transforms the user into a Psychic type, Nature Power becomes Psychic, and Secret Power has a 30% chance to lower the target's Speed by 1 stage. Fails if the current terrain is Psychic Terrain.",
 		},
@@ -5137,8 +5137,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	psychup: {
 		name: "Psych Up",
-		desc: "The user copies all of the target's current stat stage changes.",
-		shortDesc: "Copies the target's current stat stages.",
+		desc: "Copies the target's stat boosts. The user recovers 33% of its maximum HP.",
+		shortDesc: "Copies target's stat boosts; heals user by 33% HP.",
 		gen2: {
 			desc: "The user copies all of the target's current stat stage changes. Fails if the target's stat stages are 0.",
 		},
@@ -5181,8 +5181,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	purify: {
 		name: "Purify",
-		desc: "The target is cured if it has a non-volatile status condition. If the target was cured, the user restores 1/2 of its maximum HP, rounded down.",
-		shortDesc: "Cures target's status; heals user 1/2 max HP if so.",
+		desc: "The target recovers 50% of its maximum HP. Cures its poisoning and bad poisoning.",
+		shortDesc: "Heals target by 50% HP; cures psn and tox.",
 	},
 	pursuit: {
 		name: "Pursuit",
@@ -5215,7 +5215,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	quash: {
 		name: "Quash",
-		desc: "Causes the target to take its turn after all other Pokemon this turn, no matter the priority of its selected move. Fails if the target already moved this turn.",
+		desc: "For 5 turns, the target moves last in its priority bracket.",
 		shortDesc: "Forces target to move last for 5 turns.",
 
 		activate: "  [TARGET]'s move was postponed!",
