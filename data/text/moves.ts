@@ -5300,8 +5300,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	raindance: {
 		name: "Rain Dance",
-		desc: "For 5 turns, the weather becomes Rain Dance. The damage of Water-type attacks is multiplied by 1.5 and the damage of Fire-type attacks is multiplied by 0.5 during the effect. Lasts for 8 turns if the user is holding Damp Rock. Fails if the current weather is Rain Dance.",
-		shortDesc: "For 5 turns, heavy rain powers Water moves. Spa, Atk: +1",
+		desc: "For 5 turns, the weather becomes Rain Dance. The damage of Water-type attacks is multiplied by 1.5 and the damage of Fire-type attacks is multiplied by 0.5 during the effect. Lasts for 8 turns if the user is holding Damp Rock. Fails if the current weather is Rain Dance. Raises the user's Attack and Special Attack by 1 stage.",
+		shortDesc: "Rain 5 turns. +1 user Atk and Sp. Atk.",
 		gen3: {
 			desc: "For 5 turns, the weather becomes Rain Dance. The damage of Water-type attacks is multiplied by 1.5 and the damage of Fire-type attacks is multiplied by 0.5 during the effect. Fails if the current weather is Rain Dance.",
 		},
@@ -5372,8 +5372,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	recycle: {
 		name: "Recycle",
-		desc: "The user regains the item it last used. Fails if the user is holding an item, if the user has not held an item, if the item was a popped Air Balloon, if the item was picked up by a Pokemon with the Pickup Ability, or if the item was lost to Bug Bite, Corrosive Gas, Covet, Incinerate, Knock Off, Pluck, or Thief. Items thrown with Fling can be regained.",
-		shortDesc: "Restores the item the user last used.",
+		desc: "Restores the Berry the user last consumed, if it is not already holding an item. Has a 20% chance to raise one of the user's stats at random (Attack, Defense, Special Attack, Special Defense, or Speed) by 1 stage.",
+		shortDesc: "Restores last Berry. 20% chance for +1 stat.",
 		gen7: {
 			desc: "The user regains the item it last used. Fails if the user is holding an item, if the user has not held an item, if the item was a popped Air Balloon, if the item was picked up by a Pokemon with the Pickup Ability, or if the item was lost to Bug Bite, Covet, Incinerate, Knock Off, Pluck, or Thief. Items thrown with Fling can be regained.",
 		},
@@ -5429,8 +5429,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	refresh: {
 		name: "Refresh",
-		desc: "The user cures its burn, poison, or paralysis. Fails if the user is not burned, poisoned, or paralyzed.",
-		shortDesc: "User cures its burn, poison, or paralysis.",
+		desc: "Cures the user of any non-volatile status condition and restores 25% of its maximum HP, rounded down.",
+		shortDesc: "Cures user's status and restores 25% max HP.",
 	},
 	relicsong: {
 		name: "Relic Song",
@@ -5578,8 +5578,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	roleplay: {
 		name: "Role Play",
-		desc: "The user's Ability changes to match the target's Ability. Fails if the user's Ability is As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Zen Mode, Zero to Hero, or already matches the target, or if the target's Ability is As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Flower Gift, Forecast, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Power of Alchemy, Protosynthesis, Quark Drive, Receiver, RKS System, Schooling, Shields Down, Stance Change, Tera Shell, Tera Shift, Teraform Zero, Trace, Wonder Guard, Zen Mode, or Zero to Hero.",
-		shortDesc: "User replaces its Ability with the target's.",
+		desc: "Raises the user's Attack and Special Attack by 1 stage. Copies the target's Ability and suppresses it for the target until it switches out.",
+		shortDesc: "+1 user Atk/Sp.Atk; copies and suppresses Ability.",
 		gen8: {
 			desc: "The user's Ability changes to match the target's Ability. Fails if the user's Ability is As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Zen Mode, or already matches the target, or if the target's Ability is As One, Battle Bond, Comatose, Disguise, Flower Gift, Forecast, Gulp Missile, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Power Construct, Power of Alchemy, Receiver, RKS System, Schooling, Shields Down, Stance Change, Trace, Wonder Guard, or Zen Mode.",
 		},
@@ -5603,8 +5603,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	rollingkick: {
 		name: "Rolling Kick",
-		desc: "Has a 30% chance to make the target flinch. Free user from hazards/bind/Leech Seed",
-		shortDesc: "30% chance to make the target flinch. Clears the field.",
+		desc: "Has a 30% chance to make the target flinch. Removes all entry hazards from the user's side of the field.",
+		shortDesc: "30% chance to flinch. Clears user's hazards.",
 	},
 	rollout: {
 		name: "Rollout",
@@ -5632,8 +5632,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	rototiller: {
 		name: "Rototiller",
-		desc: "Raises attack and special attack by 1. Raises attack and Special attack from Grass types by 2.",
-		shortDesc: "Raises atk spa by 1. Raises Atk, Spa from Grass types by 2.",
+		desc: "Raises the user's Attack and Special Attack by 1 stage, or by 2 stages if the target is a Grass-type Pokemon. Cures all active Grass-type Pokemon of any non-volatile status condition.",
+		shortDesc: "+1 Atk/Sp.Atk (+2 if Grass). Cures Grass status.",
 	},
 	round: {
 		name: "Round",
@@ -5693,8 +5693,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	sandstorm: {
 		name: "Sandstorm",
-		desc: "For 5 turns, the weather becomes Sandstorm. At the end of each turn except the last, all active Pokemon lose 1/16 of their maximum HP, rounded down, unless they are a Ground, Rock, or Steel type, or have the Magic Guard, Overcoat, Sand Force, Sand Rush, or Sand Veil Abilities. During the effect, the Special Defense of Rock-type Pokemon is multiplied by 1.5 when taking damage from a special attack. Lasts for 8 turns if the user is holding Smooth Rock. Fails if the current weather is Sandstorm.",
-		shortDesc: "For 5 turns, a sandstorm rages. Rock: 1.5x SpD. Spa, Atk: +1",
+		desc: "For 5 turns, the weather becomes Sandstorm. At the end of each turn except the last, all active Pokemon lose 1/16 of their maximum HP, rounded down, unless they are a Ground, Rock, or Steel type, or have the Magic Guard, Overcoat, Sand Force, Sand Rush, or Sand Veil Abilities. During the effect, the Special Defense of Rock-type Pokemon is multiplied by 1.5 when taking damage from a special attack. Lasts for 8 turns if the user is holding Smooth Rock. Fails if the current weather is Sandstorm. Raises the user's Attack and Special Attack by 1 stage.",
+		shortDesc: "Sandstorm 5 turns. +1 user Atk and Sp. Atk.",
 		gen4: {
 			desc: "For 5 turns, the weather becomes Sandstorm. At the end of each turn except the last, all active Pokemon lose 1/16 of their maximum HP, rounded down, unless they are a Ground, Rock, or Steel type, or have the Magic Guard or Sand Veil Abilities. During the effect, the Special Defense of Rock-type Pokemon is multiplied by 1.5 when taking damage from a special attack. Lasts for 8 turns if the user is holding Smooth Rock. Fails if the current weather is Sandstorm.",
 		},
@@ -5784,8 +5784,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	secretpower: {
 		name: "Secret Power",
-		desc: "the type depends on the terrain of combat. The power is doubled in any weather or field.",
-		shortDesc: "type depends on the terrain of combat. Power x2 in any weather or field.",
+		desc: "Power doubles if any terrain is active. This move's type depends on the active terrain, room condition, or weather on the field.",
+		shortDesc: "2x power on terrain. Type varies by field.",
 		gen6: {
 			desc: "Has a 30% chance to cause a secondary effect on the target based on the battle terrain. Causes paralysis on the regular Wi-Fi terrain, causes paralysis during Electric Terrain, lowers Special Attack by 1 stage during Misty Terrain, and causes sleep during Grassy Terrain.",
 		},
@@ -5871,7 +5871,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	shadowpunch: {
 		name: "Shadow Punch",
-		shortDesc: "This move does not check accuracy.",
+		desc: "This move does not check accuracy. Has a 10% chance to curse the target.",
+		shortDesc: "Cannot miss. 10% chance to curse the target.",
 	},
 	shadowsneak: {
 		name: "Shadow Sneak",
@@ -5959,8 +5960,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	signalbeam: {
 		name: "Signal Beam",
-		desc: "Has a 30% chance to confuse the target.",
-		shortDesc: "30% chance to confuse the target.",
+		shortDesc: "Reveals the target's four moves.",
 	},
 	silktrap: {
 		name: "Silk Trap",
@@ -6009,8 +6009,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	sketch: {
 		name: "Sketch",
-		desc: "This move is permanently replaced by the last move used by the target. The copied move has the maximum PP for that move. Fails if the target has not made a move, if the user has Transformed, or if the move is Blazing Torque, Combat Torque, Dark Void, Hyperspace Fury, Magical Torque, Noxious Torque, Revival Blessing, Sketch, Struggle, Tera Starstorm, Wicked Torque, or any move the user knows.",
-		shortDesc: "Permanently copies the last move target used.",
+		desc: "Depletes all PP of the move last used by the target.",
+		shortDesc: "Depletes all PP of target's last move.",
 		gen8: {
 			desc: "This move is permanently replaced by the last move used by the target. The copied move has the maximum PP for that move. Fails if the target has not made a move, if the user has Transformed, or if the move is Chatter, Sketch, Struggle, or any move the user knows.",
 		},
@@ -6051,8 +6051,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	skittersmack: {
 		name: "Skitter Smack",
-		desc: "Has a 100% chance to lower the target's Special Attack by 1 stage.",
-		shortDesc: "100% chance to lower target's Sp. Atk by 1.",
+		desc: "Fails unless the user is on its first turn out on the field. Has a 100% chance to make the target flinch.",
+		shortDesc: "User's 1st turn only. Target flinches.",
 	},
 	skullbash: {
 		name: "Skull Bash",
@@ -6097,8 +6097,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	skyuppercut: {
 		name: "Sky Uppercut",
-		desc: "This move can hit a target using Bounce, Fly, or Sky Drop, or is under the effect of Sky Drop.",
-		shortDesc: "Can hit Pokemon using Bounce, Fly, or Sky Drop.",
+		desc: "This move is neutral against Flying-type Pokemon and can hit targets in the air.",
+		shortDesc: "Neutral on Flying types. Hits airborne targets.",
 		gen4: {
 			desc: "This move can hit a target using Bounce or Fly.",
 			shortDesc: "Can hit Pokemon using Bounce or Fly.",
@@ -6200,13 +6200,13 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	smokescreen: {
 		name: "Smokescreen",
-		desc: "Lowers the target's evasiveness by 3 stage.",
-		shortDesc: "Lowers the target's evasiveness by 3.",
+		desc: "Sets a field effect on the user's side that multiplies the base power of attacks used by opposing Pokemon by 0.75.",
+		shortDesc: "Opponents' moves deal 0.75x power.",
 	},
 	snaptrap: {
 		name: "Snap Trap",
-		desc: "Prevents the target from switching for four or five turns (seven turns if the user is holding Grip Claw). Causes damage to the target equal to 1/8 of its maximum HP (1/6 if the user is holding Binding Band), rounded down, at the end of each turn during effect. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Shed Tail, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field, or if the target uses Mortal Spin, Rapid Spin, or Substitute successfully. This effect is not stackable or reset by using this or another binding move. Change to primary user type",
-		shortDesc: "Traps and damages the target for 4-5 turns. Change to user type",
+		desc: "Prevents the target from switching out and damages it for 4 or 5 turns (1/8 of its maximum HP per turn, or 1/6 if the user holds Grip Claw; 1/6 per turn if the target is holding Binding Band). This move's type is the same as the user's primary type.",
+		shortDesc: "Traps and damages 4-5 turns. Type depends on user.",
 		gen8: {
 			desc: "Prevents the target from switching for four or five turns (seven turns if the user is holding Grip Claw). Causes damage to the target equal to 1/8 of its maximum HP (1/6 if the user is holding Binding Band), rounded down, at the end of each turn during effect. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field, or if the target uses Rapid Spin or Substitute successfully. This effect is not stackable or reset by using this or another binding move.",
 		},
@@ -6241,13 +6241,13 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	snowscape: {
 		name: "Snowscape",
-		desc: "For 5 turns, the weather becomes Snow. During the effect, the Defense of Ice-type Pokemon is multiplied by 1.5 when taking damage from a physical attack. Lasts for 8 turns if the user is holding Icy Rock. Fails if the current weather is Snow.",
-		shortDesc: "For 5 turns, snow falls. Ice: 1.5x Def. Spa, Atk: +1",
+		desc: "For 5 turns, the weather becomes Snow. During the effect, the Defense of Ice-type Pokemon is multiplied by 1.5 when taking damage from a physical attack. Lasts for 8 turns if the user is holding Icy Rock. Fails if the current weather is Snow. Raises the user's Attack and Special Attack by 1 stage.",
+		shortDesc: "Snow for 5 turns. +1 user Atk and Sp. Atk.",
 	},
 	soak: {
 		name: "Soak",
-		desc: "Causes the target to become a Water type. Fails if the target is an Arceus or a Silvally, if the target is already purely Water type, or if the target is Terastallized.",
-		shortDesc: "Changes the target's type to Water.",
+		desc: "Causes the target to become vulnerable to Water-type attacks, even if it has a type or Ability immunity. Raises the user's Attack and Special Attack by 1 stage.",
+		shortDesc: "Target vulnerable to Water. +1 Atk and Sp. Atk.",
 		gen8: {
 			desc: "Causes the target to become a Water type. Fails if the target is an Arceus or a Silvally, or if the target is already purely Water type.",
 		},
@@ -6351,8 +6351,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	speedswap: {
 		name: "Speed Swap",
-		desc: "The user swaps its Speed stat with the target. Stat stage changes are unaffected.",
-		shortDesc: "Swaps Speed stat with target.",
+		desc: "Damage is calculated using the user's Speed stat as its Attack, including stat stage changes. Other effects that modify the Attack stat are used as normal.",
+		shortDesc: "Uses user's Speed stat as Atk in damage calculation.",
 
 		activate: "  [POKEMON] switched Speed with its target!",
 	},
@@ -6500,8 +6500,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	spotlight: {
 		name: "Spotlight",
-		desc: "The user redirects single-target attacks to itself in double battles. If an attacker makes contact, it is paralyzed.",
-		shortDesc: "Redirects attacks in doubles; paralyzes on contact.",
+		desc: "Until the end of the turn, all single-target attacks from opposing Pokemon target the user, regardless of accuracy, unless they are affected by a move or Ability that ignores redirection. If an attacking Pokemon makes contact with the user, it becomes paralyzed.",
+		shortDesc: "Redirects foes' attacks; contact paralyzes.",
 
 		start: "#followme",
 		startFromZEffect: "#followme",
@@ -6533,8 +6533,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	steamroller: {
 		name: "Steamroller",
-		desc: "Has a 30% chance to make the target flinch. If this move is successful, it has a 30% chance to set up a hazard on the opposing side of the field, damaging each opposing Pokemon that switches in, unless it is a Flying-type Pokemon or has the Levitate Ability. A maximum of three layers may be set, and opponents lose 1/8 of their maximum HP with one layer, 1/6 of their maximum HP with two layers, and 1/4 of their maximum HP with three layers, all rounded down. Can be removed from the opposing side if any Pokemon uses Tidy Up, or if any opposing Pokemon uses Mortal Spin, Rapid Spin, or Defog successfully, or is hit by Defog. Damage doubles and no accuracy check is done if the target has used Minimize while active.",
-		shortDesc: "30% chance to make the target flinch or set a layer of Spikes",
+		desc: "Has a 30% chance to make the target flinch and a 30% chance to set a layer of Spikes on the opposing side of the field.",
+		shortDesc: "30% chance to flinch; 30% chance to set Spikes.",
 		gen5: {
 			desc: "Has a 30% chance to make the target flinch. Damage doubles if the target has used Minimize while active.",
 		},
@@ -6751,8 +6751,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	sunnyday: {
 		name: "Sunny Day",
-		desc: "For 5 turns, the weather becomes Sunny Day. The damage of Fire-type attacks is multiplied by 1.5 and the damage of Water-type attacks is multiplied by 0.5 during the effect. Lasts for 8 turns if the user is holding Heat Rock. Fails if the current weather is Sunny Day.",
-		shortDesc: "For 5 turns, intense sunlight powers Fire moves. Spa, Atk: +1",
+		desc: "For 5 turns, the weather becomes Sunny Day. The damage of Fire-type attacks is multiplied by 1.5 and the damage of Water-type attacks is multiplied by 0.5 during the effect. Lasts for 8 turns if the user is holding Heat Rock. Raises the user's Attack and Special Attack by 1 stage. Fails if the current weather is Sunny Day.",
+		shortDesc: "Sets Sunny Day; raises user Atk and Sp. Atk by 1.",
 		gen3: {
 			desc: "For 5 turns, the weather becomes Sunny Day. The damage of Fire-type attacks is multiplied by 1.5 and the damage of Water-type attacks is multiplied by 0.5 during the effect. Fails if the current weather is Sunny Day.",
 		},
@@ -6817,8 +6817,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	swagger: {
 		name: "Swagger",
-		desc: "Raises the target's Attack by 2 stages and confuses it.",
-		shortDesc: "Raises the target's Attack by 2 and confuses it.",
+		desc: "Until the end of the turn, all single-target attacks from opposing Pokemon target the user, regardless of accuracy, unless they are affected by a move or Ability that ignores redirection. Each time a Pokemon makes contact with the user, the user's Attack, Defense, Special Attack, Special Defense, or Speed is raised by 1 stage at random.",
+		shortDesc: "Redirects foes' attacks; contact boosts 1 stat.",
 		gen2: {
 			desc: "Raises the target's Attack by 2 stages and confuses it. This move will miss if the target's Attack cannot be raised.",
 		},
@@ -6952,8 +6952,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	tailwhip: {
 		name: "Tail Whip",
-		desc: "Lowers the target's Defense by 1 stage.",
-		shortDesc: "Lowers the foe(s) Defense by 1.",
+		desc: "Until the end of the turn, all single-target attacks from opposing Pokemon target the user, regardless of accuracy, unless they are affected by a move or Ability that ignores redirection. Lowers the Defense of opposing Pokemon by 1 stage.",
+		shortDesc: "Redirects foes' attacks; lowers foes' Def by 1.",
 		gen2: {
 			shortDesc: "Lowers the target's Defense by 1.",
 		},
@@ -6991,7 +6991,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	tarshot: {
 		name: "Tar Shot",
-		shortDesc: "The affected pokemon takes 50% more damage.",
+		desc: "The target becomes weak to Fire-type moves, taking damage as if it has no Fire-type immunities or resistances and having any Fire-type weaknesses doubled (similar to Forest's Curse or Trick-or-Treat for Fire). Raises the user's Attack and Special Attack by 1 stage.",
+		shortDesc: "Target weak to Fire; user Atk and Sp. Atk +1.",
 
 		start: "  [POKEMON] became weaker to fire!",
 	},
@@ -7023,13 +7024,13 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	tearfullook: {
 		name: "Tearful Look",
-		desc: "Lowers the target's Attack and Special Attack by 1 stage.",
-		shortDesc: "Lowers the target's Attack and Sp. Atk by 1.",
+		desc: "Lowers the target's Attack and Special Attack by 1 stage. Priority +1.",
+		shortDesc: "+1 priority. Lowers target Atk and Sp. Atk by 1.",
 	},
 	teatime: {
 		name: "Teatime",
-		desc: "if the move is used on turn 3 or 5 it increases all stats.",
-		shortDesc: "if the move is used on turn 3 or 5 it increases all stats.",
+		desc: "If used on turn 3 or turn 5, raises the user's Attack, Defense, Special Attack, Special Defense, and Speed by 1 stage (excludes accuracy and evasion).",
+		shortDesc: "On turn 3 or 5, raises all user's stats by 1.",
 
 		activate: "  It's teatime! Everyone dug in to their Berries!",
 		fail: "  But nothing happened!",
@@ -7093,8 +7094,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	thief: {
 		name: "Thief",
-		desc: "If target has an object, power is doubled. If this attack was successful and the user has not fainted, it steals the target's held item if the user is not holding one. A target with the Sticky Hold Ability does not lose its held item if it has not fainted. The target's item is not stolen if it is a Blue Orb, Red Orb, Adamant Crystal, Lustrous Globe, Griseous Core, Plate, Drive, Memory, Rusted Sword, Rusted Shield, Booster Energy, or Mask held by a Kyogre, Groudon, Dialga, Palkia, Giratina, Arceus, Genesect, Silvally, Zacian, Zamazenta, Paradox Pokemon, or Ogerpon, respectively, or if the user is one of those species and the target is holding the respective item. In this case, Paradox Pokemon include every species with the Protosynthesis and Quark Drive Abilities, except Gouging Fire, Raging Bolt, Iron Boulder, and Iron Crown. Items lost to this move cannot be regained with Recycle or the Harvest Ability. If it is a single-use object, consumes it",
-		shortDesc: "If target has an object, power is doubled. If the user has no item, it steals the target's.",
+		desc: "Power doubles if the target is holding an item.",
+		shortDesc: "Power doubles if the target has an item.",
 		champions: {
 			desc: "If this attack was successful and the user is not holding an item, it steals the target's held item. A target with the Sticky Hold Ability does not lose its held item if it has not fainted. The target's item is not stolen if it is a Mega Stone and either the user or the target is the species that can Mega Evolve with it. Items lost to this move cannot be regained with Recycle or the Harvest Ability.",
 		},
@@ -7127,8 +7128,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	thousandwaves: {
 		name: "Thousand Waves",
-		desc: "Each hit increases the power by 15 to a maximun of 130.",
-		shortDesc: "Each hit increases the power by 15.",
+		desc: "Each hit increases the power by 40 to a maximun of 130.",
+		shortDesc: "Each hit increases the power by 40.",
 		gen7: {
 			desc: "Prevents the target from switching out. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Parting Shot, U-turn, or Volt Switch. If the target leaves the field using Baton Pass, the replacement will remain trapped. The effect ends if the user leaves the field.",
 		},
@@ -7217,8 +7218,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	thunderpunch: {
 		name: "Thunder Punch",
-		desc: "Has a 10% chance to paralyze the target.",
-		shortDesc: "10% chance to paralyze the target.",
+		desc: "Has a 20% chance to paralyze the target.",
+		shortDesc: "20% chance to paralyze the target.",
 	},
 	thundershock: {
 		name: "Thunder Shock",
@@ -7363,8 +7364,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	trickortreat: {
 		name: "Trick-or-Treat",
-		desc: "Causes the Ghost type to be added to the target, effectively making it have two or three types. Fails if the target is already a Ghost type. If Forest's Curse adds a type to the target, it replaces the type added by this move and vice versa.",
-		shortDesc: "Adds Ghost to the target's type(s).",
+		desc: "The target becomes weak to Ghost-type moves, removing any Ghost-type immunity and taking damage as if weak to Ghost. Raises the user's Attack by 1 stage.",
+		shortDesc: "Target weak to Ghost; user Atk +1.",
 	},
 	trickroom: {
 		name: "Trick Room",
@@ -7513,13 +7514,13 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	venomdrench: {
 		name: "Venom Drench",
-		desc: "Lowers the target's all stats by 1 stage if the target is poisoned. Lowers the target's all stats by 2 stage if the target is badly poisoned. Fails if the target is not poisoned or badly poisoned.",
-		shortDesc: "Lowers all stats of PSN foes by 1. Lowers all stats of TOX foes by 2.",
+		desc: "Lowers the target's Attack, Defense, Special Attack, Special Defense, and Speed by 1 stage if the target is poisoned, or by 2 stages if the target is badly poisoned (excludes accuracy and evasion).",
+		shortDesc: "Lowers target stats by 1 if psn, 2 if badly psn.",
 	},
 	venoshock: {
 		name: "Venoshock",
-		desc: "Power doubles if the target is poisoned; Power is triples if the target is badly poisoned",
-		shortDesc: "Power x2 if the target is PSN; Power x3 if the target is TOX.",
+		desc: "Power doubles if the target is poisoned, or triples if the target is badly poisoned.",
+		shortDesc: "2x power if poisoned, 3x if badly poisoned.",
 	},
 	victorydance: {
 		name: "Victory Dance",
@@ -7610,8 +7611,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	watersport: {
 		name: "Water Sport",
-		desc: "The next fire moves directed at the user will not damage and raise the best stat from the user",
-		shortDesc: "fire moves will not damage. Raise the best stat from the user",
+		desc: "The user becomes immune to Fire-type moves. If hit by a Fire-type move, the user's highest stat among Attack, Defense, Special Attack, Special Defense, and Speed is raised by 1 stage.",
+		shortDesc: "Immune to Fire; hit by Fire raises highest stat +1.",
 		gen5: {
 			desc: "While the user is active, all Fire-type attacks used by any active Pokemon have their power multiplied by 0.33. Fails if this effect is already active for any Pokemon.",
 			shortDesc: "Weakens Fire-type attacks to 1/3 their power.",
@@ -7725,16 +7726,17 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	wildcharge: {
 		name: "Wild Charge",
 		desc: "If the target lost HP, the user takes recoil damage equal to 1/4 the HP lost by the target, rounded half up, but not less than 1 HP.",
-		shortDesc: "Has 1/4 recoil.",
+		shortDesc: "Has 1/3 recoil.",
 	},
 	willowisp: {
 		name: "Will-O-Wisp",
-		desc: "Burns the target.",
-		shortDesc: "Burns the target.",
+		desc: "Burns the target. This move cannot miss if used by a Fire-type Pokemon.",
+		shortDesc: "Burns the target; Fire types never miss.",
 	},
 	wingattack: {
 		name: "Wing Attack",
-		shortDesc: "Bypasses protection and substitute without breaking it.",
+		desc: "Bypasses protection moves (such as Protect, Detect, King's Shield, and Baneful Bunker) and hits through Substitutes without breaking them.",
+		shortDesc: "Bypasses protection and hits through Substitute.",
 	},
 	wish: {
 		name: "Wish",
@@ -7749,13 +7751,13 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	withdraw: {
 		name: "Withdraw",
-		desc: "Raises the user's Defense by 1 stage.",
-		shortDesc: "Raises the user's Defense by 1.",
+		desc: "The user is protected from damaging attacks made by other Pokemon during this turn. If a Pokemon makes contact with the user while protected, the user's Special Defense is raised by 1 stage.",
+		shortDesc: "Protects from damage; contact boosts Sp. Def +1.",
 	},
 	wonderroom: {
 		name: "Wonder Room",
-		desc: "For 5 turns, all active Pokemon have their Defense and Special Defense stats swapped. Stat stage changes are unaffected. If this move is used during the effect, the effect ends.",
-		shortDesc: "For 5 turns, all Defense and Sp. Def stats switch.",
+		desc: "For 5 turns, all active Pokemon have their Defense and Special Defense stats swapped. Stat stage changes are unaffected. The user restores 25% of its maximum HP. If this move is used during the effect, the effect ends.",
+		shortDesc: "5 turns: swaps Def and Sp. Def; user heals 25% HP.",
 	},
 	woodhammer: {
 		name: "Wood Hammer",
@@ -7768,13 +7770,13 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	workup: {
 		name: "Work Up",
-		desc: "Raises the user's Attack and Special Attack by 1 stage. Double effect when life is below half",
-		shortDesc: "Raises the user's Attack and Sp. Atk by 1. Effect x2 if max HP below 50%",
+		desc: "Raises the user's Attack and Special Attack by 1 stage. If the user has 50% or less of its maximum HP, raises the user's Attack and Special Attack by 2 stages instead.",
+		shortDesc: "Raises Atk and Sp. Atk +1 (+2 at half HP or less).",
 	},
 	worryseed: {
 		name: "Worry Seed",
-		desc: "Causes the target's Ability to become Insomnia. Fails if the target's Ability is As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Insomnia, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Truant, Zen Mode, or Zero to Hero. Reduces all target stats",
-		shortDesc: "The target's Ability becomes Insomnia. Reduces all target stats",
+		desc: "The target's Ability becomes Insomnia, and its Attack, Defense, Special Attack, Special Defense, and Speed are each lowered by 1 stage (excludes accuracy and evasion).",
+		shortDesc: "Target gets Insomnia; lowers target stats by 1.",
 		gen8: {
 			desc: "Causes the target's Ability to become Insomnia. Fails if the target's Ability is As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Insomnia, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Truant, or Zen Mode.",
 		},
