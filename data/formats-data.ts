@@ -2092,7 +2092,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		doublesTier: "(DUU)",
 		natDexTier: "OU",
 	},
-	minum: {
+	minun: {
 		tier: "LC",
 		doublesTier: "(DUU)",
 		natDexTier: "OU",
