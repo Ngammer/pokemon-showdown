@@ -2587,4 +2587,459 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "This Pokemon's Special Attack is raised by 1 stage at the end of each full turn it has been on the field.",
 		shortDesc: "This Pokemon's Sp. Atk is raised 1 stage at the end of each full turn on the field.",
 	},
+	photocollision: {
+		name: "Photocollision",
+		shortDesc: "On switch-in, this Pokemon confuses opposing Pokemon.",
+	},
+	statictouch: {
+		name: "Static Touch",
+		shortDesc: "This Pokemon's contact moves have a 20% chance of paralyzing the target.",
+	},
+	feisty: {
+		name: "Feisty",
+		shortDesc: "This Pokemon's Fighting-type moves have their power multiplied by 1.2.",
+	},
+	terrifying: {
+		name: "Terrifying",
+		shortDesc: "This Pokemon's Ghost-type moves have their power multiplied by 1.2.",
+	},
+	stormpower: {
+		name: "Storm Power",
+		desc: "If Rain Dance is active, this Pokemon's Special Attack is multiplied by 1.5 and it loses 1/16 of its maximum HP, rounded down, at the end of each turn. These effects are prevented if the Pokemon is holding a Utility Umbrella.",
+		shortDesc: "If Rain Dance is active, Sp. Atk is 1.5x; loses 1/16 max HP per turn.",
+	},
+	breeze: {
+		name: "Breeze",
+		shortDesc: "This Pokemon's Flying-type moves have their power multiplied by 1.2.",
+	},
+	specialist: {
+		name: "Specialist",
+		desc: "This Pokemon uses its higher attacking stat (Attack or Special Attack, including stat stages) for damage calculation with any damaging move.",
+		shortDesc: "Uses higher attacking stat (Atk or Sp. Atk) for any damaging move.",
+	},
+	plain: {
+		name: "Plain",
+		shortDesc: "This Pokemon's Normal-type moves have their power multiplied by 1.2.",
+	},
+	repelling: {
+		name: "Repelling",
+		shortDesc: "This Pokemon's Sp. Def is raised by 1 stage after it is damaged by a move.",
+	},
+	creep: {
+		name: "Creep",
+		desc: "This Pokemon's moves that match one of its types have their priority increased by 1, but their damage is multiplied by 0.67.",
+		shortDesc: "STAB moves get +1 priority, but deal 0.67x damage.",
+	},
+	shining: {
+		name: "Shining",
+		shortDesc: "This Pokemon's light-based moves have their power multiplied by 1.5.",
+	},
+	rocky: {
+		name: "Rocky",
+		shortDesc: "This Pokemon's Rock-type moves have their power multiplied by 1.2.",
+	},
+	scary: {
+		name: "Scary",
+		shortDesc: "On switch-in, this Pokemon lowers the Speed of opposing Pokemon by 1 stage.",
+	},
+	draconian: {
+		name: "Draconian",
+		shortDesc: "This Pokemon's Dragon-type moves have their power multiplied by 1.2.",
+	},
+	ferric: {
+		name: "Ferric",
+		shortDesc: "This Pokemon's Steel-type moves have their power multiplied by 1.2.",
+	},
+	cold: {
+		name: "Cold",
+		shortDesc: "This Pokemon's Ice-type moves have their power multiplied by 1.2.",
+	},
+	grounded: {
+		name: "Grounded",
+		shortDesc: "This Pokemon's Ground-type moves have their power multiplied by 1.2.",
+	},
+	rainbowfield: {
+		name: "Rainbow Field",
+		desc: "On switch-in, this Pokemon sets the Rainbow weather condition for 5 turns, or 8 turns if the user is holding a Weather Rock. While Rainbow is active, moves have their secondary effect chances doubled.",
+		shortDesc: "On switch-in, summons Rainbow weather for 5 turns (8 with a Weather Rock).",
+	},
+	drunk: {
+		name: "Drunk",
+		desc: "This Pokemon's damaging moves can target any adjacent Pokemon except itself, and have their power multiplied by 1.25. Whenever this Pokemon would become confused—including from its own moves such as Outrage—the confusion is immediately cured and a random stat is raised by 1 stage instead.",
+		shortDesc: "Damaging moves hit any non-self target at 1.25x power; confusion cures and boosts a random stat +1.",
+	},
+	cheerleader: {
+		name: "Cheerleader",
+		desc: "On switch-in, the first move used by an active ally gets +1 priority.",
+		shortDesc: "On switch-in, an ally's first move used gets +1 priority.",
+	},
+	steelized: {
+		name: "Steelized",
+		desc: "This Pokemon's Normal-type moves become Steel-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify.",
+		shortDesc: "Normal-type moves become Steel-type and get 1.2x power.",
+	},
+	filthy: {
+		name: "Filthy",
+		shortDesc: "This Pokemon's Poison-type moves have their power multiplied by 1.2.",
+	},
+	changestance: {
+		name: "Change Stance",
+		desc: "If this Pokemon is in a valid form for this Ability, using Cutting Ivy or Piercing Ivy changes its form and transforms the move between Cutting Ivy and Piercing Ivy.",
+		shortDesc: "Changes form and transforms Cutting/Piercing Ivy when used.",
+	},
+	reflectiveskin: {
+		name: "Reflective Skin",
+		desc: "If this Pokemon is hit by a special attack, the attacker loses 1/10 of its maximum HP, rounded down.",
+		shortDesc: "If hit by a special attack, the attacker loses 1/10 max HP.",
+	},
+	steadywinds: {
+		name: "Steady Winds",
+		desc: "On switch-in, this Pokemon sets Tailwind for its side.",
+		shortDesc: "On switch-in, this Pokemon sets Tailwind.",
+	},
+	stenchspray: {
+		name: "Stench Spray",
+		desc: "If this Pokemon is hit by an attack, the attacker is badly poisoned.",
+		shortDesc: "If hit by an attack, the attacker becomes badly poisoned.",
+	},
+	divinationorb: {
+		name: "Divination Orb",
+		desc: "On switch-in, this Pokemon schedules an attack that hits the Pokemon in its position after 5 turns for 1/4 of that target's maximum HP, rounded down.",
+		shortDesc: "On switch-in, deals 1/4 max HP to the Pokemon in this slot after 5 turns.",
+	},
+	emergentexcavation: {
+		name: "Emergent Excavation",
+		desc: "While this Pokemon has 1/2 or less of its maximum HP, its moves that match one of its types have their priority increased by 1.",
+		shortDesc: "At 1/2 max HP or less, STAB moves get +1 priority.",
+	},
+	iceclaws: {
+		name: "Ice Claws",
+		desc: "This Pokemon's contact moves have their power multiplied by 1.15 and have a 25% chance to freeze the target.",
+		shortDesc: "Contact moves get 1.15x power and a 25% chance to freeze.",
+	},
+	flarepower: {
+		name: "Flare Power",
+		desc: "While any non-fainted Pokemon on the user's side is Fire-type, this Pokemon's highest attacking stat (Attack or Special Attack) has its stat value multiplied by 1.5.",
+		shortDesc: "1.5x highest attacking stat while a non-fainted Fire-type is on the user's side.",
+	},
+	toxinsaturation: {
+		name: "Toxin Saturation",
+		desc: "This Pokemon's contact moves have a 30% chance to poison the target. If this Pokemon hits a poisoned target with an attack, it has a 20% chance to make the target flinch.",
+		shortDesc: "Contact moves 30% chance to poison; hitting a poisoned target 20% chance to flinch.",
+	},
+	courage: {
+		name: "Courage",
+		desc: "This Pokemon's Special Attack is raised by 1 stage if it attacks and KOes another Pokemon with a direct damaging move.",
+		shortDesc: "This Pokemon's Sp. Atk is raised by 1 stage if it KOs a Pokemon with a direct attack.",
+	},
+	flashfreeze: {
+		name: "Flash Freeze",
+		desc: "This Pokemon is immune to Ice-type moves. If hit by an Ice-type move, its next Ice-type move has its power doubled and freezes the target.",
+		shortDesc: "Ice immunity; next Ice move gets 2x power and freezes on hit.",
+	},
+	burstfan: {
+		name: "Burst Fan",
+		desc: "Whenever a Pokemon uses a Flying-type move, this Pokemon immediately repeats that move right after the user without consuming its own action for the turn. In Doubles, the target is chosen at random between the two opponents.",
+		shortDesc: "Repeats any Flying-type move right after use without using its action; random foe in Doubles.",
+	},
+	terrifyingdreams: {
+		name: "Terrifying Dreams",
+		desc: "At the end of each turn, sleeping Pokemon adjacent to this Pokemon lose 1/6 of their maximum HP, rounded down, and this Pokemon restores HP equal to 1/2 of the damage dealt by this effect, rounded down.",
+		shortDesc: "Sleeping foes/adjacents lose 1/6 max HP per turn; user heals 1/2 damage dealt.",
+	},
+	pointy: {
+		name: "Pointy",
+		desc: "This Pokemon's piercing moves have their power multiplied by 1.5.",
+		shortDesc: "This Pokemon's piercing moves have their power multiplied by 1.5.",
+	},
+	baconspear: {
+		name: "Bacon Spear",
+		desc: "This Pokemon's contact moves no longer make contact, and have a 20% additional chance to burn the target.",
+		shortDesc: "Contact moves don't make contact and get +20% burn chance.",
+	},
+	flameears: {
+		name: "Flame Ears",
+		desc: "This Pokemon is immune to sound-based moves and burns the user of any sound-based move used against it. Its Fire-type moves inflict Imminent Explosion; if the affected Pokemon remains active for 2 turns after the effect is applied, an explosion deals damage equal to 1/10 of its maximum HP, rounded down.",
+		shortDesc: "Sound immunity & burns sound users; Fire moves set Imminent Explosion (1/10 max HP after 2 turns).",
+	},
+	blinddrop: {
+		name: "Blind Drop",
+		desc: "Water-type moves cannot miss and cannot be redirected. Non-Water-type moves have their accuracy reduced by 10%. Ignores accuracy modifiers, including No Guard, Illuminate, and stat stage changes to accuracy.",
+		shortDesc: "Water moves can't miss/redirect; non-Water -10% acc; ignores acc/No Guard/Illuminate.",
+	},
+	piercingboost: {
+		name: "Piercing Boost",
+		desc: "This Pokemon's Speed is raised by 1 stage after it uses a piercing move.",
+		shortDesc: "This Pokemon's Speed is raised by 1 stage after using a piercing move.",
+	},
+	rockcracking: {
+		name: "Rock Cracking",
+		desc: "The first move that hits this Pokemon is absorbed by its rock coating, limiting damage to 1/8 of its maximum HP, rounded down, and setting Stealth Rock on the opposing side. On the following turn, this Pokemon has -1 priority.",
+		shortDesc: "First hit capped at 1/8 max HP, sets Stealth Rock on foe's side; -1 priority next turn.",
+	},
+	rolling: {
+		name: "Rolling",
+		desc: "After this Pokemon uses a rolling move, its next rolling move has its priority increased by 1.",
+		shortDesc: "After using a rolling move, the next rolling move gets +1 priority.",
+	},
+	strangeentry: {
+		name: "Strange Entry",
+		desc: "On switch-in, this Pokemon sets Trick Room.",
+		shortDesc: "On switch-in, this Pokemon sets Trick Room.",
+	},
+	poisoncoated: {
+		name: "Poison-Coated",
+		desc: "This Pokemon's non-contact moves poison the target.",
+		shortDesc: "Non-contact moves poison the target.",
+	},
+	naturalaffinity: {
+		name: "Natural Affinity",
+		desc: "This Pokemon's Normal-type moves become Grass-type and have their power multiplied by 1.2.",
+		shortDesc: "Normal-type moves become Grass-type and get 1.2x power.",
+	},
+	soaked: {
+		name: "Soaked",
+		desc: "This Pokemon's Normal-type moves become Water-type and have their power multiplied by 1.2.",
+		shortDesc: "Normal-type moves become Water-type and get 1.2x power.",
+	},
+	apprentice: {
+		name: "Apprentice",
+		desc: "This Pokemon's stat stages cannot be lowered by other Pokemon. Its moves have their power multiplied by 1.3, and its Speed is raised by 1 stage after it uses a move that matches one of its types.",
+		shortDesc: "Stats can't be lowered; 1.3x move power; +1 Speed after STAB moves.",
+	},
+	hydraattack: {
+		name: "Hydra Attack",
+		desc: "This Pokemon's moves hit 9 times, and secondary effect chances of its moves are reduced by 1/4. Does not trigger on Spite, Seismic Toss, Night Shade, or Psywave.",
+		shortDesc: "Moves hit 9 times; secondary chance -1/4; skips Spite, Seismic Toss, Night Shade, Psywave.",
+	},
+	spikyarmor: {
+		name: "Spiky Armor",
+		desc: "Damage taken from contact moves is multiplied by 0.75. Pokemon making contact with this Pokemon lose 1/8 of their maximum HP, rounded down.",
+		shortDesc: "Contact moves deal 0.75x damage; attackers making contact lose 1/8 max HP.",
+	},
+	amplifier: {
+		name: "Amplifier",
+		desc: "This Pokemon's sound-based moves have their power multiplied by 1.5, and in Doubles they target only both opposing Pokemon.",
+		shortDesc: "Sound moves get 1.5x power and hit both foes only in Doubles.",
+	},
+	putrefactor: {
+		name: "Putrefactor",
+		desc: "This Pokemon's Dark-type moves inflict the volatile status condition Putrefaction on the target. If the affected Pokemon does not switch out within 8 turns, it faints.",
+		shortDesc: "Dark moves inflict Putrefaction; target faints if it doesn't switch in 8 turns.",
+	},
+	teleporter: {
+		name: "Teleporter",
+		desc: "When this Pokemon's HP drops to 1/2 or less of its maximum HP, it forces the opposing Pokemon to switch out to a random Pokemon.",
+		shortDesc: "At 1/2 max HP or less, forces the foe to switch to a random Pokemon.",
+	},
+	steamreaction: {
+		name: "Steam Reaction",
+		desc: "This Pokemon's moves reset the target's stat stages to 0.",
+		shortDesc: "This Pokemon's moves reset the target's stat stages to 0.",
+	},
+	energyexchange: {
+		name: "Energy Exchange",
+		desc: "This Pokemon's Electric-type moves have their power multiplied by 1.5 during Sunlight, and its Fire-type moves have their power multiplied by 1.5 during Electric Terrain.",
+		shortDesc: "Electric moves get 1.5x power in Sun; Fire moves get 1.5x power in Electric Terrain.",
+	},
+	foresttrap: {
+		name: "Forest Trap",
+		desc: "If this Pokemon is hit on switch-in, it strikes the attacker with a 100-base-power physical Grass-type move named Forest Trap that traps the target.",
+		shortDesc: "If hit on switch-in, uses 100-BP physical Grass move Forest Trap to trap foe.",
+	},
+	invernalbody: {
+		name: "Invernal Body",
+		desc: "This Pokemon takes 0.5x damage from Water-, Fire-, Grass-, and Dragon-type moves.",
+		shortDesc: "Takes 0.5x damage from Water, Fire, Grass, and Dragon moves.",
+	},
+	toxicslime: {
+		name: "Toxic Slime",
+		desc: "When hit by an attack from an opponent, this Pokemon and the attacker become poisoned. While poisoned, this Pokemon restores 1/10 of its maximum HP, rounded down, each turn.",
+		shortDesc: "Hit by foe: poisons both; restores 1/10 max HP/turn while poisoned.",
+	},
+	steammaster: {
+		name: "Steam Master",
+		desc: "This Pokemon is immune to Water- and Fire-type moves. When hit by a Water-type move, its Speed is raised by 1 stage; when hit by a Fire-type move, its Special Attack is raised by 1 stage. Its damaging moves reset the target's stat stages to 0.",
+		shortDesc: "Water/Fire immune (+1 Spe on Water, +1 SpA on Fire); attacks reset foe's stat stages.",
+	},
+	pattern: {
+		name: "Pattern",
+		desc: "This Pokemon's effect depends on its Vivillon form, multiplying the power of matching move types by 1.33x: Meadow (Fairy, Grass), Icy Snow (Ice, Fairy), Polar (Ice, Water), Tundra (Ice, Rock), Continental (Ground, Water), Garden (Grass, Water), Elegant (Fairy, Normal), Modern (Steel, Normal), Marine (Water, Normal), Archipelago (Water, Rock), High Plains (Ground, Grass), Sandstorm (Ground, Rock), River (Water, Fairy), Monsoon (Fairy, Dark), Savanna (Ground, Fire), Sun (Fairy, Fire), Ocean (Water, Ghost), Jungle (Grass, Ghost), Fancy (Fairy, Psychic), and Poke Ball (Steel, Electric).",
+		shortDesc: "Boosts two move types by 1.33x based on Vivillon form.",
+	},
+	magicfur: {
+		name: "Magic Fur",
+		desc: "This Pokemon's Special Defense is doubled.",
+		shortDesc: "This Pokemon's Special Defense is doubled.",
+	},
+	heavystunning: {
+		name: "Heavy Stunning",
+		desc: "This Pokemon's slamming moves have a 30% chance to make the target flinch.",
+		shortDesc: "Slamming moves have a 30% chance to flinch the target.",
+	},
+	icecracking: {
+		name: "Ice Cracking",
+		desc: "After this Pokemon hits with a contact move, the target takes additional damage equal to 1/8 of its maximum HP, rounded down.",
+		shortDesc: "After hitting with a contact move, target takes 1/8 max HP extra damage.",
+	},
+	selfdefense: {
+		name: "Self-Defense",
+		desc: "If this Pokemon is hit by an attack and survives, the attacker takes damage equal to 1/4 of the damage dealt, rounded down.",
+		shortDesc: "If hit and survives, attacker takes 1/4 of damage dealt.",
+	},
+	fighterspirit: {
+		name: "Fighter Spirit",
+		desc: "This Pokemon's Normal-type moves become Fighting-type and have their power multiplied by 1.2.",
+		shortDesc: "Normal-type moves become Fighting-type and get 1.2x power.",
+	},
+	devourer: {
+		name: "Devourer",
+		desc: "On switch-in, this Pokemon consumes the held items of Pokemon on the field and raises a random stat by 1 stage. If the item it consumes is a Berry, its effect is triggered.",
+		shortDesc: "On switch-in, consumes items on field (+1 random stat); triggers Berry effect.",
+	},
+	bomber: {
+		name: "Bomber",
+		desc: "This Pokemon's explosion-based moves have their power multiplied by 1.75, at the cost of losing 15% of its maximum HP, rounded down.",
+		shortDesc: "Explosion moves get 1.75x power; user loses 15% max HP.",
+	},
+	seaopera: {
+		name: "Sea Opera",
+		desc: "This Pokemon's sound-based moves become Water-type moves. Water-type allies targeted by this Pokemon's sound-based moves restore 1/4 of their maximum HP, rounded down, instead of taking damage.",
+		shortDesc: "Sound moves become Water-type; heal Water allies 1/4 max HP if targeted.",
+	},
+	foolproofarcher: {
+		name: "Foolproof Archer",
+		desc: "This Pokemon's non-contact moves cannot miss, and its piercing moves have their power multiplied by 1.5.",
+		shortDesc: "Non-contact moves can't miss; piercing moves get 1.5x power.",
+	},
+	combatarcher: {
+		name: "Combat Archer",
+		desc: "Damage taken from contact moves is multiplied by 0.75, and this Pokemon's piercing moves have their power multiplied by 1.5.",
+		shortDesc: "Contact moves deal 0.75x damage; piercing moves get 1.5x power.",
+	},
+	foulwrestler: {
+		name: "Foul Wrestler",
+		desc: "This Pokemon's punch and charge moves have a 30% chance to lower the target's Defense by 1 stage per hit.",
+		shortDesc: "Punch/Slamming moves have a 30% chance per hit to lower foe's Defense.",
+	},
+	foongusaffinity: {
+		name: "Foongus Affinity",
+		desc: "This Pokemon takes 0.5x damage from Poison-type moves. Its powder moves have a 100% chance to poison, paralyze, or put their targets to sleep.",
+		shortDesc: "0.5x Poison damage; powder moves 100% poison/paralyze/sleep.",
+	},
+	vibrantscales: {
+		name: "Vibrant Scales",
+		desc: "This Pokemon's sound-based moves have their power multiplied by 1.3, and damage taken from the first move that hits it is reduced by 1/3.",
+		shortDesc: "Sound moves get 1.3x power; first hit taken deals 2/3 damage.",
+	},
+	overload: {
+		name: "Overload",
+		desc: "While this Pokemon is active, Normal-type moves become Electric-type moves. This Pokemon's Electric-type moves deal neutral damage to Ground-type Pokemon.",
+		shortDesc: "Normal moves become Electric; Electric moves hit Ground neutrally.",
+	},
+	innerenergy: {
+		name: "Inner Energy",
+		desc: "This Pokemon's Special Attack is doubled.",
+		shortDesc: "This Pokemon's Special Attack is doubled.",
+	},
+	formation: {
+		name: "Formation",
+		desc: "For the first 6 turns this Pokemon is active in battle, all of its stats are multiplied by 1.25.",
+		shortDesc: "All stats get 1.25x for the user's first 6 active turns.",
+	},
+	spiritofjungle: {
+		name: "Spirit Of Jungle",
+		desc: "When hit by an attack, this Pokemon summons Grassy Terrain. While Grassy Terrain is active, this Pokemon's Speed is multiplied by 1.3.",
+		shortDesc: "Hit: sets Grassy Terrain; 1.3x Speed in Grassy Terrain.",
+	},
+	charming: {
+		name: "Charming",
+		desc: "This Pokemon's damaging moves have a 40% chance to infatuate the target.",
+		shortDesc: "Damaging moves have a 40% chance to infatuate the target.",
+	},
+	loveshell: {
+		name: "Love Shell",
+		desc: "On switch-in, this Pokemon infatuates opposing Pokemon.",
+		shortDesc: "On switch-in, infatuates opposing Pokemon.",
+	},
+	euphoricmetalhead: {
+		name: "Euphoric Metalhead",
+		desc: "Contact moves deal neutral damage to this Pokemon, bypassing type effectiveness.",
+		shortDesc: "Contact moves always deal neutral damage to this Pokemon.",
+	},
+	rhythmic: {
+		name: "Rhythmic",
+		desc: "Each time this Pokemon uses a sound-based move, all of its stats are multiplied by 1.05. This Pokemon's sound-based moves use its highest attacking stat.",
+		shortDesc: "Sound moves use highest Atk/SpA; +1.05x all stats per sound move used.",
+	},
+	suctionwrench: {
+		name: "Suction Wrench",
+		desc: "If an opposing Pokemon uses a move that causes it to switch out, this Pokemon attacks it before it switches out.",
+		shortDesc: "Attacks an opposing Pokemon before it switches out via a move.",
+	},
+	electricrush: {
+		name: "Electric Rush",
+		desc: "This Pokemon's moves gain +1 priority while it is grounded and Electric Terrain is active.",
+		shortDesc: "+1 priority to moves while grounded in Electric Terrain.",
+	},
+	berryfactory: {
+		name: "Berry Factory",
+		desc: "At the end of each turn, this Pokemon eats a random Berry and triggers its effect.",
+		shortDesc: "At the end of each turn, eats a random Berry.",
+	},
+	weaver: {
+		name: "Weaver",
+		desc: "Hitting a target with any move lowers the target's Speed by 1 stage and has a 30% chance to trap it.",
+		shortDesc: "Moves lower foe's Speed by 1; 30% chance to trap.",
+	},
+	oilspill: {
+		name: "Oil Spill",
+		desc: "On switch-in, this Pokemon sets a layer of Oil Spill on the opposing side of the field.",
+		shortDesc: "On switch-in, sets Oil Spill on the opposing side.",
+	},
+	spikydebris: {
+		name: "Spiky Debris",
+		desc: "When hit by a contact move, this Pokemon sets a layer of Spikes on the opposing side of the field.",
+		shortDesc: "Hit by a contact move: sets a layer of Spikes on foe's side.",
+	},
+	blacksmoke: {
+		name: "Black Smoke",
+		desc: "For the first 8 turns this Pokemon is active, at the end of each turn, a random stat of every other active Pokemon is lowered by 1 stage. After 8 turns, it has no effect.",
+		shortDesc: "First 8 turns: lowers 1 random stat of other active foes/allies by 1 each turn.",
+	},
+	buffet: {
+		name: "Buffet",
+		desc: "Combines the effects of Water Veil, Swift Swim, and Rain Dish: this Pokemon cannot be burned, its Speed is doubled in rain, and it restores 1/16 of its max HP at the end of each turn in rain.",
+		shortDesc: "Water Veil + Swift Swim + Rain Dish effects combined.",
+	},
+	screaming: {
+		name: "Screaming",
+		desc: "This Pokemon's sound-based moves confuse the target and have a 15% chance to make it flinch.",
+		shortDesc: "Sound moves confuse the target; 15% chance to flinch.",
+	},
+	ironpalm: {
+		name: "Iron Palm",
+		desc: "This Pokemon's palm moves have 1.25x power and a 30% chance to make the target flinch.",
+		shortDesc: "Palm moves get 1.25x power and a 30% chance to flinch.",
+	},
+	noxious: {
+		name: "Noxious",
+		desc: "This Pokemon's Normal-type moves become Poison-type and have their power multiplied by 1.2.",
+		shortDesc: "Normal-type moves become Poison-type and get 1.2x power.",
+	},
+	burningskin: {
+		name: "Burning Skin",
+		desc: "This Pokemon's Normal-type moves become Fire-type and have their power multiplied by 1.2.",
+		shortDesc: "Normal-type moves become Fire-type and get 1.2x power.",
+	},
+	metalbreaker: {
+		name: "Metal Breaker",
+		desc: "This Pokemon's Steel-type moves are super effective against Steel-type Pokemon.",
+		shortDesc: "Steel-type moves are super effective against Steel.",
+	},
+	poisonplot: {
+		name: "Poison Plot",
+		desc: "Lowers the Attack and Special Attack of poisoned Pokemon by 1 stage each and confuses them.",
+		shortDesc: "Lowers Atk and SpA of poisoned Pokemon by 1; confuses them.",
+	},
 };
