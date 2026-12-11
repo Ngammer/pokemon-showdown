@@ -2368,7 +2368,7 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	souleater: {
 		name: "Soul Eater",
 		desc: "This Pokemon's moves have their power multiplied by 1+(X*0.055), where X is the total number of times any Pokemon has fainted when this Ability became active, and X cannot be greater than 10.",
-		shortDesc: "This Pokemon's moves have 5% more power for each fainted Pokemon, up to 10 Pokemon.",
+		shortDesc: "This Pokemon's moves have 5.5% more power for each fainted Pokemon, up to 10 Pokemon.",
 
 		activate: "  [POKEMON] gained strength from the fallen!",
 	},
@@ -2496,7 +2496,7 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		shortDesc: "At less than 50% HP, shell explodes with 40 BP move, changes form.",
 	},
 	forestsage: {
-		name: "Unstable Shell",
+		name: "Forest Sage",
 		shortDesc: "Combination of the Sage and Forest Guardian Abilities.",
 	},
 	triumphalentry: {
@@ -2519,5 +2519,72 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		name: "Resilience",
 		desc: "If this Pokemon has a non-volatile status condition, its Special Attack is multiplied by 1.5. This Pokemon's special attacks ignore the freeze effect of halving damage.",
 		shortDesc: "If this Pokemon is statused, its Special Attack is 1.5x; ignores freeze halving special damage.",
+	},
+	prism: {
+		name: "Prism",
+		shortDesc: "When hit by a Light move, hits both foes with a reflected attack.",
+	},
+	mossy: {
+		name: "Mossy",
+		shortDesc: "When hit by a contact move, seeds the attacker with Leech Seed.",
+	},
+	abduction: {
+		name: "Abduction",
+		shortDesc: "Opponents switching out lose 25% of their max HP before switching.",
+	},
+	climatologist: {
+		name: "Climatologist",
+		desc: "Effect depends on this Pokemon's primary type: Water acts like Rain Dance and disables Fire-type moves; Fire acts like Sunny Day and disables Water-type moves; Ice acts like Snow and removes Ice-type weaknesses. Weather Ball is always active.",
+		shortDesc: "Effect by primary type: Water/Fire weather + blocks opposite; Ice removes weaknesses. Weather Ball active.",
+	},
+	tangle: {
+		name: "Tangle",
+		shortDesc: "Traps opponents hit by non-contact moves.",
+	},
+	armorpiercing: {
+		name: "Armor Piercing",
+		desc: "This Pokemon's moves ignore substitutes, screens, and the target's positive Defense and Special Defense stat stages.",
+		shortDesc: "Moves bypass substitutes/screens and ignore target's positive Def/Sp. Def stages.",
+	},
+	legflipper: {
+		name: "Leg Flipper",
+		shortDesc: "This Pokemon's Attack and Speed are multiplied by 1.5.",
+	},
+	shieldheart: {
+		name: "Shield Heart",
+		desc: "On switch-in, this Pokemon infatuates opposing Pokemon. This Pokemon and its allies deal 1.5x damage to infatuated Pokemon.",
+		shortDesc: "On switch-in, infatuates foes. User and allies deal 1.5x damage to infatuated targets.",
+	},
+	heating: {
+		name: "Heating",
+		desc: "While this Pokemon is active, the power of Ice- and Water-type moves used by active Pokemon is multiplied by 0.5, and the power of Fire-type moves used by active Pokemon is multiplied by 1.5.",
+		shortDesc: "While active, Ice/Water moves have 0.5x power and Fire moves have 1.5x power.",
+	},
+	dragonfruit: {
+		name: "Dragon Fruit",
+		desc: "Each time this Pokemon is hit by an attack, including after each hit of a multi-hit move, this Pokemon and its ally restore 25% of their max HP; if at full HP, a random stat is raised by 1 stage instead.",
+		shortDesc: "On hit (incl. each multi-hit), user/ally heal 25% max HP or +1 random stat at full HP.",
+	},
+	frozenbody: {
+		name: "Frozen Body",
+		shortDesc: "50% chance a Pokemon making contact with this Pokemon will be frozen.",
+	},
+	magical: {
+		name: "Magical",
+		shortDesc: "This Pokemon's Fairy-type moves have their power multiplied by 1.2.",
+	},
+	percussion: {
+		name: "Percussion",
+		shortDesc: "This Pokemon's sound-based moves lower the target's Defense or Sp. Def by 1 stage.",
+	},
+	mineralize: {
+		name: "Mineralize",
+		desc: "This Pokemon's Normal-type moves become Rock-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
+		shortDesc: "This Pokemon's Normal-type moves become Rock type and have 1.2x power.",
+	},
+	stress: {
+		name: "Stress",
+		desc: "This Pokemon's Special Attack is raised by 1 stage at the end of each full turn it has been on the field.",
+		shortDesc: "This Pokemon's Sp. Atk is raised 1 stage at the end of each full turn on the field.",
 	},
 };

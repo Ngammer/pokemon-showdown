@@ -547,7 +547,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	electricseed: {
 		name: "Electric Seed",
-		shortDesc: "If the terrain is Electric Terrain, raises holder's Defense by 1 stage. Single use. 1.5x Electric Moves 1 turn",
+		shortDesc: "On Electric Terrain, +1 Def; 1.5x Electric moves on first turn after switch-in. Single use.",
 	},
 	electriumz: {
 		name: "Electrium Z",
@@ -818,8 +818,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	grassyseed: {
 		name: "Grassy Seed",
-		shortDesc: "If the terrain is Grassy Terrain, raises holder's Defense by 1 stage. Single use. 1.5x Grass Moves 1 turn",
-	},
+		shortDesc: "On Grassy Terrain, +1 Def; 1.5x Grass moves on first turn after switch-in. Single use.",	},
 	greatball: {
 		name: "Great Ball",
 		shortDesc: "Activates the Effect Spore Ability upon entering the field.",
@@ -1325,7 +1324,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	mistyseed: {
 		name: "Misty Seed",
-		shortDesc: "If the terrain is Misty Terrain, raises holder's Sp. Def by 1 stage. Single use. 1.5x Fairy Moves 1 turn",
+		shortDesc: "On Misty Terrain, +1 Sp. Def; 1.5x Fairy moves on first turn after switch-in. Single use.",
 	},
 	moonball: {
 		name: "Moon Ball",
@@ -1556,7 +1555,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	psychicseed: {
 		name: "Psychic Seed",
-		shortDesc: "If the terrain is Psychic Terrain, raises holder's Sp. Def by 1 stage. Single use. 1.5x Psychic Moves 1 turn",
+		shortDesc: "On Psychic Terrain, +1 Sp. Def; 1.5x Psychic moves on first turn after switch-in. Single use.",
 	},
 	psychiumz: {
 		name: "Psychium Z",

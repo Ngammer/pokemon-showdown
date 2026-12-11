@@ -185,6 +185,10 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Has a 30% chance to lower the target's Speed by 1 stage.",
 		shortDesc: "30% chance to lower the target's Speed by 1.",
 	},
+	archaicnoise: {
+		name: "Archaic Noise",
+		shortDesc: "No additional effect.",
+	},
 	armorcannon: {
 		name: "Armor Cannon",
 		desc: "Lowers the user's Defense and Special Defense by 1 stage.",
@@ -262,6 +266,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Astral Barrage",
 		desc: "No additional effect.",
 		shortDesc: "No additional effect. Hits adjacent foes.",
+	},
+	astralcollision: {
+		name: "Astral Collision",
+		desc: "Has a 30% chance to confuse the target.",
+		shortDesc: "30% chance to confuse the target.",
 	},
 	attackorder: {
 		name: "Attack Order",
@@ -1305,6 +1314,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "If this attack does not miss, the effects of Reflect, Light Screen, and Aurora Veil end for the target's side of the field before damage is calculated.",
 		shortDesc: "Destroys screens, unless the target is immune.",
 	},
+	cuttingivy: {
+		name: "Cutting Ivy",
+		desc: "Changes Aegislash-Johto into its Splinter forme when used and transforms this move.",
+		shortDesc: "Aegislash-Johto: Splinter forme; transforms move.",
+	},
 	cyclonsphere: {
 		name: "Cyclon Sphere",
 		desc: "Lowers the target evasiveness by 1 stages.",
@@ -1314,6 +1328,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Darkest Lariat",
 		desc: "Ignores the target's stat stage changes, including evasiveness.",
 		shortDesc: "Ignores the target's stat stage changes.",
+	},
+	darknessgem: {
+		name: "Darkness Gem",
+		desc: "Inflicts Blindness on the target when the attack lands. While blinded, the Pokémon cannot choose the target of its moves except those targeting itself or the field, and cannot switch out or flee. Lasts 2 turns, or 3 turns if holding Sunglasses.",
+		shortDesc: "Applies Blindness on hit; traps and locks targets.",
 	},
 	darkpulse: {
 		name: "Dark Pulse",
@@ -1936,6 +1955,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Eternabeam",
 		shortDesc: "Cannot be selected the turn after it's used.",
 	},
+	evaporationpulse: {
+		name: "Evaporation Pulse",
+		desc: "Has a 10% chance to lower the target's Special Defense by 1 stage.",
+		shortDesc: "10% chance to lower the target's Sp. Def by 1.",
+	},
 	expandingforce: {
 		name: "Expanding Force",
 		desc: "If the current terrain is Psychic Terrain and the user is grounded, this move hits all opposing Pokemon and has its power multiplied by 1.5.",
@@ -2242,8 +2266,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	fling: {
 		name: "Fling",
-		desc: "The power and effect of this move depend on the user's held item. The item is not lost. Fails if the user has no held item, if the user has the Klutz Ability, or if Embargo or Magic Room is in effect.",
-		shortDesc: "Flings item without losing it; effect varies.",
+		desc: "Secondary effect depends on the user's held item without consuming it: Dawn Stone gives a 50% chance to confuse the target; Dusk Stone gives a 25% chance to curse the target; Fire Stone gives a 25% chance to burn the target; Float Stone applies the Magnet Rise effect; Hard Stone gives a 20% chance to summon Sandstorm; Ice Stone gives a 20% chance to summon Snow; Leaf Stone gives a 20% chance to seed the target with Leech Seed; Moon Stone gives a 50% chance to infatuate the target; Oval Stone strikes again at 20% power; Shiny Stone deals 50% more damage if the user is a Fairy type; Sun Stone gives a 20% chance to summon Sunny Day; Thunder Stone gives a 25% chance to paralyze the target; Water Stone gives a 20% chance to summon Rain Dance.",
+		shortDesc: "Secondary effect varies by held item; keeps item.",
 		gen4: {
 			desc: "The power of this move is based on the user's held item. The held item is lost and it activates for the target if applicable. If the target avoids this move by protecting itself, the user's held item is still lost. The user can regain a thrown item with Recycle. Fails if the user has no held item, if the held item cannot be thrown, or if the user is under the effect of Embargo.",
 		},
@@ -2520,6 +2544,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Raises the user's Attack and Special Attack by 1 stage. Raises them by 2 stages if the user has Plus or Minus.",
 		shortDesc: "+1 Atk, SpA; +2 if user has Plus or Minus.",
 	},
+	gemcrash: {
+		name: "Gem Crash",
+		desc: "If the target lost HP, the user takes recoil damage equal to 1/3 the HP lost by the target, rounded half up, but not less than 1 HP.",
+		shortDesc: "Has 1/3 recoil.",
+	},
 	genesissupernova: {
 		name: "Genesis Supernova",
 		desc: "If this move is successful, the terrain becomes Psychic Terrain.",
@@ -2551,6 +2580,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	gigatonhammer: {
 		name: "Gigaton Hammer",
 		shortDesc: "Cannot be selected the turn after it's used.",
+	},
+	gigatonspikedmace: {
+		name: "Shedding Claws",
+		desc: "Sets 2 layers of Spikes on the opposing side of the field if the attack hits. Cannot be used consecutively.",
+		shortDesc: "Sets 2 Spikes layers on hit; no consecutive use.",
 	},
 	gigavolthavoc: {
 		name: "Gigavolt Havoc",
@@ -3679,6 +3713,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Leaf Blade",
 		desc: "Has a higher chance for a critical hit.",
 		shortDesc: "High critical hit ratio.",
+	},
+	leafdance: {
+		name: "Leaf Dance",
+		desc: "Raises the user's Defense, Speed, and Special Attack by 1 stage each.",
+		shortDesc: "Raises user's Def, Spe, and Sp. Atk by 1 stage.",
 	},
 	leafstorm: {
 		name: "Leaf Storm",
@@ -4846,6 +4885,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "This move becomes a physical attack if the user's Attack is greater than its Special Attack, including stat stage changes. This move and its effects ignore the Abilities of other Pokemon.",
 		shortDesc: "Physical if user's Atk > Sp. Atk. Ignores Abilities.",
 	},
+	piercingivy: {
+		name: "Piercing Ivy",
+		desc: "Changes Aegislash-Johto into its Axe forme when used and transforms this move.",
+		shortDesc: "Aegislash-Johto: Axe forme; transforms move.",
+	},
 	pikapapow: {
 		name: "Pika Papow",
 		desc: "Power is equal to the greater of (user's Happiness * 2/5), rounded down, or 1.",
@@ -5432,6 +5476,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Cures the user of any non-volatile status condition and restores 25% of its maximum HP, rounded down.",
 		shortDesc: "Cures user's status and restores 25% max HP.",
 	},
+	regicode: {
+		name: "Regi Code",
+		desc: "Historical Terrain: Using a move of a specific type triggers an extra effect: Steel sets a Steel Spike on the opposing side; Dragon doubles move power but the user loses 20% of its max HP; Electric sets an Ion Deluge hazard; Ice summons Snow; Normal hits neutrally against all types; Rock summons Sandstorm.",
+		shortDesc: "Summons Historical Terrain.",
+	},
 	relicsong: {
 		name: "Relic Song",
 		desc: "Has a 10% chance to cause the target to fall asleep. If this move is successful on at least one target and the user is a Meloetta, it changes to Pirouette Forme if it is currently in Aria Forme, or changes to Aria Forme if it is currently in Pirouette Forme. This forme change does not happen if the Meloetta has the Sheer Force Ability. The Pirouette Forme reverts to Aria Forme when Meloetta is not active.",
@@ -5900,6 +5949,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	shatteredpsyche: {
 		name: "Shattered Psyche",
 		shortDesc: "Power is equal to the base move's Z-Power.",
+	},
+	sheddingclaws: {
+		name: "Shedding Claws",
+		desc: "Hits twice. If the first hit breaks the target's substitute, it will take damage for the second hit. In Double Battles, this move attempts to hit the targeted Pokemon and its ally once each. If hitting one of these Pokemon would be prevented by immunity, protection, semi-invulnerability, an Ability, or accuracy, it attempts to hit the other Pokemon twice instead. If this move is redirected, it hits that target twice.",
+		shortDesc: "Hits twice. Doubles: Tries to hit each foe once.",
 	},
 	shedtail: {
 		name: "Shed Tail",
@@ -7725,7 +7779,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	wildcharge: {
 		name: "Wild Charge",
-		desc: "If the target lost HP, the user takes recoil damage equal to 1/4 the HP lost by the target, rounded half up, but not less than 1 HP.",
+		desc: "If the target lost HP, the user takes recoil damage equal to 1/3 the HP lost by the target, rounded half up, but not less than 1 HP.",
 		shortDesc: "Has 1/3 recoil.",
 	},
 	willowisp: {
