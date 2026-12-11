@@ -83,8 +83,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	aromaveil: {
 		name: "Aroma Veil",
-		desc: "This Pokemon and its allies cannot become affected by Attract, Disable, Encore, Heal Block, Taunt, or Torment.",
-		shortDesc: "Protects user/allies from Attract, Disable, Encore, Heal Block, Taunt, and Torment.",
+		desc: "This Pokemon is immune to volatile status conditions, and its wind-based moves restore 50% of an ally's maximum HP in Double Battles.",
+		shortDesc: "Immune to volatile status; wind moves heal 50% HP to an ally in Doubles.",
 
 		block: "  [POKEMON] is protected by an aromatic veil!",
 	},
@@ -328,15 +328,15 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	dazzling: {
 		name: "Dazzling",
-		desc: "Priority moves used by opposing Pokemon targeting this Pokemon or its allies are prevented from having an effect.",
-		shortDesc: "This Pokemon and its allies are protected from opposing priority moves.",
+		desc: "While this Pokemon is active, opponents' moves that have increased priority against it are prevented from executing. On the turn this Pokemon switches in, it cannot be inflicted with a major status condition.",
+		shortDesc: "Blocks priority moves; immune to status on switch-in turn.",
 
 		block: "#damp",
 	},
 	defeatist: {
 		name: "Defeatist",
-		desc: "While this Pokemon has 1/2 or less of its maximum HP, its Attack and Special Attack are halved.",
-		shortDesc: "While this Pokemon has 1/2 or less of its max HP, its Attack and Sp. Atk are halved.",
+		desc: "While this Pokemon has 1/2 or less of its maximum HP, its moves deal 25% recoil damage, and once active under this condition, it gains +1 priority every 3 turns.",
+		shortDesc: "At 50% or less HP: moves deal 25% recoil; +1 priority every 3 turns once active.",
 	},
 	defiant: {
 		name: "Defiant",
@@ -413,15 +413,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	effectspore: {
 		name: "Effect Spore",
-		desc: "30% chance a Pokemon making contact with this Pokemon will be poisoned, paralyzed, or fall asleep.",
-		shortDesc: "30% chance of poison/paralysis/sleep on others making contact with this Pokemon.",
-		gen4: {
-			desc: "30% chance a Pokemon making contact with this Pokemon will be poisoned, paralyzed, or fall asleep. This effect does not happen if this Pokemon did not lose HP from the attack.",
-		},
-		gen3: {
-			desc: "10% chance a Pokemon making contact with this Pokemon will be poisoned, paralyzed, or fall asleep. This effect does not happen if this Pokemon did not lose HP from the attack.",
-			shortDesc: "10% chance of poison/paralysis/sleep on others making contact with this Pokemon.",
-		},
+		desc: "This Pokemon has a 45% chance to inflict a status condition on contact: 15% chance of paralysis, 15% chance of poison, and 15% chance of sleep.",
+		shortDesc: "45% chance on contact to paralyze, poison, or sleep (15% each).",
 	},
 	electricsurge: {
 		name: "Electric Surge",
@@ -490,8 +483,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	flareboost: {
 		name: "Flare Boost",
-		desc: "While this Pokemon is burned, the power of its special attacks is multiplied by 1.5.",
-		shortDesc: "While this Pokemon is burned, its special attacks have 1.5x power.",
+		desc: "While burned, this Pokemon takes no burn damage, and its Special Attack and Speed each rise by 1 stage every two turns while burned, starting on the turn immediately after it is burned.",
+		shortDesc: "No burn damage; +1 SpA and Spe every 2 turns while burned (starts next turn).",
 	},
 	flashfire: {
 		name: "Flash Fire",
@@ -644,16 +637,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	healer: {
 		name: "Healer",
-		desc: "On switch-in, this Pokemon's allies have their non-volatile status condition cured.",
-		shortDesc: "On switch-in, this Pokemon's allies have their status cured.",
-		champions: {
-			desc: "50% chance this Pokemon's ally has its non-volatile status condition cured at the end of each turn.",
-			shortDesc: "50% chance this Pokemon's ally has its status cured at the end of each turn.",
-		},
-		gen6: {
-			desc: "30% chance each of this Pokemon's adjacent allies has its non-volatile status condition cured at the end of each turn.",
-			shortDesc: "30% chance each adjacent ally has its status cured at the end of each turn.",
-		},
+		desc: "On switch-in, cures status conditions of active allies. At the end of each turn, has a 33% chance to cure a status condition of each Pokemon in the user's party.",
+		shortDesc: "On switch-in: cures allies' status. End of turn: 33% chance to cure party status.",
 	},
 	heatproof: {
 		name: "Heatproof",
@@ -684,8 +669,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	hungerswitch: {
 		name: "Hunger Switch",
-		desc: "If this Pokemon is a Morpeko, it changes formes between its Full Belly Mode and Hangry Mode at the end of each turn.",
-		shortDesc: "If Morpeko, it changes between Full Belly and Hangry Mode at the end of each turn.",
+		desc: "If this Pokemon is a Morpeko, it changes between Full Belly Mode and Hangry Mode at the end of each turn. While holding a Berry, its effect activates each time it changes form; if it loses its Berry, the effect cannot be activated.",
+		shortDesc: "Morpeko changes form at end of turn; Berry activates effect on form change (disabled if lost).",
 	},
 	hustle: {
 		name: "Hustle",
@@ -836,8 +821,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	klutz: {
 		name: "Klutz",
-		desc: "This Pokemon's held item has no effect. This Pokemon cannot use Fling successfully. Macho Brace, Power Anklet, Power Band, Power Belt, Power Bracer, Power Lens, and Power Weight still have their effects.",
-		shortDesc: "This Pokemon's held item has no effect, except Macho Brace. Fling cannot be used.",
+		desc: "On switch-in, this Pokemon becomes confused and raises its Attack by 1 stage.",
+		shortDesc: "On switch-in: becomes confused and +1 Atk.",
 	},
 	leafguard: {
 		name: "Leaf Guard",
@@ -901,14 +886,13 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	lingeringaroma: {
 		name: "Lingering Aroma",
-		desc: "Pokemon making contact with this Pokemon have their Ability changed to Lingering Aroma. Does not affect Pokemon with the As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Lingering Aroma, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Zen Mode, or Zero to Hero Abilities.",
-		shortDesc: "Making contact with this Pokemon has the attacker's Ability become Lingering Aroma.",
-		gen8: {
-			desc: "Pokemon making contact with this Pokemon have their Ability changed to Lingering Aroma. Does not affect Pokemon with the As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Lingering Aroma, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, or Zen Mode Abilities.",
-		},
+		desc: "Pokemon making contact with this Pokemon have their Ability replaced with Lingering Aroma. In Double Battles, opponents' moves target this Pokemon if able.",
+		shortDesc: "Contact copies Ability; forces opponent targeting in Doubles.",
 
 		changeAbility: "  A lingering aroma clings to [TARGET]!",
 	},
+
+	
 	liquidooze: {
 		name: "Liquid Ooze",
 		shortDesc: "This Pokemon damages those draining HP from it for as much as they would heal. 30% to badly poison if being drained. This Pokemon's Poison-type moves have their power multiplied by 1.1.",
@@ -920,8 +904,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	liquidvoice: {
 		name: "Liquid Voice",
-		desc: "This Pokemon's sound-based moves become Water-type moves. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
-		shortDesc: "This Pokemon's sound-based moves become Water type.",
+		desc: "This Pokemon's sound-based moves become Water-type, have their power multiplied by 1.1, and have a 20% chance to confuse the target.",
+		shortDesc: "Sound moves become Water-type, get 1.1x power, and 20% chance to confuse.",
 	},
 	longreach: {
 		name: "Long Reach",
@@ -1060,8 +1044,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	motordrive: {
 		name: "Motor Drive",
-		desc: "This Pokemon is immune to Electric-type moves and raises its Speed by 1 stage when hit by an Electric-type move.",
-		shortDesc: "This Pokemon's Speed is raised 1 stage if hit by an Electric move; Electric immunity.",
+		desc: "This Pokemon is immune to Electric-type moves and raises its Speed by 1 stage when hit by an Electric-type move. The next Electric-type move this Pokemon uses after this ability activates has its power multiplied by 1.25.",
+		shortDesc: "Electric immune; +1 Spe on Electric hit; next Electric move gets 1.25x power.",
 	},
 	moxie: {
 		name: "Moxie",
@@ -1106,8 +1090,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	myceliummight: {
 		name: "Mycelium Might",
-		desc: "This Pokemon's Status moves ignore certain Abilities of other Pokemon, and go last among Pokemon using the same or greater priority moves.",
-		shortDesc: "This Pokemon's Status moves go last in their priority bracket and ignore Abilities.",
+		desc: "Status moves used by this Pokemon never miss, but it moves last within its priority bracket.",
+		shortDesc: "Status moves never miss; moves last in priority.",
 	},
 	naturalcure: {
 		name: "Natural Cure",
@@ -1362,7 +1346,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	propellertail: {
 		name: "Propeller Tail",
-		shortDesc: "This Pokemon's moves cannot be redirected to a different target by any effect.",
+		desc: "This Pokemon's moves cannot be redirected by effects that change targets, and tail-based moves raise its Speed by 1 stage.",
+		shortDesc: "Moves cannot be redirected; tail moves give +1 Spe.",
 	},
 	protean: {
 		name: "Protean",
@@ -1413,11 +1398,12 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	queenlymajesty: {
 		name: "Queenly Majesty",
-		desc: "Priority moves used by opposing Pokemon targeting this Pokemon or its allies are prevented from having an effect.",
-		shortDesc: "This Pokemon and its allies are protected from opposing priority moves.",
-
+		desc: "While this Pokemon is active, opponents' moves that have increased priority against it are prevented from executing. On the turn this Pokemon switches in, its stats cannot be lowered by other Pokemon.",
+		shortDesc: "Blocks priority moves; immune to stat drops on switch-in turn.",
+		
 		block: "#damp",
 	},
+
 	quickdraw: {
 		name: "Quick Draw",
 		shortDesc: "Every three turns, this Pokemon has +1 priority.",
@@ -1451,14 +1437,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	receiver: {
 		name: "Receiver",
-		desc: "This Pokemon copies the Ability of an ally that faints. Abilities that cannot be copied are As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Flower Gift, Forecast, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Power of Alchemy, Protosynthesis, Quark Drive, Receiver, RKS System, Schooling, Shields Down, Stance Change, Tera Shell, Tera Shift, Teraform Zero, Trace, Wonder Guard, Zen Mode, and Zero to Hero.",
-		shortDesc: "This Pokemon copies the Ability of an ally that faints.",
-		gen8: {
-			desc: "This Pokemon copies the Ability of an ally that faints. Abilities that cannot be copied are As One, Battle Bond, Comatose, Disguise, Flower Gift, Forecast, Gulp Missile, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Power Construct, Power of Alchemy, Receiver, RKS System, Schooling, Shields Down, Stance Change, Trace, Wonder Guard, and Zen Mode.",
-		},
-		gen7: {
-			desc: "This Pokemon copies the Ability of an ally that faints. Abilities that cannot be copied are Battle Bond, Comatose, Disguise, Flower Gift, Forecast, Illusion, Imposter, Multitype, Power Construct, Power of Alchemy, Receiver, RKS System, Schooling, Shields Down, Stance Change, Trace, Wonder Guard, and Zen Mode.",
-		},
+		desc: "On switch-in, this Pokemon copies the Ability of an ally that fainted on the previous turn and raises all of its stats by 1 stage.",
+		shortDesc: "Copies previous turn's fainted ally's Ability on switch-in; +1 to all stats.",
 
 		changeAbility: "  [SOURCE]'s [ABILITY] was taken over!",
 	},
@@ -1492,7 +1472,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	rkssystem: {
 		name: "RKS System",
-		shortDesc: "If this Pokemon is a Silvally, its type changes to match its held Memory.",
+		desc: "Changes its effect depending on the Memory held: Steel Memory reduces damage taken by 1/8; Water Memory boosts Speed by 1.25x in rain; Bug Memory reduces damage taken from the first hit by 1/4; Dragon Memory gives Dragon-type moves +1 critical hit ratio; Electric Memory gives Electric-type moves +1 priority in Electric Terrain; Ghost Memory lets Ghost-type moves hit Normal-type Pokemon; Fire Memory boosts Speed by 1.25x in harsh sunlight; Fairy Memory adds Fairy-type offensive effectiveness against targets weak to Fairy to all moves in Misty Terrain; Ice Memory boosts Special Defense by 1.25x in snow; Fighting Memory gives super effective moves 1.15x power; Normal Memory gives Normal-type status moves +1 priority; Grass Memory restores 30% max HP on switch-in in Grassy Terrain; Psychic Memory allows priority moves in Psychic Terrain and boosts their power by 1.3x there; Rock Memory lets the user survive the first KO move with 1 HP; Dark Memory ignores the target's positive defense stat stages; Ground Memory boosts Special Defense by 1.25x in a sandstorm; Poison Memory lowers Speed by 1 stage on poisoned targets hit by attacks; Flying Memory clears entry hazards on the user's side when using Flying-type moves.",
+		shortDesc: "Effect changes by held Memory (type boosts, priority, hazards, survival, or type interactions).",
 	},
 	rockhead: {
 		name: "Rock Head",
@@ -1536,10 +1517,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	sandspit: {
 		name: "Sand Spit",
-		shortDesc: "When this Pokemon is hit by an attack, the effect of Sandstorm begins.",
-		gen8: {
-			desc: "When this Pokemon is hit by an attack, the effect of Sandstorm begins. This effect comes after the effects of Max and G-Max Moves.",
-		},
+		desc: "When this Pokemon is hit by an attack, a sandstorm begins. While a sandstorm is active, this Pokemon has 1.5x Special Defense and is immune to sandstorm damage.",
+		shortDesc: "Summons sandstorm when hit; immune to sandstorm damage and 1.5x SpD in sand.",
 	},
 	sandstream: {
 		name: "Sand Stream",
@@ -1578,7 +1557,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	seedsower: {
 		name: "Seed Sower",
-		shortDesc: "When this Pokemon is hit by an attack, the effect of Grassy Terrain begins.",
+		desc: "When this Pokemon takes damage from an attack, Grassy Terrain begins. While Grassy Terrain is active, this Pokemon has 1.5x Special Defense.",
+		shortDesc: "Summons Grassy Terrain when hit; 1.5x SpD in Grassy Terrain.",
 	},
 	serenegrace: {
 		name: "Serene Grace",
@@ -1661,12 +1641,12 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	shieldsdown: {
 		name: "Shields Down",
-		desc: "If this Pokemon is a Minior, it changes to its Core forme if it has 1/2 or less of its maximum HP, and changes to Meteor Form if it has more than 1/2 its maximum HP. This check is done on switch-in and at the end of each turn. While in its Meteor Form, it cannot become affected by a non-volatile status condition or Yawn.",
-		shortDesc: "If Minior, switch-in/end of turn it changes to Core at 1/2 max HP or less, else Meteor.",
-
+		desc: "If this Pokemon is a Minior, it cannot be inflicted with major status conditions while in Meteor Form, and shifts to Core Form when its HP drops to 1/2 or less of its maximum HP at the end of a turn. Upon shifting to Core Form, it uses Swift with +20 base power, with its category determined by whichever of its Attack or Special Attack is higher.",
+		shortDesc: "Meteor Form immune to status; shifts to Core at 50% or less HP and uses boosted Swift (uses higher attack stat).",
 		transform: "Shields Down deactivated!\n([POKEMON] shielded itself.)",
 		transformEnd: "Shields Down activated!\n([POKEMON] stopped shielding itself.)",
 	},
+	
 	simple: {
 		name: "Simple",
 		shortDesc: "When one of this Pokemon's stat stages is raised or lowered, the amount is doubled.",
@@ -1781,7 +1761,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	stalwart: {
 		name: "Stalwart",
-		shortDesc: "This Pokemon's moves cannot be redirected to a different target by any effect.",
+		desc: "This Pokemon's moves cannot be redirected by effects that change targets, and it deals 1.5x damage when attacking a Pokemon that would have redirected its move.",
+		shortDesc: "Moves cannot be redirected; 1.5x damage against targets that would redirect.",
 	},
 	stamina: {
 		name: "Stamina",
@@ -1820,7 +1801,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	steelworker: {
 		name: "Steelworker",
-		shortDesc: "This Pokemon's offensive stat is multiplied by 1.5 while using a Steel-type attack.",
+		desc: "When using a Steel-type move, this Pokemon's Attack and Special Attack are boosted by 1.5x during the move, and after using it, raises Attack by 1 stage if physical or Special Attack by 1 stage if special. Status moves raise Defense by 1 stage.",
+		shortDesc: "1.5x Atk/SpA on Steel move; +1 Atk/SpA after; +1 Def on status.",
 	},
 	steelyspirit: {
 		name: "Steely Spirit",
@@ -1910,10 +1892,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	sweetveil: {
 		name: "Sweet Veil",
-		desc: "This Pokemon and its allies cannot fall asleep, but those already asleep do not wake up immediately. This Pokemon and its allies cannot use Rest successfully or become affected by Yawn, and those previously affected will not fall asleep.",
-		shortDesc: "This Pokemon and its allies cannot fall asleep; those already asleep do not wake up.",
-
-		block: "  [POKEMON] can't fall asleep due to a veil of sweetness!",
+		desc: "This Pokemon cannot fall asleep. If an attempt is made to put it to sleep, this Pokemon's next move gains +1 priority.",
+		shortDesc: "Prevents sleep; next move gets +1 priority on sleep attempt.",
 	},
 	swiftswim: {
 		name: "Swift Swim",
@@ -1929,18 +1909,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 
 		start: "  [POKEMON]'s Sword of Ruin weakened the Defense of all surrounding Pokémon!",
 	},
-	symbiosis: {
+	ssymbiosis: {
 		name: "Symbiosis",
-		desc: "If an ally uses its item, this Pokemon gives its item to that ally immediately. Does not activate if the ally's item was stolen or knocked off, or if the ally used an Eject Button or Eject Pack.",
-		shortDesc: "If an ally uses its item, this Pokemon gives its item to that ally immediately.",
-		gen7: {
-			desc: "If an ally uses its item, this Pokemon gives its item to that ally immediately. Does not activate if the ally's item was stolen or knocked off, or if the ally used an Eject Button.",
-		},
-		gen6: {
-			desc: "If an ally uses its item, this Pokemon gives its item to that ally immediately. Does not activate if the ally's item was stolen or knocked off.",
-		},
-
-		activate: "  [POKEMON] shared its [ITEM] with [TARGET]!",
+		desc: "This Pokemon takes on the primary type of the last remaining healthy or non-fainted Pokemon in its party.",
+		shortDesc: "Gains the primary type of the last remaining party member.",
 	},
 	synchronize: {
 		name: "Synchronize",
@@ -1999,25 +1971,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	teravolt: {
 		name: "Teravolt",
-		desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Armor Tail, Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Earth Eater, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Good as Gold, Grass Pelt, Guard Dog, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Illuminate, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mind's Eye, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Purifying Salt, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Tera Shell, Thermal Exchange, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, Well-Baked Body, White Smoke, Wind Rider, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		shortDesc: "This Pokemon's moves and their effects ignore the Abilities of other Pokemon.",
-		gen8: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		},
-		gen7: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dark Aura, Dazzling, Disguise, Dry Skin, Fairy Aura, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		},
-		gen6: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dark Aura, Dry Skin, Fairy Aura, Filter, Flash Fire, Flower Gift, Flower Veil, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		},
-		gen5: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Battle Armor, Big Pecks, Clear Body, Contrary, Damp, Dry Skin, Filter, Flash Fire, Flower Gift, Friend Guard, Heatproof, Heavy Metal, Hyper Cutter, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Motor Drive, Multiscale, Oblivious, Own Tempo, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		},
-		gen4: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Battle Armor, Clear Body, Damp, Dry Skin, Filter, Flash Fire, Flower Gift, Heatproof, Hyper Cutter, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Lightning Rod, Limber, Magma Armor, Marvel Scale, Motor Drive, Oblivious, Own Tempo, Sand Veil, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Tangled Feet, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Veil, White Smoke, and Wonder Guard. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move. The Attack modifier from an ally's Flower Gift Ability is not negated.",
-		},
-
-		start: "  [POKEMON] is radiating a bursting aura!",
+		desc: "This Pokemon and its moves ignore defensive abilities of other Pokemon, and Electric-type moves cannot miss while this Pokemon is active.",
+		shortDesc: "Ignores defensive abilities; Electric moves never miss.",
 	},
 	thermalexchange: {
 		name: "Thermal Exchange",
@@ -2094,7 +2049,7 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	transistor: {
 		name: "Transistor",
-		shortDesc: "This Pokemon's offensive stat is multiplied by 1.3 while using an Electric-type attack.",
+		shortDesc: "This Pokemon's offensive stat is multiplied by 1.5 while using an Electric-type attack.",
 		gen8: {
 			shortDesc: "This Pokemon's offensive stat is multiplied by 1.5 while using an Electric-type attack.",
 		},
@@ -2114,25 +2069,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	turboblaze: {
 		name: "Turboblaze",
-		desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Armor Tail, Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Earth Eater, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Good as Gold, Grass Pelt, Guard Dog, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Illuminate, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mind's Eye, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Purifying Salt, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Tera Shell, Thermal Exchange, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, Well-Baked Body, White Smoke, Wind Rider, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		shortDesc: "This Pokemon's moves and their effects ignore the Abilities of other Pokemon.",
-		gen8: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		},
-		gen7: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dark Aura, Dazzling, Disguise, Dry Skin, Fairy Aura, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		},
-		gen6: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dark Aura, Dry Skin, Fairy Aura, Filter, Flash Fire, Flower Gift, Flower Veil, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		},
-		gen5: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Battle Armor, Big Pecks, Clear Body, Contrary, Damp, Dry Skin, Filter, Flash Fire, Flower Gift, Friend Guard, Heatproof, Heavy Metal, Hyper Cutter, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Motor Drive, Multiscale, Oblivious, Own Tempo, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
-		},
-		gen4: {
-			desc: "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Battle Armor, Clear Body, Damp, Dry Skin, Filter, Flash Fire, Flower Gift, Heatproof, Hyper Cutter, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Lightning Rod, Limber, Magma Armor, Marvel Scale, Motor Drive, Oblivious, Own Tempo, Sand Veil, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Tangled Feet, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Veil, White Smoke, and Wonder Guard. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move. The Attack modifier from an ally's Flower Gift Ability is not negated.",
-		},
-
-		start: "  [POKEMON] is radiating a blazing aura!",
+		desc: "This Pokemon and its moves ignore defensive abilities of other Pokemon, and Fire-type moves cannot miss while this Pokemon is active.",
+		shortDesc: "Ignores defensive abilities; Fire moves never miss.",
 	},
 	unaware: {
 		name: "Unaware",
@@ -2203,7 +2141,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	watercompaction: {
 		name: "Water Compaction",
-		shortDesc: "This Pokemon's Defense is raised 2 stages after it is damaged by a Water-type move.",
+		desc: "This Pokemon takes 1/4 damage from Water-type moves and raises its Defense by 2 stages when hit by a Water-type move.",
+		shortDesc: "Takes 1/4 Water damage; +2 Def when hit by a Water move.",
 	},
 	waterveil: {
 		name: "Water Veil",
@@ -2234,11 +2173,13 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	windpower: {
 		name: "Wind Power",
-		desc: "This Pokemon gains the Charge effect when it takes a hit from a wind move or when Tailwind begins on this Pokemon's side.",
-		shortDesc: "This Pokemon gains the Charge effect when hit by a wind move or Tailwind begins.",
+		desc: "When hit by a wind-based move, this Pokemon gains the Charge effect, raises its Special Attack and Special Defense by 1 stage each, and takes 0.5x damage from wind-based moves.",
+		shortDesc: "Hit by wind moves: gains Charge, +1 SpA/SpD, and 0.5x wind damage.",
 
 		start: "#electromorphosis",
 	},
+
+	
 	windrider: {
 		name: "Wind Rider",
 		desc: "This Pokemon is immune to wind moves and raises its Attack by 1 stage when hit by a wind move or when Tailwind begins on this Pokemon's side.",
@@ -2260,17 +2201,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	zenmode: {
 		name: "Zen Mode",
-		desc: "If this Pokemon is a Darmanitan or Galarian Darmanitan, it changes to Zen Mode if it has 1/2 or less of its maximum HP at the end of a turn. If Darmanitan's HP is above 1/2 of its maximum HP at the end of a turn, it changes back to Standard Mode.",
-		shortDesc: "If Darmanitan, at end of turn changes Mode to Standard if > 1/2 max HP, else Zen.",
-		gen7: {
-			desc: "If this Pokemon is a Darmanitan, it changes to Zen Mode if it has 1/2 or less of its maximum HP at the end of a turn. If Darmanitan's HP is above 1/2 of its maximum HP at the end of a turn, it changes back to Standard Mode.",
-		},
-		gen6: {
-			desc: "If this Pokemon is a Darmanitan, it changes to Zen Mode if it has 1/2 or less of its maximum HP at the end of a turn. If Darmanitan's HP is above 1/2 of its maximum HP at the end of a turn, it changes back to Standard Mode. If Darmanitan loses this Ability while in Zen Mode, it reverts to Standard Mode immediately.",
-		},
-
-		transform: "Zen Mode triggered!",
-		transformEnd: "Zen Mode ended!",
+		desc: "If this Pokemon is a Darmanitan or Galarian Darmanitan, it changes to Zen Mode if its HP drops to 1/2 or less of its maximum HP at the end of a turn. Once it changes to Zen Mode, it cannot revert to Standard Mode.",
+		shortDesc: "If Darmanitan, changes to Zen Mode at less than or equal to 50% HP; permanent.",
 	},
 	zerotohero: {
 		name: "Zero to Hero",
@@ -2302,8 +2234,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	// Nuevo Meta
 	scaleshield: {
 		name: "Scale Shield",
-		desc: "33% chance a Pokemon making contact with this Pokemon will be poisoned, paralyzed, or fall asleep. Transforms Silver Wind into Scale Wind.",
-		shortDesc: "50% chance of poison/paralysis/sleep on others dealing damage",
+		desc: "Has a 45% chance to trigger an effect (15% chance each for three effects). Wind-based moves deal 6.25% recoil/after-use damage to the user, and Silver Wind becomes Scale Wind.",
+		shortDesc: "45% chance for 1 of 3 effects; wind moves cost 6.25% HP; Silver Wind becomes Scale Wind.",
 	},
 	stoneknuckles: {
 		name: "Stone Knuckles",
@@ -2509,7 +2441,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	ignomotor: {
 		name: "Ignomotor",
-		shortDesc: "Raises Speed when hit by a Fire-type attack; Fire immunity.",
+		desc: "This Pokemon is immune to Fire-type moves and raises its Speed by 1 stage when hit by a Fire-type move. The next Fire-type move this Pokemon uses after this ability activates has its power multiplied by 1.25.",
+		shortDesc: "Fire immune; +1 Spe on Fire hit; next Fire move gets 1.25x power.",
 	},
 	brutalkick: {
 		name: "Brutal Kick",
@@ -3041,5 +2974,20 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		name: "Poison Plot",
 		desc: "Lowers the Attack and Special Attack of poisoned Pokemon by 1 stage each and confuses them.",
 		shortDesc: "Lowers Atk and SpA of poisoned Pokemon by 1; confuses them.",
+	},
+	defensivecannons: {
+		name: "Defensive Cannons",
+		desc: "When this Pokemon is hit by an attack, it retaliates against the attacker, dealing damage equal to 10% of the attacker's maximum HP.",
+		shortDesc: "Retaliates when hit, dealing 10% of the attacker's max HP.",
+	},
+	focuslight: {
+		name: "Focus Light",
+		desc: "On switch-in, this Pokemon becomes the target of opposing moves if able.",
+		shortDesc: "Draws opposing moves to itself on switch-in.",
+	},
+	lactation: {
+		name: "Lactation",
+		desc: "At the end of each turn, restores 20% of this Pokemon's maximum HP, split evenly among the number of active allies on the field (including itself).",
+		shortDesc: "Restores 20% max HP at end of turn, split among active allies.",
 	},
 };
