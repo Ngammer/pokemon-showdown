@@ -2927,8 +2927,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	oilspill: {
 		name: "Oil Spill",
-		desc: "On switch-in, this Pokemon sets a layer of Oil Spill on the opposing side of the field.",
-		shortDesc: "On switch-in, sets Oil Spill on the opposing side.",
+		desc: "On switch-in, sets an Oil Slick hazard on the opposing side. Pokemon switching in take 2.5% max HP damage—applied again if any other entry hazard is present (resolves last)—and moves with crash damage on a miss always deal crash damage.",
+		shortDesc: "On switch-in, sets Oil Slick; 2.5% entry damage (repeats with hazards, last) and always crash on miss.",
 	},
 	spikydebris: {
 		name: "Spiky Debris",
