@@ -1351,6 +1351,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		fail: "But [POKEMON] can't use the move!",
 		failWrongForme: "But [POKEMON] can't use it the way it is now!",
 	},
+	darumaritual: {
+		name: "Daruma Ritual",
+		desc: "Boosts the power of the user's next move matching Zen mode's secondary type by 50% and shifts into Zen mode. Once performed, boosts Attack and Defense for Galarian Darmanitan, or Special Attack and Special Defense for Darmanitan.",
+		shortDesc: "Shifts to Zen mode; +50% next move of Zen secondary type and boosts stats.",
+	},
 	dazzlinggleam: {
 		name: "Dazzling Gleam",
 		desc: "No additional effect.",
@@ -1856,6 +1861,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Ember",
 		desc: "Has a 100% chance to burn the target.",
 		shortDesc: "100% chance to burn the target.",
+	},
+	emergingwildlife: {
+		name: "Emerging Wildlife",
+		desc: "Summons Grassy Terrain upon hitting a target.",
+		shortDesc: "Summons Grassy Terrain on hit.",
 	},
 	encore: {
 		name: "Encore",
@@ -4580,6 +4590,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "This move's type depends on the user's held Memory.",
 		shortDesc: "Type varies based on the held Memory.",
 	},
+	multiblast: {
+		name: "Multi-Blast",
+		desc: "This move's type depends on the user's held Memory.",
+		shortDesc: "Type varies based on the held Memory.",
+	},
 	mysticalfire: {
 		name: "Mystical Fire",
 		desc: "Has a 100% chance to lower the target's Special Attack by 1 stage.",
@@ -5483,8 +5498,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	relicsong: {
 		name: "Relic Song",
-		desc: "Has a 10% chance to cause the target to fall asleep. If this move is successful on at least one target and the user is a Meloetta, it changes to Pirouette Forme if it is currently in Aria Forme, or changes to Aria Forme if it is currently in Pirouette Forme. This forme change does not happen if the Meloetta has the Sheer Force Ability. The Pirouette Forme reverts to Aria Forme when Meloetta is not active.",
-		shortDesc: "10% chance to sleep foe(s). Meloetta transforms.",
+		desc: "Transforms into Relic Song or Relic Dance depending on Meloetta's form. Relic Dance changes its category to Physical and has a 20% chance to make the target flinch.",
+		shortDesc: "Shifts with Meloetta's form; Relic Dance is Physical with 20% flinch.",
 	},
 	rest: {
 		name: "Rest",
