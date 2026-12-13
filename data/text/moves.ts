@@ -4704,7 +4704,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	noretreat: {
 		name: "No Retreat",
 		desc: "Raises the user's Attack, Defense, Special Attack, Special Defense, and Speed by 1 stage, but it becomes prevented from switching out for 3 turns. The user can still switch out if it uses Baton Pass, Flip Turn, Parting Shot, Teleport, U-turn, or Volt Switch. If the user leaves the field using Baton Pass, the replacement will remain trapped. Fails if the user has already been prevented from switching by this effect.",
-		shortDesc: "Raises all stats by 1 (not acc/eva). Traps user for 3 turns.",
+		shortDesc: "+1 all stats (not acc/eva); traps user 3 turns.",
 
 		start: "  [POKEMON] can no longer escape because it used No Retreat!",
 	},

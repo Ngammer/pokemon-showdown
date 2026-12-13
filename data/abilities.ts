@@ -1403,6 +1403,34 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		rating: 1,
 		num: 194,
 	},
+	eternalparty: {
+		onModifyPriority(priority, pokemon, target, move) {
+			if (move?.flags?.['dance']) return priority + 1;
+		},
+		onTryHit(pokemon, target, move) {
+			if (move.flags['sound']) {
+				this.add('-immune', pokemon, '[from] ability: Eternal Party');
+				let stats: BoostID[] = [];
+				const boost: SparseBoostsTable = {};
+				let statPlus: BoostID;
+				for (statPlus in pokemon.boosts) {
+					if (statPlus === 'accuracy' || statPlus === 'evasion') continue;
+					if (pokemon.boosts[statPlus] < 6) {
+						stats.push(statPlus);
+					}
+				}
+				const randomStat: BoostID | undefined = stats.length ? this.sample(stats) : undefined;
+				if (randomStat) boost[randomStat] = 1;
+
+				this.boost(boost, pokemon, pokemon);
+				return null;
+			}
+		},
+		flags: { },
+		name: "Eternal Party",
+		rating: 4,
+		num: 177,
+	},
 	fairyaura: {
 		onStart(pokemon) {
 			if (this.suppressingAbility(pokemon)) return;

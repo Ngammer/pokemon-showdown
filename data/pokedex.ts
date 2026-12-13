@@ -7795,7 +7795,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		types: ["Dragon", "Psychic"],
 		gender: "F",
 		baseStats: { hp: 80, atk: 80, def: 90, spa: 110, spd: 130, spe: 110 },
-		abilities: { 0: "Levitate", 1: "Knowledge", H: "Aerialite" },
+		abilities: { 0: "Levitate", 1: "Knowledge", H: "Aerilate" },
 		heightm: 1.4,
 		weightkg: 40,
 		color: "Red",
@@ -7825,7 +7825,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		types: ["Dragon", "Psychic"],
 		gender: "M",
 		baseStats: { hp: 80, atk: 90, def: 80, spa: 130, spd: 110, spe: 110 },
-		abilities: { 0: "Levitate", 1: "Draconian", H: "Aerialite" },
+		abilities: { 0: "Levitate", 1: "Draconian", H: "Aerilate" },
 		heightm: 2,
 		weightkg: 60,
 		color: "Blue",
@@ -18409,7 +18409,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		forme: "Mega",
 		types: ["Grass", "Dragon"],
 		baseStats: { hp: 70, atk: 155, def: 95, spa: 120, spd: 70, spe: 130 },
-		abilities: { 0: "Aerialite" },
+		abilities: { 0: "Aerilate" },
 		heightm: 0.3, // cambiar
 		weightkg: 1, // cambiar
 		color: "Green", // cambiar
