@@ -2990,4 +2990,9 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "At the end of each turn, restores 20% of this Pokemon's maximum HP, split evenly among the number of active allies on the field (including itself).",
 		shortDesc: "Restores 20% max HP at end of turn, split among active allies.",
 	},
+	eternalparty: {
+		name: "Eternal Party",
+		desc: "Dance moves gain priority. The user is immune to sound moves and instead has a random stat raised by 1 stage when hit by one (does not redirect sound moves).",
+		shortDesc: "Dance moves get priority; immune to sound moves, +1 random stat instead (no redirect).",
+	},
 };
