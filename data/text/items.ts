@@ -3,7 +3,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Ability Shield",
 		shortDesc: "Holder's Ability cannot be changed, suppressed, or ignored by any effect.",
 
-		block: "  [POKEMON]'s Ability is protected by the effects of its Ability Shield!",
+		block: "  {POKEMON}'s Ability is protected by the effects of its Ability Shield!",
 	},
 	abomasite: {
 		name: "Abomasite",
@@ -23,11 +23,11 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	adamantcrystal: {
 		name: "Adamant Crystal",
-		shortDesc: "If held by a Dialga, its Steel- and Dragon-type attacks have 1.2x power.",
+		shortDesc: "If held by a Dialga, its Steel- and Dragon-type attacks have 1.2× power.",
 	},
 	adamantorb: {
 		name: "Adamant Orb",
-		shortDesc: "If held by a Dialga, its Steel- and Dragon-type attacks have 1.2x power.",
+		shortDesc: "If held by a Dialga, its Steel- and Dragon-type attacks have 1.2× power.",
 	},
 	adrenalineorb: {
 		name: "Adrenaline Orb",
@@ -55,8 +55,8 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Air Balloon",
 		shortDesc: "Holder is immune to Ground-type attacks. Pops when holder is hit.",
 
-		start: "  [POKEMON] floats in the air with its Air Balloon!",
-		end: "  [POKEMON]'s Air Balloon popped!",
+		start: "  {POKEMON} floats in the air with its Air Balloon!",
+		end: "  {POKEMON}'s Air Balloon popped!",
 	},
 	alakazite: {
 		name: "Alakazite",
@@ -92,7 +92,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	assaultvest: {
 		name: "Assault Vest",
-		shortDesc: "Holder's Sp. Def is 1.5x, but it can only select damaging moves.",
+		shortDesc: "Holder's Sp. Def is 1.5×, but it can only select damaging moves.",
 	},
 	audinite: {
 		name: "Audinite",
@@ -144,34 +144,42 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	bigroot: {
 		name: "Big Root",
-		shortDesc: "Holder gains 1.3x HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap.",
+		shortDesc: "Holder gains 1.3× HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap.",
 		gen6: {
-			shortDesc: "Holder gains 1.3x HP from draining moves, Aqua Ring, Ingrain, and Leech Seed.",
+			shortDesc: "Holder gains 1.3× HP from draining moves, Aqua Ring, Ingrain, and Leech Seed.",
 		},
 	},
 	bindingband: {
 		name: "Binding Band",
 		shortDesc: "Holder's partial-trapping moves deal 1/4 max HP per turn instead of 1/8.",
 	},
+	blackaugurite: {
+		name: "Black Augurite",
+		shortDesc: "Evolves Scyther into Kleavor when used.",
+	},
 	blackbelt: {
 		name: "Black Belt",
 		shortDesc: "Holder's Fighting-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Fighting-type attacks have 1.1x power.",
+			shortDesc: "Holder's Fighting-type attacks have 1.1× power.",
 		},
 	},
 	blacksludge: {
 		name: "Black Sludge",
 		shortDesc: "Each turn, if holder is a Poison type, restores 1/16 max HP; loses 1/8 if not.",
 
-		heal: "  [POKEMON] restored a little HP using its Black Sludge!",
+		heal: "  {POKEMON} restored a little HP using its Black Sludge!",
 	},
 	blackglasses: {
 		name: "Black Glasses",
 		shortDesc: "Holder's Dark-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Dark-type attacks have 1.1x power.",
+			shortDesc: "Holder's Dark-type attacks have 1.1× power.",
 		},
+	},
+	blankplate: {
+		name: "Blank Plate",
+		shortDesc: "Changes Arceus to the Normal type when used in Legends: Arceus.",
 	},
 	blastoisinite: {
 		name: "Blastoisinite",
@@ -212,7 +220,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Bug Gem",
 		shortDesc: "Holder's first successful Bug-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Bug-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Bug-type attack will have 1.5× power. Single use.",
 		},
 	},
 	buginiumz: {
@@ -243,7 +251,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Charcoal",
 		shortDesc: "Holder's Fire-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Fire-type attacks have 1.1x power.",
+			shortDesc: "Holder's Fire-type attacks have 1.1× power.",
 		},
 	},
 	charizarditex: {
@@ -292,15 +300,15 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	choiceband: {
 		name: "Choice Band",
-		shortDesc: "Holder's Attack is 1.5x, but it can only select the first move it executes.",
+		shortDesc: "Holder's Attack is 1.5×, but it can only select the first move it executes.",
 	},
 	choicescarf: {
 		name: "Choice Scarf",
-		shortDesc: "Holder's Speed is 1.5x, but it can only select the first move it executes.",
+		shortDesc: "Holder's Speed is 1.5×, but it can only select the first move it executes.",
 	},
 	choicespecs: {
 		name: "Choice Specs",
-		shortDesc: "Holder's Sp. Atk is 1.5x, but it can only select the first move it executes.",
+		shortDesc: "Holder's Sp. Atk is 1.5×, but it can only select the first move it executes.",
 	},
 	chopleberry: {
 		name: "Chople Berry",
@@ -314,7 +322,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Clear Amulet",
 		shortDesc: "Prevents other Pokemon from lowering the holder's stat stages.",
 
-		block: "  The effects of [POKEMON]'s Clear Amulet prevent its stats from being lowered!",
+		block: "  The effects of {POKEMON}'s Clear Amulet prevent its stats from being lowered!",
 	},
 	clefablite: {
 		name: "Clefablite",
@@ -334,7 +342,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	cornerstonemask: {
 		name: "Cornerstone Mask",
-		shortDesc: "Ogerpon-Cornerstone: 1.2x power attacks; Terastallize to gain Embody Aspect.",
+		shortDesc: "Ogerpon-Cornerstone: 1.2× power attacks; Terastallize to gain Embody Aspect.",
 	},
 	cornnberry: {
 		name: "Cornn Berry",
@@ -361,7 +369,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Custap Berry",
 		shortDesc: "Holder moves first in its priority bracket when at 1/4 max HP or less. Single use.",
 
-		activate: "  [POKEMON] can act faster than normal, thanks to its Custap Berry!",
+		activate: "  {POKEMON} can act faster than normal, thanks to its Custap Berry!",
 	},
 	damprock: {
 		name: "Damp Rock",
@@ -371,7 +379,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Dark Gem",
 		shortDesc: "Holder's first successful Dark-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Dark-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Dark-type attack will have 1.5× power. Single use.",
 		},
 	},
 	darkiniumz: {
@@ -432,7 +440,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	dracoplate: {
 		name: "Draco Plate",
-		shortDesc: "Holder's Dragon-type attacks have 1.2x power. Judgment is Dragon type.",
+		shortDesc: "Holder's Dragon-type attacks have 1.2× power. Judgment is Dragon type.",
 	},
 	dragalgite: {
 		name: "Dragalgite",
@@ -442,7 +450,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Dragon Fang",
 		shortDesc: "Holder's Dragon-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Dragon-type attacks have 1.1x power.",
+			shortDesc: "Holder's Dragon-type attacks have 1.1× power.",
 		},
 		gen2: {
 			shortDesc: "No competitive use.",
@@ -452,7 +460,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Dragon Gem",
 		shortDesc: "Holder's first successful Dragon-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Dragon-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Dragon-type attack will have 1.5× power. Single use.",
 		},
 	},
 	dragoninite: {
@@ -471,7 +479,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Dragon Scale",
 		shortDesc: "Increases Seadra's Attack, Sp. Attack by 75%.",
 		gen2: {
-			shortDesc: "Holder's Dragon-type attacks have 1.1x power. Evolves Seadra (trade).",
+			shortDesc: "Holder's Dragon-type attacks have 1.1× power. Evolves Seadra (trade).",
 		},
 	},
 	drampanite: {
@@ -480,7 +488,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	dreadplate: {
 		name: "Dread Plate",
-		shortDesc: "Holder's Dark-type attacks have 1.2x power. Judgment is Dark type.",
+		shortDesc: "Holder's Dark-type attacks have 1.2× power. Judgment is Dark type.",
 	},
 	dreamball: {
 		name: "Dream Ball",
@@ -508,7 +516,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	earthplate: {
 		name: "Earth Plate",
-		shortDesc: "Holder's Ground-type attacks have 1.2x power. Judgment is Ground type.",
+		shortDesc: "Holder's Ground-type attacks have 1.2× power. Judgment is Ground type.",
 	},
 	eelektrossite: {
 		name: "Eelektrossite",
@@ -522,13 +530,13 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Eject Button",
 		shortDesc: "If holder survives a hit, it immediately switches out to a chosen ally. Single use.",
 
-		end: "  [POKEMON] is switched out with the Eject Button!",
+		end: "  {POKEMON} is switched out with the Eject Button!",
 	},
 	ejectpack: {
 		name: "Eject Pack",
 		shortDesc: "If the holder's stat stages are lowered, it switches to a chosen ally. Single use.",
 
-		end: "  [POKEMON] is switched out by the Eject Pack!",
+		end: "  {POKEMON} is switched out by the Eject Pack!",
 	},
 	electirizer: {
 		name: "Electirizer",
@@ -538,7 +546,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Electric Gem",
 		shortDesc: "Holder's first successful Electric-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Electric-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Electric-type attack will have 1.5× power. Single use.",
 		},
 	},
 	electricmemory: {
@@ -566,7 +574,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	eviolite: {
 		name: "Eviolite",
-		shortDesc: "If holder's species can evolve, its Defense and Sp. Def are 1.5x.",
+		shortDesc: "If holder's species can evolve, its Defense and Sp. Def are 1.5×.",
 	},
 	excadrite: {
 		name: "Excadrite",
@@ -574,7 +582,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	expertbelt: {
 		name: "Expert Belt",
-		shortDesc: "Holder's attacks that are super effective against the target do 1.2x damage.",
+		shortDesc: "Holder's attacks that are super effective against the target do 1.2× damage.",
 	},
 	fairiumz: {
 		name: "Fairium Z",
@@ -608,7 +616,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Fighting Gem",
 		shortDesc: "Holder's first successful Fighting-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Fighting-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Fighting-type attack will have 1.5× power. Single use.",
 		},
 	},
 	fightingmemory: {
@@ -633,7 +641,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Fire Gem",
 		shortDesc: "Holder's first successful Fire-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Fire-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Fire-type attack will have 1.5× power. Single use.",
 		},
 	},
 	firememory: {
@@ -651,7 +659,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	fistplate: {
 		name: "Fist Plate",
-		shortDesc: "Holder's Fighting-type attacks have 1.2x power. Judgment is Fighting type.",
+		shortDesc: "Holder's Fighting-type attacks have 1.2× power. Judgment is Fighting type.",
 	},
 	flameorb: {
 		name: "Flame Orb",
@@ -659,7 +667,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	flameplate: {
 		name: "Flame Plate",
-		shortDesc: "Holder's Fire-type attacks have 1.2x power. Judgment is Fire type.",
+		shortDesc: "Holder's Fire-type attacks have 1.2× power. Judgment is Fire type.",
 	},
 	floatstone: {
 		name: "Float Stone",
@@ -677,7 +685,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Flying Gem",
 		shortDesc: "Holder's first successful Flying-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Flying-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Flying-type attack will have 1.5× power. Single use.",
 		},
 	},
 	flyingmemory: {
@@ -695,7 +703,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 			shortDesc: "Holder has a ~11.7% chance to survive an attack that would KO it with 1 HP.",
 		},
 
-		activate: "  [POKEMON] hung on using its Focus Band!",
+		activate: "  {POKEMON} hung on using its Focus Band!",
 	},
 	focussash: {
 		name: "Focus Sash",
@@ -704,7 +712,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 			shortDesc: "If holder's HP is full, survives all hits of one attack with at least 1 HP. Single use.",
 		},
 
-		end: "  [POKEMON] hung on using its Focus Sash!",
+		end: "  {POKEMON} hung on using its Focus Sash!",
 	},
 	fossilizedbird: {
 		name: "Fossilized Bird",
@@ -770,7 +778,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Ghost Gem",
 		shortDesc: "Holder's first successful Ghost-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Ghost-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Ghost-type attack will have 1.5× power. Single use.",
 		},
 	},
 	ghostiumz: {
@@ -805,7 +813,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Grass Gem",
 		shortDesc: "Holder's first successful Grass-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Grass-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Grass-type attack will have 1.5× power. Single use.",
 		},
 	},
 	grassiumz: {
@@ -837,20 +845,20 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	griseouscore: {
 		name: "Griseous Core",
-		shortDesc: "If held by a Giratina, its Ghost- and Dragon-type attacks have 1.2x power.",
+		shortDesc: "If held by a Giratina, its Ghost- and Dragon-type attacks have 1.2× power.",
 	},
 	griseousorb: {
 		name: "Griseous Orb",
-		shortDesc: "If held by a Giratina, its Ghost- and Dragon-type attacks have 1.2x power.",
+		shortDesc: "If held by a Giratina, its Ghost- and Dragon-type attacks have 1.2× power.",
 		gen4: {
-			shortDesc: "Can only be held by Giratina. Its Ghost- & Dragon-type attacks have 1.2x power.",
+			shortDesc: "Can only be held by Giratina. Its Ghost- & Dragon-type attacks have 1.2× power.",
 		},
 	},
 	groundgem: {
 		name: "Ground Gem",
 		shortDesc: "Holder's first successful Ground-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Ground-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Ground-type attack will have 1.5× power. Single use.",
 		},
 	},
 	groundiumz: {
@@ -873,7 +881,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Hard Stone",
 		shortDesc: "Holder's Rock-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Rock-type attacks have 1.1x power.",
+			shortDesc: "Holder's Rock-type attacks have 1.1× power.",
 		},
 	},
 	hawluchanite: {
@@ -886,7 +894,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	hearthflamemask: {
 		name: "Hearthflame Mask",
-		shortDesc: "Ogerpon-Hearthflame: 1.2x power attacks; Terastallize to gain Embody Aspect.",
+		shortDesc: "Ogerpon-Hearthflame: 1.2× power attacks; Terastallize to gain Embody Aspect.",
 	},
 	heatranite: {
 		name: "Heatranite",
@@ -934,7 +942,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Ice Gem",
 		shortDesc: "Holder's first successful Ice-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Ice-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Ice-type attack will have 1.5× power. Single use.",
 		},
 	},
 	icememory: {
@@ -951,7 +959,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	icicleplate: {
 		name: "Icicle Plate",
-		shortDesc: "Holder's Ice-type attacks have 1.2x power. Judgment is Ice type.",
+		shortDesc: "Holder's Ice-type attacks have 1.2× power. Judgment is Ice type.",
 	},
 	iciumz: {
 		name: "Icium Z",
@@ -970,7 +978,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	insectplate: {
 		name: "Insect Plate",
-		shortDesc: "Holder's Bug-type attacks have 1.2x power. Judgment is Bug type.",
+		shortDesc: "Holder's Bug-type attacks have 1.2× power. Judgment is Bug type.",
 	},
 	ironball: {
 		name: "Iron Ball",
@@ -981,7 +989,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	ironplate: {
 		name: "Iron Plate",
-		shortDesc: "Holder's Steel-type attacks have 1.2x power. Judgment is Steel type.",
+		shortDesc: "Holder's Steel-type attacks have 1.2× power. Judgment is Steel type.",
 	},
 	jabocaberry: {
 		name: "Jaboca Berry",
@@ -1040,7 +1048,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Lax Incense",
 		shortDesc: "Reduces the power of received moves by 10%.",
 		gen3: {
-			shortDesc: "The accuracy of attacks against the holder is 0.95x.",
+			shortDesc: "The accuracy of attacks against the holder is 0.95×.",
 		},
 	},
 	leafstone: {
@@ -1059,13 +1067,18 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Leftovers",
 		shortDesc: "At the end of every turn, holder restores 1/16 of its max HP.",
 
-		heal: "  [POKEMON] restored a little HP using its Leftovers!",
+		heal: "  {POKEMON} restored a little HP using its Leftovers!",
+	},
+	legendplate: {
+		name: "Legend Plate",
+		desc: "When used on Arceus in Legends: Arceus, changes it to the Normal type. When Arceus uses Judgment, Arceus and the move change to a type that is most effective against the target.",
+		shortDesc: "In Legends: Arceus, Arceus's Judgment changes type to be supereffective.",
 	},
 	leppaberry: {
 		name: "Leppa Berry",
 		shortDesc: "Restores 10 PP to the first of the holder's moves to reach 0 PP. Single use.",
 
-		activate: "  [POKEMON] restored PP to its move [MOVE] using its Leppa Berry!",
+		activate: "  {POKEMON} restored PP to its move {MOVE} using its Leppa Berry!",
 	},
 	levelball: {
 		name: "Level Ball",
@@ -1077,9 +1090,9 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	lifeorb: {
 		name: "Life Orb",
-		shortDesc: "Holder's attacks do 1.3x damage, and it loses 1/10 its max HP after the attack.",
+		shortDesc: "Holder's attacks do 1.3× damage, and it loses 1/10 its max HP after the attack.",
 
-		damage: "  [POKEMON] lost some of its HP!",
+		damage: "  {POKEMON} lost some of its HP!",
 	},
 	lightball: {
 		name: "Light Ball",
@@ -1148,11 +1161,11 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	lustrousglobe: {
 		name: "Lustrous Globe",
-		shortDesc: "If held by a Palkia, its Water- and Dragon-type attacks have 1.2x power.",
+		shortDesc: "If held by a Palkia, its Water- and Dragon-type attacks have 1.2× power.",
 	},
 	lustrousorb: {
 		name: "Lustrous Orb",
-		shortDesc: "If held by a Palkia, its Water- and Dragon-type attacks have 1.2x power.",
+		shortDesc: "If held by a Palkia, its Water- and Dragon-type attacks have 1.2× power.",
 	},
 	luxuryball: {
 		name: "Luxury Ball",
@@ -1178,7 +1191,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Magnet",
 		shortDesc: "Holder's Electric-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Electric-type attacks have 1.1x power.",
+			shortDesc: "Holder's Electric-type attacks have 1.1× power.",
 		},
 	},
 	magoberry: {
@@ -1233,7 +1246,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	meadowplate: {
 		name: "Meadow Plate",
-		shortDesc: "Holder's Grass-type attacks have 1.2x power. Judgment is Grass type.",
+		shortDesc: "Holder's Grass-type attacks have 1.2× power. Judgment is Grass type.",
 	},
 	medichamite: {
 		name: "Medichamite",
@@ -1267,8 +1280,8 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		desc: "Holder's Steel-type attacks have 1.25x power. Evolves Onix into Steelix and Scyther into Scizor when traded.",
 		shortDesc: "Holder's Steel-type attacks have 1.25x power.",
 		gen3: {
-			desc: "Holder's Steel-type attacks have 1.1x power. Evolves Onix into Steelix and Scyther into Scizor when traded.",
-			shortDesc: "Holder's Steel-type attacks have 1.1x power.",
+			desc: "Holder's Steel-type attacks have 1.1× power. Evolves Onix into Steelix and Scyther into Scizor when traded.",
+			shortDesc: "Holder's Steel-type attacks have 1.1× power.",
 		},
 	},
 	metalpowder: {
@@ -1307,20 +1320,20 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	mindplate: {
 		name: "Mind Plate",
-		shortDesc: "Holder's Psychic-type attacks have 1.2x power. Judgment is Psychic type.",
+		shortDesc: "Holder's Psychic-type attacks have 1.2× power. Judgment is Psychic type.",
 	},
 	miracleseed: {
 		name: "Miracle Seed",
 		shortDesc: "Holder's Grass-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Grass-type attacks have 1.1x power.",
+			shortDesc: "Holder's Grass-type attacks have 1.1× power.",
 		},
 	},
 	mirrorherb: {
 		name: "Mirror Herb",
 		shortDesc: "When an opposing Pokemon raises a stat stage, the holder copies it. Single use.",
 
-		activate: "  [POKEMON] used its Mirror Herb to mirror its opponent's stat changes!",
+		activate: "  {POKEMON} used its Mirror Herb to mirror its opponent's stat changes!",
 	},
 	mistyseed: {
 		name: "Misty Seed",
@@ -1343,7 +1356,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Mystic Water",
 		shortDesc: "Holder's Water-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Water-type attacks have 1.1x power.",
+			shortDesc: "Holder's Water-type attacks have 1.1× power.",
 		},
 	},
 	nanabberry: {
@@ -1362,7 +1375,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Never-Melt Ice",
 		shortDesc: "Holder's Ice-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Ice-type attacks have 1.1x power.",
+			shortDesc: "Holder's Ice-type attacks have 1.1× power.",
 		},
 	},
 	nomelberry: {
@@ -1373,7 +1386,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Normal Gem",
 		shortDesc: "Holder's first successful Normal-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Normal-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Normal-type attack will have 1.5× power. Single use.",
 		},
 	},
 	normaliumz: {
@@ -1416,6 +1429,10 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Payapa Berry",
 		shortDesc: "Halves damage taken from a supereffective Psychic-type attack. Single use.",
 	},
+	peatblock: {
+		name: "Peat Block",
+		shortDesc: "Evolves Ursaring into Ursaluna when used during a full moon.",
+	},
 	pechaberry: {
 		name: "Pecha Berry",
 		shortDesc: "Holder is cured if it is poisoned and restores 1/4 max HP. Single use.",
@@ -1450,7 +1467,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	pixieplate: {
 		name: "Pixie Plate",
-		shortDesc: "Holder's Fairy-type attacks have 1.2x power. Judgment is Fairy type.",
+		shortDesc: "Holder's Fairy-type attacks have 1.2× power. Judgment is Fairy type.",
 	},
 	plumefossil: {
 		name: "Plume Fossil",
@@ -1460,14 +1477,14 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Poison Barb",
 		shortDesc: "Holder's Poison-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Poison-type attacks have 1.1x power.",
+			shortDesc: "Holder's Poison-type attacks have 1.1× power.",
 		},
 	},
 	poisongem: {
 		name: "Poison Gem",
 		shortDesc: "Holder's first successful Poison-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Poison-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Poison-type attack will have 1.5× power. Single use.",
 		},
 	},
 	poisoniumz: {
@@ -1506,7 +1523,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Power Herb",
 		shortDesc: "Holder's two-turn moves complete in one turn. Single use.",
 
-		end: "  [POKEMON] became fully charged due to its Power Herb!",
+		end: "  {POKEMON} became fully charged due to its Power Herb!",
 	},
 	powerlens: {
 		name: "Power Lens",
@@ -1536,7 +1553,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Protective Pads",
 		shortDesc: "1.1x power for punching moves, prevents negative contact effects.",
 
-		block: "  [POKEMON] protected itself with its Protective Pads!",
+		block: "  {POKEMON} protected itself with its Protective Pads!",
 	},
 	protector: {
 		name: "Protector",
@@ -1546,7 +1563,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Psychic Gem",
 		shortDesc: "Holder's first successful Psychic-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Psychic-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Psychic-type attack will have 1.5× power. Single use.",
 		},
 	},
 	psychicmemory: {
@@ -1584,7 +1601,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 			shortDesc: "Each turn, holder has a ~23.4% chance to move first in its priority bracket.",
 		},
 
-		activate: "  [POKEMON] can act faster than normal, thanks to its Quick Claw!",
+		activate: "  {POKEMON} can act faster than normal, thanks to its Quick Claw!",
 	},
 	quickpowder: {
 		name: "Quick Powder",
@@ -1632,7 +1649,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Red Card",
 		shortDesc: "If holder survives a hit, attacker is forced to switch to a random ally. Single use.",
 
-		end: "  [POKEMON] held up its Red Card against [TARGET]!",
+		end: "  {POKEMON} held up its Red Card against {TARGET}!",
 	},
 	redorb: {
 		name: "Red Orb",
@@ -1658,7 +1675,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Rock Gem",
 		shortDesc: "Holder's first successful Rock-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Rock-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Rock-type attack will have 1.5× power. Single use.",
 		},
 	},
 	rockincense: {
@@ -1677,7 +1694,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Rocky Helmet",
 		shortDesc: "If holder is hit by a contact move, the attacker loses 1/6 of its max HP.",
 
-		damage: "  [POKEMON] was hurt by the Rocky Helmet!",
+		damage: "  {POKEMON} was hurt by the Rocky Helmet!",
 	},
 	roomservice: {
 		name: "Room Service",
@@ -1723,7 +1740,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Safety Goggles",
 		shortDesc: "Holder is immune to powder moves and damage from Sandstorm or Hail.",
 
-		block: "  [POKEMON] is not affected by [MOVE] thanks to its Safety Goggles!",
+		block: "  {POKEMON} is not affected by {MOVE} thanks to its Safety Goggles!",
 	},
 	sailfossil: {
 		name: "Sail Fossil",
@@ -1772,7 +1789,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Sharp Beak",
 		shortDesc: "Holder's Flying-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Flying-type attacks have 1.1x power.",
+			shortDesc: "Holder's Flying-type attacks have 1.1× power.",
 		},
 	},
 	sharpedonite: {
@@ -1787,7 +1804,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Shell Bell",
 		shortDesc: "After an attack, holder gains 1/6 of the damage in HP dealt to other Pokemon.",
 
-		heal: "  [POKEMON] restored a little HP using its Shell Bell!",
+		heal: "  {POKEMON} restored a little HP using its Shell Bell!",
 	},
 	shinystone: {
 		name: "Shiny Stone",
@@ -1806,14 +1823,14 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Silk Scarf",
 		shortDesc: "Holder's Normal-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Normal-type attacks have 1.1x power.",
+			shortDesc: "Holder's Normal-type attacks have 1.1× power.",
 		},
 	},
 	silverpowder: {
 		name: "Silver Powder",
 		shortDesc: "Holder's Bug-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Bug-type attacks have 1.1x power.",
+			shortDesc: "Holder's Bug-type attacks have 1.1× power.",
 		},
 	},
 	sitrusberry: {
@@ -1833,7 +1850,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	skyplate: {
 		name: "Sky Plate",
-		shortDesc: "Holder's Flying-type attacks have 1.2x power. Judgment is Flying type.",
+		shortDesc: "Holder's Flying-type attacks have 1.2× power. Judgment is Flying type.",
 	},
 	slowbronite: {
 		name: "Slowbronite",
@@ -1858,7 +1875,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Soft Sand",
 		shortDesc: "Holder's Ground-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Ground-type attacks have 1.1x power.",
+			shortDesc: "Holder's Ground-type attacks have 1.1× power.",
 		},
 	},
 	solganiumz: {
@@ -1869,14 +1886,14 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Soul Dew",
 		shortDesc: "If held by a Latias/Latios, its Dragon- and Psychic-type moves have 1.5x power.",
 		gen6: {
-			shortDesc: "If held by a Latias or a Latios, its Sp. Atk and Sp. Def are 1.5x.",
+			shortDesc: "If held by a Latias or a Latios, its Sp. Atk and Sp. Def are 1.5×.",
 		},
 	},
 	spelltag: {
 		name: "Spell Tag",
 		shortDesc: "Holder's Ghost-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Ghost-type attacks have 1.1x power.",
+			shortDesc: "Holder's Ghost-type attacks have 1.1× power.",
 		},
 	},
 	spelonberry: {
@@ -1885,11 +1902,11 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	splashplate: {
 		name: "Splash Plate",
-		shortDesc: "Holder's Water-type attacks have 1.2x power. Judgment is Water type.",
+		shortDesc: "Holder's Water-type attacks have 1.2× power. Judgment is Water type.",
 	},
 	spookyplate: {
 		name: "Spooky Plate",
-		shortDesc: "Holder's Ghost-type attacks have 1.2x power. Judgment is Ghost type.",
+		shortDesc: "Holder's Ghost-type attacks have 1.2× power. Judgment is Ghost type.",
 	},
 	sportball: {
 		name: "Sport Ball",
@@ -1915,7 +1932,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Steel Gem",
 		shortDesc: "Holder's first successful Steel-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Steel-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Steel-type attack will have 1.5× power. Single use.",
 		},
 	},
 	steeliumz: {
@@ -1943,7 +1960,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	stoneplate: {
 		name: "Stone Plate",
-		shortDesc: "Holder's Rock-type attacks have 1.2x power. Judgment is Rock type.",
+		shortDesc: "Holder's Rock-type attacks have 1.2× power. Judgment is Rock type.",
 	},
 	strangeball: {
 		name: "Strange Ball",
@@ -2020,7 +2037,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	toxicplate: {
 		name: "Toxic Plate",
-		shortDesc: "Holder's Poison-type attacks have 1.2x power. Judgment is Poison type.",
+		shortDesc: "Holder's Poison-type attacks have 1.2× power. Judgment is Poison type.",
 	},
 	tr00: {
 		name: "TR00",
@@ -2426,7 +2443,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Twisted Spoon",
 		shortDesc: "Holder's Psychic-type attacks have 1.25x power.",
 		gen3: {
-			shortDesc: "Holder's Psychic-type attacks have 1.1x power.",
+			shortDesc: "Holder's Psychic-type attacks have 1.1× power.",
 		},
 	},
 	tyranitarite: {
@@ -2441,8 +2458,8 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Ultranecrozium Z",
 		shortDesc: "Dusk Mane/Dawn Wings Necrozma: Ultra Burst, then Z-Move w/ Photon Geyser.",
 
-		transform: "  Bright light is about to burst out of [POKEMON]!",
-		activate: "[POKEMON] regained its true power through Ultra Burst!",
+		transform: "  Bright light is about to burst out of {POKEMON}!",
+		activate: "{POKEMON} regained its true power through Ultra Burst!",
 	},
 	unremarkableteacup: {
 		name: "Unremarkable Teacup",
@@ -2476,7 +2493,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Water Gem",
 		shortDesc: "Holder's first successful Water-type attack will have 1.5x power. Single use.",
 		gen5: {
-			shortDesc: "Holder's first successful Water-type attack will have 1.5x power. Single use.",
+			shortDesc: "Holder's first successful Water-type attack will have 1.5× power. Single use.",
 		},
 	},
 	wateriumz: {
@@ -2506,7 +2523,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	wellspringmask: {
 		name: "Wellspring Mask",
-		shortDesc: "Ogerpon-Wellspring: 1.2x power attacks; Terastallize to gain Embody Aspect.",
+		shortDesc: "Ogerpon-Wellspring: 1.2× power attacks; Terastallize to gain Embody Aspect.",
 	},
 	wepearberry: {
 		name: "Wepear Berry",
@@ -2520,7 +2537,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "White Herb",
 		shortDesc: "Restores all lowered stat stages to 0 when one is less than 0. Single use.",
 
-		end: "  [POKEMON] returned its stats to normal using its White Herb!",
+		end: "  {POKEMON} returned its stats to normal using its White Herb!",
 	},
 	widelens: {
 		name: "Wide Lens",
@@ -2546,7 +2563,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	zapplate: {
 		name: "Zap Plate",
-		shortDesc: "Holder's Electric-type attacks have 1.2x power. Judgment is Electric type.",
+		shortDesc: "Holder's Electric-type attacks have 1.2× power. Judgment is Electric type.",
 	},
 	zeraorite: {
 		name: "Zeraorite",
@@ -2599,15 +2616,15 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Mystery Berry",
 		shortDesc: "(Gen 2) Restores 5 PP to the first of the holder's moves to reach 0 PP. Single use.",
 
-		activate: "  [POKEMON] restored PP to its [MOVE] move using Mystery Berry!",
+		activate: "  {POKEMON} restored PP to its {MOVE} move using Mystery Berry!",
 	},
 	pinkbow: {
 		name: "Pink Bow",
-		shortDesc: "(Gen 2) Holder's Normal-type attacks have 1.1x power.",
+		shortDesc: "(Gen 2) Holder's Normal-type attacks have 1.1× power.",
 	},
 	polkadotbow: {
 		name: "Polkadot Bow",
-		shortDesc: "(Gen 2) Holder's Normal-type attacks have 1.1x power.",
+		shortDesc: "(Gen 2) Holder's Normal-type attacks have 1.1× power.",
 	},
 	przcureberry: {
 		name: "PRZ Cure Berry",
@@ -2626,7 +2643,7 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	vilevial: {
 		name: "Vile Vial",
-		shortDesc: "If held by a Venomicon, its Poison- and Flying-type attacks have 1.2x power.",
+		shortDesc: "If held by a Venomicon, its Poison- and Flying-type attacks have 1.2× power.",
 	},
 
 	// Nuevo Meta items
