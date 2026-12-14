@@ -9540,7 +9540,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			this.debug(`Base Power: ${basePowerAfterMultiplier}`);
 			if (basePowerAfterMultiplier <= 100) {
 				this.debug('Hundred Legs boost');
-				return this.chainModify(1.4);
+				move.basePower = 100;
 			}
 		},
 		flags: { },

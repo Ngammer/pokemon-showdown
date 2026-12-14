@@ -16949,6 +16949,8 @@ gengar: {
 			focusblast: ["9M"],
 			foulplay: ["9M"],
 			frustration: ["9M"],
+			furyattack: ["9M"],
+			furyswipes: ["9M"],
 			gigadrain: ["9M"],
 			gunkshot: ["9M"],
 			haze: ["9M"],
@@ -17030,6 +17032,7 @@ gengar: {
 			venoshock: ["9M"],
 			willowisp: ["9M"],
 			wonderroom: ["9M"],
+			wrap: ["9M"],
 			//zapcannon //Removido
 			//toxic //Removido
 			//thunderbolt //Removido
@@ -88671,6 +88674,7 @@ sylveon: {
 			charm: ["9M", "9L12", "9M"],
 			confide: ["9M"],
 			covet: ["9T"],
+			cyclonesphere: ["9M"],
 			dazzlinggleam: ["9M", "9M", "9M"],
 			defog: ["9T"],
 			disarmingvoice: ["9M"],
@@ -94229,6 +94233,7 @@ sylveon: {
 			facade: ["9M", "9M"],
 			fly: ["9M", "9L40", "9M", "9L40"],
 			focusenergy: ["9M"],
+			frustration: ["9M"],
 			gigadrain: ["9M", "9M"],
 			gigaimpact: ["9M", "9M"],
 			grassknot: ["9M", "9M"],
@@ -94255,6 +94260,7 @@ sylveon: {
 			solarbeam: ["9M", "9M"],
 			substitute: ["9M", "9M"],
 			sunnyday: ["9M", "9M"],
+			supersonic: ["9M"],
 			takedown: ["9M"],
 			terablast: ["9M"],
 			trailblaze: ["9M"],
