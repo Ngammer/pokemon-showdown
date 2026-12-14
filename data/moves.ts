@@ -18064,17 +18064,36 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 				}
 				return 5;
 			},
-			onAnyModifyDamage(damage, source, target, move) {
+			/* onAnyModifyDamage(damage, source, target, move) {
 				if (target !== source && this.effectState.target.hasAlly(target)) {
 					if (!target.getMoveHitData(move).crit && !move.infiltrates) {
 						this.debug('Smokescreen weaken');
 						if (this.activePerHalf > 1) return this.chainModify([1, 4]);
-						return this.chainModify(0.25);
+						return this.chainModify(0.75);
 					}
+				}
+			},*/
+			onAnyModifyDamage(damage, source, target, move) {
+				if (this.effectState.target.hasAlly(source)) {
+					if (!target.getMoveHitData(move).crit && !move.infiltrates) {
+					this.debug('Smokescreen weaken outgoing damage');
+					return this.chainModify(0.75);
+					} 
+				}
+			},
+			onAnyHit(target, source, move) {
+				if (move.flags['wind'] && move.name !== 'Smokescreen') {
+					this.debug('Smokescreen end wind');
+					this.effectState.target.removeSideCondition('smokescreen');
 				}
 			},
 			onSideStart(side) {
 				this.add('-sidestart', side, 'Smokescreen');
+			},
+			onSideRestart(side, source) {
+				this.effectState.duration = (source?.hasItem('lightclay') || source?.hasAbility('screensetter')) ? 8 : 5;
+				this.add('-sidestart', side, 'Smokescreen');
+				return true;
 			},
 			onSideResidualOrder: 26,
 			onSideResidualSubOrder: 1,
@@ -18082,7 +18101,6 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 				this.add('-sideend', side, 'Smokescreen');
 			},
 		},
-
 		target: "normal",
 		type: "Fire",
 		zMove: { boost: { evasion: 1 } },
