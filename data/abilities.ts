@@ -2512,6 +2512,12 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		onStart(pokemon) {
 			this.boost({ accuracy: 1 }, pokemon);
 		},
+		onUpdate(pokemon) {
+			if (pokemon.volatiles['blindness']) {
+				this.add('-activate', pokemon, 'ability: Oblivious');
+				pokemon.removeVolatile('blindness');
+			}
+		},
 		flags: { breakable: 1 },
 		name: "Keen Eye",
 		rating: 0.5,

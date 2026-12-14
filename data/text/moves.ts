@@ -1331,8 +1331,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	darknessgem: {
 		name: "Darkness Gem",
-		desc: "Inflicts Blindness on the target when the attack lands. While blinded, the Pokémon cannot choose the target of its moves except those targeting itself or the field, and cannot switch out or flee. Lasts 2 turns, or 3 turns if holding Sunglasses.",
-		shortDesc: "Applies Blindness on hit; traps and locks targets.",
+		desc: "Inflicts Blindness on the target when the attack lands (Pokémon with Keen Eye are immune). While blinded, the Pokémon cannot choose the target of its moves except those targeting itself or the field, and cannot switch out or flee. Lasts 2 turns, or 3 turns if holding Sunglasses.",
+		shortDesc: "Applies Blindness on hit (Keen Eye immune); traps and locks targets.",
 	},
 	darkpulse: {
 		name: "Dark Pulse",

@@ -23689,12 +23689,12 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		flags: { contact: 1, protect: 1, mirror: 1, darkness: 1 },
 		secondary: {
 			chance: 100,
-			volatileStatus: 'darknessgem',
+			volatileStatus: 'blindness',
 		},
 		target: "normal",
 		type: "Rock",
 		contestType: "Cool",
-		volatileStatus: 'darknessgem',
+		volatileStatus: 'blindness',
 		condition: {
 			duration: 2,
 			durationCallback(source, effect) {
