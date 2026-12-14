@@ -2094,8 +2094,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	ficklebeam: {
 		name: "Fickle Beam",
-		desc: "Hits five times. Each hit has a 10% chance to lower a random stat of the target by 1 stage.",
-		shortDesc: "Hits 5 times; 10% per hit to lower a stat.",
+		desc: "Hits five times. Each hit has a 20% chance to lower a random stat of the target by 1 stage.",
+		shortDesc: "Hits 5 times; 20% per hit to lower a stat.",
 	},
 	fierydance: {
 		name: "Fiery Dance",

@@ -2852,8 +2852,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	foulwrestler: {
 		name: "Foul Wrestler",
-		desc: "This Pokemon's punch and charge moves have a 30% chance to lower the target's Defense by 1 stage per hit.",
-		shortDesc: "Punch/Slamming moves have a 30% chance per hit to lower foe's Defense.",
+		desc: "This Pokemon's punch and charge moves have a 50% chance to lower the target's Defense by 1 stage per hit.",
+		shortDesc: "Punch/Slamming moves have a 50% chance per hit to lower foe's Defense.",
 	},
 	foongusaffinity: {
 		name: "Foongus Affinity",
@@ -2994,5 +2994,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		name: "Eternal Party",
 		desc: "Dance moves gain priority. The user is immune to sound moves and instead has a random stat raised by 1 stage when hit by one (does not redirect sound moves).",
 		shortDesc: "Dance moves get priority; immune to sound moves, +1 random stat instead (no redirect).",
+	},
+	tyrannicaloverlord: {
+		name: "Tyrannical Overlord",
+		desc: "This Pokémon's moves have their power boosted by 7% for each opposing Pokémon that is still alive.",
+		shortDesc: "+7% move power per alive opposing Pokémon.",
 	},
 };

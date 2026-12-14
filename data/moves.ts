@@ -5599,7 +5599,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		flags: { protect: 1, mirror: 1, metronome: 1, beam: 1 },
 		multihit: 5,
 		secondary: {
-			chance: 10,
+			chance: 20,
 			onHit(target, source) {
 				const result = this.random(4);
 				if (result === 0) {

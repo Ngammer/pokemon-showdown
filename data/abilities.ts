@@ -10138,7 +10138,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			// Despite not being a secondary, Shield Dust / Covert Cloak block Poison Touch's effect
 			if (move.flags['slamming'] || move.flags['punch']) {
 				const r = this.random(100);
-				if (r < 30) {
+				if (r < 50) {
 					this.boost({ def: -1 }, target, source, null, true, false);
 				}
 			}
