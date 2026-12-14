@@ -8557,7 +8557,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Hail",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, field: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, field: 1, bullet: 1 },
 		onAfterHit(target, source, move) {
 			if (!move.hasSheerForce && source.hp) {
 				for (const side of source.side.foeSidesWithConditions()) {
@@ -11598,7 +11598,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Make It Rain",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
 		self: {
 			boosts: {
 				spa: -1,
@@ -12362,7 +12362,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Metal Burst",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, failmefirst: 1, bullet: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, failmefirst: 1, explosion: 1 },
 		onTry(source) {
 			const lastDamagedBy = source.getLastDamagedBy(true);
 			if (!lastDamagedBy?.thisTurn) return false;
@@ -12419,7 +12419,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		accuracy: 100,
 		basePower: 50,
 		category: "Physical",
-
+		multihit: 3,
 		name: "Meteor Assault",
 		pp: 5,
 		priority: 0,
@@ -14441,7 +14441,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Poltergeist",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
 		onTry(source, target) {
 			return !!target.item;
 		},
