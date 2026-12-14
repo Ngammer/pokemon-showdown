@@ -12423,9 +12423,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Meteor Assault",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, contact: 1, cosmic: 1 },
+		flags: { protect: 1, mirror: 1, contact: 1, cosmic: 1, piercing: 1 },
 		critRatio: 2,
-
 		target: "normal",
 		type: "Fighting",
 	},
@@ -18187,7 +18186,6 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
 		critRatio: 2,
 		tracksTarget: true,
-
 		target: "normal",
 		type: "Water",
 	},
