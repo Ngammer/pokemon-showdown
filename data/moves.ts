@@ -13145,7 +13145,6 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1, sticky: 1 },
 		critRatio: 2,
-
 		target: "normal",
 		type: "Ground",
 		contestType: "Tough",
