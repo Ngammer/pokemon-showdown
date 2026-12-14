@@ -253,135 +253,135 @@ export const Moves: import('../../../sim/dex-moves').ModdedMoveDataTable = {
 	},
 	gmaxbefuddle: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxcannonade: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxcentiferno: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxchistrike: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxcuddle: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxdepletion: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxdrumsolo: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxfinale: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxfireball: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxfoamburst: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxgoldrush: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxgravitas: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxhydrosnipe: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxmalodor: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxmeltdown: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxoneblow: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxrapidflow: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxreplenish: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxresonance: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxsandblast: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxsmite: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxsnooze: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxsteelsurge: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxstonesurge: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxstunshock: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxsweetness: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxtartness: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxterror: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxvinelash: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxvolcalith: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxvoltcrash: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxwildfire: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	gmaxwindrage: {
 		inherit: true,
-
+		isNonstandard: "Gmax",
 	},
 	grasspledge: {
 		inherit: true,
@@ -617,8 +617,6 @@ export const Moves: import('../../../sim/dex-moves').ModdedMoveDataTable = {
 	},
 	metronome: {
 		inherit: true,
-		desc: "A random move is selected for use, other than After You, Belch, Body Press, Chatter, Copycat, Counter, Covet, Destiny Bond, Detect, Dragon Ascent, Endure, Feint, Focus Punch, Follow Me, Helping Hand, Life Dew, Metronome, Mimic, Mirror Coat, Nature Power, Origin Pulse, Precipice Blades, Protect, Quash, Quick Guard, Rage Powder, Sketch, Sleep Talk, Snarl, Snore, Spiky Shield, Struggle, Switcheroo, Thief, Transform, Trick, or Wide Guard.",
-		shortDesc: "Picks a random move.",
 	},
 	mindblown: {
 		inherit: true,

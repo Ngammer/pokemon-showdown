@@ -168,19 +168,7 @@ function getSets(species: string | Species, format: string | Format = 'gen9rando
 			.readIfExistsSync() || '{}'
 	);
 	const data = setsFile[species.id];
-	// Temporarily modified for Mega Invasion randomized spotlight
-	if (!data?.sets?.length) {
-		if (format.mod === 'gen9' && !isDoubles) {
-			const megaSetsFile = JSON.parse(
-				FS(`data/random-battles/${folderName}/sets-megainvasion.json`)
-					.readIfExistsSync() || '{}'
-			);
-			const megaData = megaSetsFile[species.id];
-			if (!megaData?.sets?.length) return null;
-			return megaData;
-		}
-		return null;
-	}
+	if (!data?.sets?.length) return null;
 	return data;
 }
 
@@ -538,6 +526,29 @@ function CAP1v1Sets(species: string | Species) {
 	return buf;
 }
 
+function rrrSets(species: Species) {
+	const rrrData: { [k: string]: { flagshipMove?: string, secondaryMove?: string, otherMoves?: string[] } } =
+		JSON.parse(FS(`data/random-battles/champions/rrr-sets.json`).readIfExistsSync() || '{}');
+	const formatName = Dex.formats.get('gen9championsrosterranchrumble').name;
+	const setsToCheck = [species];
+	if (species.otherFormes) setsToCheck.push(...species.otherFormes.map(pkmn => Dex.species.get(pkmn)));
+
+	const movesets = [];
+	for (const pokemon of setsToCheck) {
+		const data = rrrData[pokemon.id];
+		if (!data) continue;
+		// The flagship and secondary moves are always in the set, and the rest are picked from otherMoves
+		const fixedMoves = [data.flagshipMove, data.secondaryMove].filter(Boolean) as string[];
+		const otherMoves = (data.otherMoves || []).slice().sort();
+		const picks = Math.min(4 - fixedMoves.length, otherMoves.length);
+		let buf = `<span class="gray">Moves for ${pokemon.name} in ${formatName}:</span><br/>`;
+		if (fixedMoves.length) buf += `<b>Always has</b>: ${fixedMoves.map(formatMove).join(', ')}<br/>`;
+		if (picks) buf += `<b>${picks} random from</b>: ${otherMoves.map(formatMove).join(', ')}`;
+		movesets.push(buf);
+	}
+	return movesets.length ? movesets.join('<hr/>') : null;
+}
+
 export const commands: Chat.ChatCommands = {
 	randbats: 'randombattles',
 	nuevometarandombattle: 'randombattles',
@@ -558,13 +569,11 @@ export const commands: Chat.ChatCommands = {
 		let isBaby = cmd === 'babyrandombattle' || cmd === 'babyrands';
 		let isFFA = cmd === 'freeforallrandombattle' || cmd === 'ffarands' || cmd === 'randffats' || cmd === 'randffa';
 		let isNoDMax = cmd.includes('nodmax');
-		let isMegaInvasion = false;
 		if (battle) {
 			if (battle.format.includes('nodmax')) isNoDMax = true;
 			if (battle.gameType === 'doubles') isDoubles = true;
 			if (battle.format.includes('baby')) isBaby = true;
 			if (battle.gameType === 'freeforall') isFFA = true;
-			if (battle.format.includes('megainvasion')) isMegaInvasion = true;
 		}
 
 		const args = target.split(',');
@@ -586,10 +595,9 @@ export const commands: Chat.ChatCommands = {
 			inexactMsg = `No Pok\u00e9mon named '${args[0]}' was found${Dex.gen > dex.gen ? ` in Gen ${dex.gen}` : ""}. Searching for '${searchResults[0].name}' instead.`;
 		}
 		const species = dex.species.get(searchResults[0].name);
-		if (species.isMega || species.forme === 'Primal') isMegaInvasion = true;
 		const babyModifier = isBaby ? 'baby' : '';
 		// Gen 8 Random Doubles is temporarily using singles sets
-		const doublesModifier = (isDoubles && mod === 'gen9') ? 'doubles' : '';
+		const doublesModifier = (isDoubles && dex.gen === 9) ? 'doubles' : '';
 		const freeForAllModifier = (isFFA && mod === 'gen9') ? 'freeforall' : '';
 		const noDMaxModifier = isNoDMax ? 'nodmax' : '';
 		const formatName = `${mod}${freeForAllModifier}${babyModifier}random${doublesModifier}battle${noDMaxModifier}`;
@@ -636,8 +644,6 @@ export const commands: Chat.ChatCommands = {
 			if (mod === 'gen8' && !isNoDMax) setsToCheck.push(dex.species.get(`${args[0]}gmax`));
 			if (species.otherFormes) setsToCheck.push(...species.otherFormes.map(pkmn => dex.species.get(pkmn)));
 			for (const pokemon of setsToCheck) {
-				// For Gen 9, only show megas/primals if they were the argument or the command was used in a mega invasion battle room
-				if (mod === 'gen9' && (pokemon.isMega || pokemon.forme === 'Primal') && !isMegaInvasion) continue;
 				const data = getSets(pokemon, format.id);
 				if (!data) continue;
 				const sets = data.sets;
@@ -774,6 +780,22 @@ export const commands: Chat.ChatCommands = {
 	},
 	cap1v1help: [
 		`/cap1v1 [pokemon] - Displays a Pok\u00e9mon's CAP 1v1 sets.`,
+	],
+
+	rosterranch: 'rosterranchrumble',
+	rrr: 'rosterranchrumble',
+	rosterranchrumble(target) {
+		if (!this.runBroadcast()) return;
+		if (!target) return this.parse(`/help rosterranchrumble`);
+		const species = Dex.species.get(target);
+		if (!species.exists) throw new Chat.ErrorMessage(`Error: Pok\u00e9mon '${target.trim()}' not found.`);
+		const sets = rrrSets(species);
+		if (!sets) throw new Chat.ErrorMessage(`Error: ${species.name} has no sets in Roster Ranch Rumble.`);
+		return this.sendReplyBox(sets);
+	},
+	rosterranchrumblehelp: [
+		`/rosterranchrumble OR /rrr [pokemon] - Displays a Pok\u00e9mon's possible moves in [Gen 9 Champions] Roster Ranch Rumble.`,
+		`Also available as /rosterranch.`,
 	],
 
 	setodds: 'randombattlesetprobabilities',

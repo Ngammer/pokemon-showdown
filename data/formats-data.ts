@@ -812,7 +812,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		natDexTier: "OU",
 	},
 	weezinggalar: {
-		tier: "OU",
+		tier: "RU",
 		doublesTier: "(DUU)",
 		natDexTier: "OU",
 	},
@@ -3692,7 +3692,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		natDexTier: "OU",
 	},
 	vullaby: {
-		tier: "LC",
+		tier: "NFE",
 	},
 	mandibuzz: {
 		tier: "OU",
@@ -5621,7 +5621,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "NFE",
 	},
 	garganacl: {
-		tier: "OU",
+		tier: "UUBL",
 		doublesTier: "DUU",
 		natDexTier: "OU",
 	},
@@ -6243,9 +6243,13 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	ramnarok: {
 		isNonstandard: "CAP",
-		tier: "Illegal",
+		tier: "CAP LC",
 	},
 	obliteryx: {
+		isNonstandard: "CAP",
+		tier: "CAP",
+	},
+	mysteria: {
 		isNonstandard: "CAP",
 		tier: "CAP",
 	},
