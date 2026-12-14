@@ -241,9 +241,9 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		formeOrder: ["Blastoise", "Blastoise-Mega"],
 		canGigantamax: "G-Max Cannonade",
 	},
-	blastoisemegay: {
+	blastoisemega: {
 		num: 9,
-		name: "Blastoise-Mega-Y",
+		name: "Blastoise-Mega",
 		baseSpecies: "Blastoise",
 		forme: "Mega-Y",
 		types: ["Water", "Steel"],
