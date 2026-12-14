@@ -23475,6 +23475,7 @@ magmortar: {
 		learnset: {
 			acidspray: ["9M"],
 			attract: ["9M"],
+			barrage: ["9M"],
 			bodyslam: ["9M"],
 			brickbreak: ["9M"],
 			bulldoze: ["9M"],
@@ -36098,6 +36099,7 @@ dudunsparce: {
 			airslash: ["9M"],
 			amnesia: ["9M"],
 			ancientpower: ["9M"],
+			barrage: ["9M"],
 			batonpass: ["9M"],
 			bodyslam: ["9M"],
 			boomburst: ["9M"],
@@ -50548,6 +50550,7 @@ sylveon: {
 			afteryou: ["9T", "9T", "9T"],
 			amnesia: ["9M", "9L19", "9L19", "9L19", "9L19", "9L25", "9L31"],
 			attract: ["9M", "9M", "9M", "9M", "9M"],
+			barrage: ["9M"],
 			bodypress: ["9M"],
 			bodyslam: ["9M", "9T"],
 			bulldoze: ["9M", "9L12", "9M", "9M", "9M"],
@@ -50642,6 +50645,7 @@ sylveon: {
 			amnesia: ["9M", "9L52", "9M", "9L52", "9L40", "9L40", "9L49", "9L49", "9L40"],
 			ancientpower: ["9E", "9E"],
 			attract: ["9M", "9M", "9M", "9M", "9M", "9M"],
+			barrage: ["9M"],
 			bodypress: ["9M", "9M", "8S0"],
 			bodyslam: ["9M", "9L32", "9M", "9L32", "9L27", "9L27", "9L33", "9L33", "9T", "9L20"],
 			bulldoze: ["9M", "9M", "9M", "9M", "9M"],
@@ -56300,6 +56304,7 @@ sylveon: {
 	groudon: {
 		learnset: {
 			ancientpower: ["9L1", "9L1", "9L1", "9L1", "9L45", "9S3", "9T", "9L15", "9S2", "9L15"],
+			barrage: ["9M"],
 			block: ["9T", "9T", "9T", "9T"],
 			bodypress: ["9M"],
 			bodyslam: ["9M", "9M", "9T"],
@@ -63214,6 +63219,7 @@ sylveon: {
 		learnset: {
 			ancientpower: ["9L12", "9L12", "9L1", "9L1", "9L1", "9T", "9L1", "9S2"],
 			attract: ["9M", "9M", "9M", "9M", "9M"],
+			barrage: ["9M"],
 			bodypress: ["9M", "9M"],
 			bodyslam: ["9M", "9M"],
 			bugbite: ["9T", "9T", "9T", "9T"],
@@ -79826,6 +79832,7 @@ sylveon: {
 		learnset: {
 			acrobatics: ["9M"],
 			attract: ["9M", "9M"],
+			barrage: ["9M"],
 			bodyslam: ["9M"],
 			bounce: ["9T", "9T"],
 			bulldoze: ["9M", "9M", "9M"],
@@ -82013,6 +82020,7 @@ sylveon: {
 			aquatail: ["9T", "9T"],
 			attract: ["9M", "9M", "9M"],
 			aurasphere: ["9M", "9L42", "9M", "9L42", "9L1", "9L1"],
+			barrage: ["9M"],
 			blizzard: ["9M"],
 			bodyslam: ["9M"],
 			bounce: ["9L49", "9M", "9L49", "9T", "9T"],
@@ -83726,6 +83734,7 @@ sylveon: {
 			allyswitch: ["9M", "9T"],
 			astonish: ["9L1", "9L1", "9L1"],
 			attract: ["9M", "9M", "9M"],
+			barrage: ["9M"],
 			brutalswing: ["9M"],
 			bulletseed: ["9M", "9L20", "9L26", "9L26"],
 			chargebeam: ["9M", "9M"],
@@ -84734,6 +84743,7 @@ sylveon: {
 	},
 	volcanion: {
 		learnset: {
+			barrage: ["9M"],
 			bodypress: ["9M", "9M"],
 			bodyslam: ["9M", "9M", "9L46", "9L46"],
 			brickbreak: ["9M", "9M", "9M", "9M"],
@@ -89566,6 +89576,7 @@ sylveon: {
 	turtonator: {
 		learnset: {
 			attract: ["9M", "9M"],
+			barrage: ["9M"],
 			block: ["9T"],
 			bodypress: ["9M"],
 			bodyslam: ["9M", "9L32", "9L33", "7S0"],
@@ -92344,6 +92355,7 @@ sylveon: {
 		learnset: {
 			afteryou: ["9T"],
 			astonish: ["9L1", "9L1"],
+			barrage: ["9M"],
 			calmmind: ["9M", "9L50", "9M", "9L31"],
 			confide: ["9M"],
 			confuseray: ["9L20"],
@@ -92912,6 +92924,7 @@ sylveon: {
 			agility: ["9M", "9L24", "9M", "9L24"],
 			assurance: ["9M"],
 			attract: ["9M"],
+			barrage: ["9M"],
 			batonpass: ["9M", "9M"],
 			blastburn: ["9M", "9T"],
 			blazekick: ["9M"],
@@ -94115,6 +94128,7 @@ sylveon: {
 		learnset: {
 			ancientpower: ["9L20", "9L20"],
 			attract: ["9M"],
+			barrage: ["9M"],
 			bodypress: ["9M", "9M"],
 			bodyslam: ["9M", "9M"],
 			bulldoze: ["9M", "9M"],
@@ -95769,6 +95783,7 @@ sylveon: {
 			attract: ["9L25", "9M", "9L25"],
 			calmmind: ["9M", "9M"],
 			charm: ["9M", "9L20", "9M"],
+			confuseray: ["9M"],
 			dazzlinggleam: ["9M", "9L35", "9M", "9L35"],
 			decorate: ["9L0", "9L0"],
 			disarmingvoice: ["9M"],
@@ -95787,6 +95802,7 @@ sylveon: {
 			helpinghand: ["9M", "9M"],
 			hyperbeam: ["9M", "9M"],
 			imprison: ["9M", "9M"],
+			lifedew: ["9M"],
 			lightscreen: ["9M", "9M"],
 			magicalleaf: ["9M", "9M"],
 			magicroom: ["9M"],
@@ -95813,6 +95829,7 @@ sylveon: {
 			sweetscent: ["9L1", "9L1"],
 			tackle: ["9L1", "9L1"],
 			terablast: ["9M"],
+			thunderwave: ["9M"],
 			triattack: ["9M"],
 			wonderroom: ["9M"],
 		},
@@ -100208,6 +100225,7 @@ sylveon: {
 		learnset: {
 			acidspray: ["9M"],
 			assurance: ["9L10"],
+			barrage: ["9M"],
 			bodyslam: ["9M"],
 			bulldoze: ["9M"],
 			curse: ["9M"],
@@ -103750,6 +103768,7 @@ sylveon: {
 			armorcannon: ["9L62"],
 			astonish: ["9L1"],
 			aurasphere: ["9M"],
+			barrage: ["9M"],
 			calmmind: ["9M", "9L37"],
 			clearsmog: ["9L8"],
 			confuseray: ["9M"],

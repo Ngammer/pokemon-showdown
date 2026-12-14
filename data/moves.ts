@@ -1080,7 +1080,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Barrage",
 		pp: 20,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1, explosion: 1 },
 		multihit: [2, 5],
 
 		target: "normal",
