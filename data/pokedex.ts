@@ -16113,7 +16113,21 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		color: "Brown",
 		evos: ["Lycanroc", "Lycanroc-Midnight", "Lycanroc-Dusk"],
 		eggGroups: ["Field"],
-		formeOrder: ["Rockruff", "Rockruff"], // TODO: Rockruff-Dusk
+		formeOrder: ["Rockruff", "Rockruff-Dusk"],
+	},
+	rockruffdusk: {
+		num: 744,
+		name: "Rockruff-Dusk",
+		baseSpecies: "Rockruff",
+		forme: "Dusk",
+		types: ["Rock"],
+		baseStats: { hp: 55, atk: 75, def: 55, spa: 45, spd: 55, spe: 65 },
+		abilities: { 0: "Own Tempo" },
+		heightm: 0.5,
+		weightkg: 9.2,
+		color: "Brown",
+		evos: ["Lycanroc-Dusk"],
+		eggGroups: ["Field"],
 	},
 	lycanroc: {
 		num: 745,

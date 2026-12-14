@@ -51,7 +51,6 @@ function getDefaultStats(): Stats {
 			gen9babyrandombattle: { mons: {} },
 			gen9chatbats: { mons: {} },
 			gen9touhoumonsrandombattle: { mons: {} },
-			gen9mixandmegalimitedsupplyrandombattle: { mons: {} },
 			gen9superstaffbrosultimate: { mons: {} },
 			gen9championsrandombattle: { mons: {} },
 			gen9championsrandomdoublesbattle: { mons: {} },
