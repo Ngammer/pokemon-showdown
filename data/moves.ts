@@ -6014,7 +6014,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePower: 60,
 		category: "Special",
 		name: "Flash",
-		pp: 20,
+		pp: 10,
 		priority: 1,
 		flags: { protect: 1, mirror: 1, metronome: 1, light: 1, field: 1 },
 		stallingMove: true,
@@ -8317,7 +8317,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	growl: {
 		num: 45,
-		accuracy: 85,
+		accuracy: 90,
 		basePower: 0,
 		category: "Status",
 		name: "Growl",
@@ -8325,7 +8325,13 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		priority: 1,
 		flags: { protect: 1, reflectable: 1, mirror: 1, sound: 1, bypasssub: 1, metronome: 1, cantusetwice: 1 },
 		forceSwitch: true,
-
+		stallingMove: true,
+		onPrepareHit(pokemon) {
+			return !!this.queue.willAct() && this.runEvent('StallMove', pokemon);
+		},
+		onHit(pokemon) {
+			pokemon.addVolatile('stall');
+		},
 		target: "allAdjacentFoes",
 		type: "Normal",
 		zMove: { boost: { def: 1 } },
