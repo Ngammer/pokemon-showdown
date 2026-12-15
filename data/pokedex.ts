@@ -19700,7 +19700,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		heightm: 1.8, // cambiar
 		weightkg: 40, // cambiar
 		color: "White", // cambiar
-		evos: ["Archaludon"], // cambiar
+		evos: ["Wardaludon"],
 		eggGroups: ["Mineral", "Dragon"],
 	},
 	duraludongmax: {
@@ -24347,5 +24347,19 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		prevo: "Spinda",
 		evoLevel: 26, // cambiar
 		eggGroups: ["Field", "Human-Like"],
+	},
+	wardaludon: {
+		num: -1020,
+		name: "Wardaludon",
+		types: ["Steel", "Electric"],
+		baseStats: { hp: 90, atk: 105, def: 130, spa: 125, spd: 65, spe: 85 }, // cambiar
+		abilities: { 0: "Stamina", 1: "Sturdy", H: "Stalwart" }, // cambiar
+		heightm: 2, // cambiar
+		weightkg: 60, // cambiar
+		color: "White", // cambiar
+		prevo: "Duraludon-Kanto",
+		evoType: "useItem", // cambiar
+		evoItem: "Metal Alloy", // cambiar
+		eggGroups: ["Mineral", "Dragon"],
 	},
 };
