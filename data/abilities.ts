@@ -9659,7 +9659,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		num: -240,
 	},
 	piercingboost: {
-		onSourceDamagingHit(damage, target, source, move) {
+		onHit(target, source, move) {
 			if (move.flags['piercing']) {
 				this.boost({ spe: 1 });
 			}
