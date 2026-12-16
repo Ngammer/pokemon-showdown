@@ -5251,8 +5251,17 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		doublesTier: "NFE",
 		natDexTier: "OU",
 	},
+	duraludonkanto: {
+		tier: "OU",
+		doublesTier: "NFE",
+		natDexTier: "OU",
+	},
+	wardaludon: {
+		tier: "OU",
+		doublesTier: "DOU",
+		natDexTier: "OU",
+	},
 	duraludongmax: {
-
 		tier: "OU",
 	},
 	dreepy: {
