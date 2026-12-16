@@ -1710,7 +1710,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Bonemerang",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
 		multihit: 2,
 
 		target: "normal",
@@ -6102,7 +6102,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Fleur Cannon",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, bullet: 1, beam: 1 },
+		flags: { protect: 1, mirror: 1, beam: 1 },
 		self: {
 			boosts: {
 				spa: -2,
@@ -8204,7 +8204,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Grav Apple",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, bullet: 1 },
+		flags: { protect: 1, mirror: 1 },
 		onBasePower(basePower) {
 			if (this.field.getPseudoWeather('gravity')) {
 				return this.chainModify(1.5);
@@ -11604,7 +11604,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Make It Rain",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1},
 		self: {
 			boosts: {
 				spa: -1,
@@ -12600,7 +12600,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Mind Blown",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, bullet: 1, explosion: 1, light: 1 },
+		flags: { protect: 1, mirror: 1, explosion: 1, light: 1 },
 		mindBlownRecoil: true,
 		onMoveFail(target, source, move) {
 			if (move.multihit) return;
@@ -14445,7 +14445,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Poltergeist",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1},
 		onTry(source, target) {
 			return !!target.item;
 		},
@@ -16221,7 +16221,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Rock Throw",
 		pp: 15,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1},
 		willCrit: true,
 
 		target: "normal",
@@ -16844,7 +16844,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Searing Shot",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1, explosion: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, explosion: 1 },
 		secondary: {
 			chance: 30,
 			status: 'brn',
@@ -18055,7 +18055,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Smokescreen",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, reflectable: 1, mirror: 1, metronome: 1, bullet: 1, wind: 1 },
+		flags: { protect: 1, reflectable: 1, mirror: 1, metronome: 1, wind: 1 },
 		sideCondition: 'smokescreen',
 		condition: {
 			duration: 5,
@@ -21874,7 +21874,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Water Gun",
 		pp: 25,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1},
 		willCrit: true,
 
 		target: "normal",
@@ -22718,7 +22718,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Beakdrill",
 		pp: 10,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, piercing: 1, bullet: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, piercing: 1, bullet: 1 },
 		critRatio: 2,
 
 		target: "normal",
