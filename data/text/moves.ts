@@ -4246,8 +4246,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	metalsound: {
 		name: "Metal Sound",
-		desc: "Lowers the target's Special Defense by 3 stages.",
-		shortDesc: "Lowers the target's Sp. Def by 3.",
+		shortDesc: "No additional effect.",
 	},
 	meteorassault: {
 		name: "Meteor Assault",

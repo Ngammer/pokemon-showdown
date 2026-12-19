@@ -2381,7 +2381,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	tectoanchor: {
 		name: "Tecto Anchor",
-		shortDesc: "Prevents forced switching. 30% foe's HP before fainting/forced switch unless Flying types. +15% Defense.",
+		desc: "Prevents this Pokemon from being forced to switch out. Deals 30% of the foe's max HP before fainting or forced switching (except Flying types) and boosts Defense by 15%.",
+		shortDesc: "No forced switch; +15% Def; 30% foe HP on KO/phaze.",
 	},
 	sage: {
 		name: "Sage",

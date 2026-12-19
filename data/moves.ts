@@ -12414,7 +12414,6 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		pp: 5,
 		priority: 0,
 		flags: { protect: 1, mirror: 1, sound: 1, bypasssub: 1, allyanim: 1, metronome: 1 },
-
 		target: "normal",
 		type: "Steel",
 		zMove: { boost: { spa: 1 } },
@@ -18787,7 +18786,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Splash",
 		pp: 40,
 		priority: 0,
-		flags: { gravity: 1, metronome: 1, dance: 1 },
+		flags: { gravity: 1, metronome: 1 },
 		onTry(source, target, move) {
 			if (!source.species.prevo && source.species.evos) {
 				this.boost({ atk: 1, def: 1, spa: 1, spd: 1, spe: 1 }, source, source);
@@ -23891,7 +23890,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Daruma Ritual",
 		pp: 5,
 		priority: 0,
-		flags: { snatch: 1, metronome: 1, sound: 1, dance: 1 },
+		flags: { snatch: 1, metronome: 1, sound: 1 },
 		onHit(target) {
 			if (target.hp >= target.maxhp / 2 && target.baseSpecies.baseSpecies === 'Darmanitan' &&
 				!['Zen', 'Galar-Zen'].includes(target.species.forme) && target.ability === 'zenmode') {
