@@ -250,7 +250,7 @@ venusaur: {
 			endure: ["9M"],
 			energyball: ["9M"],
 			facade: ["9M"],
-			floralhealing: ["9M"], //Añadido
+			// floralhealing: ["9M"], //Añadido
 			flowershield: ["9M"], //Añadido
 			focusblast: ["9M"], //Añadido
 			focusenergy: ["9M"], //Añadido
@@ -1312,7 +1312,7 @@ butterfree: {
 			terablast: ["9M"], //Añadido
 			terrainpulse: ["9M"], //Añadido
 			trailblaze: ["9M"], //Añadido
-			twinbeam: ["9M"], //Añadido
+			// twinbeam: ["9M"], //Añadido
 			venoshock: ["9M"],
 			weatherball: ["9M"], //Añadido
 			wonderroom: ["9M"], //Añadido
@@ -1841,7 +1841,7 @@ rattata: {
 			mudslap: ["9M"],
 			naturalgift: ["9M"],
 			poisonfang: ["9M"], //Añadido
-			populationbomb: ["9M"], //Añadido
+			// populationbomb: ["9M"], //Añadido
 			protect: ["9M"],
 			pursuit: ["9M"],
 			quickattack: ["9M"],
@@ -1944,7 +1944,7 @@ rattataalola: {
 			mimic: ["9M"], //Añadido
 			naturalgift: ["9M"], //Añadido
 			poisonfang: ["9M"], //Añadido
-			populationbomb: ["9M"], //Añadido
+			// populationbomb: ["9M"], //Añadido
 			protect: ["9M"],
 			pursuit: ["9M"],
 			quash: ["9M"],
@@ -2046,7 +2046,7 @@ raticate: {
 			mudslap: ["9M"],
 			naturalgift: ["9M"],
 			poisonfang: ["9M"], //Añadido
-			populationbomb: ["9M"], //Añadido
+			// populationbomb: ["9M"], //Añadido
 			protect: ["9M"],
 			pursuit: ["9M"],
 			quickattack: ["9M"],
@@ -2161,7 +2161,7 @@ raticatealola: {
 			moonlight: ["9M"], //Añadido
 			naturalgift: ["9M"], //Añadido
 			poisonfang: ["9M"], //Añadido
-			populationbomb: ["9M"], //Añadido
+			// populationbomb: ["9M"], //Añadido
 			powertrip: ["9M"],
 			protect: ["9M"],
 			punishment: ["9M"],
@@ -2274,7 +2274,7 @@ raticatealolatotem: {
 			mimic: ["9M"], //Añadido
 			naturalgift: ["9M"], //Añadido
 			poisonfang: ["9M"], //Añadido
-			populationbomb: ["9M"], //Añadido
+			// populationbomb: ["9M"], //Añadido
 			powertrip: ["9M"],
 			protect: ["9M"],
 			punishment: ["9M"],
@@ -3025,7 +3025,7 @@ pichuspikyeared: {
 			eerieimpulse: ["9M"], //Añadido
 			electricterrain: ["9M"],
 			electroball: ["9M"],
-			electroshot: ["9M"], //Añadido
+			// electroshot: ["9M"], //Añadido
 			electroweb: ["9M"],
 			encore: ["9M"],
 			endeavor: ["9M"],
@@ -3771,7 +3771,7 @@ pikachulibre: {
 			metronome: ["9M"], //Añadido
 			mimic: ["9M"], //Añadido
 			naturalgift: ["9M"], //Añadido
-			plasmafists: ["9M"],
+			// plasmafists: ["9M"],
 			playrough: ["9M"], //Añadido
 			poweruppunch: ["9M"], //Añadido
 			protect: ["9M"], //Añadido
@@ -5432,7 +5432,7 @@ sandslashalola: {
 			bodyslam: ["9M"],
 			brickbreak: ["9M"],
 			bulldoze: ["9M"],
-			chillyreception: ["9M"],
+			// chillyreception: ["9M"],
 			counter: ["9M"],
 			covet: ["9M"],
 			curse: ["9M"],
@@ -5457,7 +5457,7 @@ sandslashalola: {
 			furycutter: ["9M"],
 			furyswipes: ["9M"],
 			gigaimpact: ["9M"],
-			glaciallance: ["9M"], //Añadido
+			// glaciallance: ["9M"], //Añadido
 			gyroball: ["9M"],
 			harden: ["9M"], //Añadido
 			hardpress: ["9M"], //Añadido
@@ -5830,7 +5830,7 @@ nidoqueen: {
 			shadowball: ["9M"],
 			shadowclaw: ["9M"],
 			shockwave: ["9M"],
-			shoreup: ["9M"],
+			// shoreup: ["9M"],
 			slam: ["9M"], //Añadido
 			sleeptalk: ["9M"],
 			sludge: ["9M"], //Añadido
@@ -8221,7 +8221,7 @@ vileplume: {
 			faketears: ["9M"], //Añadido
 			flamethrower: ["9M"], //Añadido
 			flash: ["9M"],
-			floralhealing: ["9M"], //Añadido
+			// floralhealing: ["9M"], //Añadido
 			flowershield: ["9M"], //Añadido
 			focusblast: ["9M"], //Añadido
 			frustration: ["9M"],
@@ -8339,7 +8339,7 @@ bellossom: {
 			fairywind: ["9M"], //Añadido
 			faketears: ["9M"], //Añadido
 			flash: ["9M"],
-			floralhealing: ["9M"], //Añadido
+			// floralhealing: ["9M"], //Añadido
 			flowershield: ["9M"], //Añadido
 			focusblast: ["9M"], //Añadido
 			followme: ["9M"], //Añadido
@@ -8381,7 +8381,7 @@ bellossom: {
 			protect: ["9M"],
 			psychicnoise: ["9M"], //Añadido
 			psychoshift: ["9M"], //Añadido
-			purify: ["9M"], //Añadido
+			// purify: ["9M"], //Añadido
 			quiverdance: ["9M"],
 			ragepowder: ["9M"], //Añadido
 			raindance: ["9M"], //Añadido
@@ -9000,7 +9000,7 @@ diglettalola: {
 			scratch: ["9M"],
 			secretpower: ["9M"], //Añadido
 			shadowclaw: ["9M"],
-			shoreup: ["9M"], //Añadido
+			// shoreup: ["9M"], //Añadido
 			slam: ["9M"], //Añadido
 			slash: ["9M"],
 			sleeptalk: ["9M"],
@@ -9194,7 +9194,7 @@ dugtrioalola: {
 			scratch: ["9M"],
 			secretpower: ["9M"], //Añadido
 			shadowclaw: ["9M"],
-			shoreup: ["9M"], //Añadido
+			// shoreup: ["9M"], //Añadido
 			slam: ["9M"], //Añadido
 			slash: ["9M"],
 			sleeptalk: ["9M"],
@@ -10943,7 +10943,7 @@ arcaninehisui: {
 			block: ["9M"], //Añadido
 			bodyslam: ["9M"],
 			bulldoze: ["9M"],
-			burningbulwark: ["9M"], //Añadido
+			// burningbulwark: ["9M"], //Añadido
 			burnup: ["9M"], //Añadido
 			captivate: ["9M"], //Añadido
 			closecombat: ["9M"],
@@ -11463,7 +11463,7 @@ poliwrath: {
 			substitute: ["9M"],
 			superpower: ["9M"],
 			surf: ["9M"], //Añadido
-			surgingstrikes: ["9M"],
+			// surgingstrikes: ["9M"],
 			taunt: ["9M"], //Añadido
 			terablast: ["9M"],
 			thrash: ["9M"], //Añadido
@@ -13889,7 +13889,7 @@ rapidashgalar: {
 			faketears: ["9M"], //Añadido
 			fireblast: ["9M"], //Añadido
 			flash: ["9M"], //Añadido
-			fleurcannon: ["9M"], //Añadido
+			// fleurcannon: ["9M"], //Añadido
 			focusblast: ["9M"], //Añadido
 			frustration: ["9M"], //Añadido
 			futuresight: ["9M"],
@@ -13900,7 +13900,7 @@ rapidashgalar: {
 			healingwish: ["9M"],
 			healpulse: ["9M"],
 			heartstamp: ["9M"], //Añadido
-			heartswap: ["9M"], //Añadido
+			// heartswap: ["9M"], //Añadido
 			headbutt: ["9M"], //Añadido
 			helpinghand: ["9M"], //Añadido
 			hiddenpower: ["9M"],
@@ -13910,7 +13910,7 @@ rapidashgalar: {
 			icebeam: ["9M"], //Añadido
 			irontail: ["9M"],
 			lightscreen: ["9M"], //Añadido
-			luminacrash: ["9M"], //Añadido
+			// luminacrash: ["9M"], //Añadido
 			lunge: ["9M"], //Añadido
 			magicroom: ["9M"],
 			mefirst: ["9M"], //Añadido
@@ -15171,7 +15171,7 @@ magneton: {
 			terablast: ["9M"],
 			thunder: ["9M"], //Añadido
 			thunderbolt: ["9M"], //Añadido
-			thundercage: ["9M"], //Añadido
+			// thundercage: ["9M"], //Añadido
 			thundershock: ["9M"],
 			thunderwave: ["9M"],
 			triattack: ["9M"],
@@ -17455,7 +17455,7 @@ hypno: {
 			triattack: ["9M"],
 			trick: ["9M"],
 			trickroom: ["9M"],
-			twinbeam: ["9M"], //Añadido
+			// twinbeam: ["9M"], //Añadido
 			wakeupslap: ["9M"],
 			zenheadbutt: ["9M"],
 			//zapcannon //Removido
@@ -18334,7 +18334,7 @@ exeggutor: {
 			trailblaze: ["9M"], //Añadido
 			trick: ["9M"],
 			trickroom: ["9M"],
-			twinbeam: ["9M"], //Añadido
+			// twinbeam: ["9M"], //Añadido
 			uproar: ["9M"],
 			weatherball: ["9M"], //Añadido
 			woodhammer: ["9M"],
@@ -19037,7 +19037,7 @@ tyrogue: {
 			trailblaze: ["9M"], //Añadido
 			upperhand: ["9M"],
 			vacuumwave: ["9M"],
-			victorydance: ["9M"], //Añadido
+			// victorydance: ["9M"], //Añadido
 			workup: ["9M"],
 			//uproar //Removido
 			//toxic //Removido
@@ -19159,7 +19159,7 @@ hitmonlee: {
 			triplekick: ["9M"], //Añadido
 			upperhand: ["9M"],
 			vacuumwave: ["9M"],
-			victorydance: ["9M"], //Añadido
+			// victorydance: ["9M"], //Añadido
 			workup: ["9M"],
 			//wideguard //Removido
 			//uproar //Removido
@@ -19278,7 +19278,7 @@ hitmonchan: {
 			trailblaze: ["9M"],
 			upperhand: ["9M"],
 			vacuumwave: ["9M"],
-			victorydance: ["9M"], //Añadido
+			// victorydance: ["9M"], //Añadido
 			workup: ["9M"],
 			//uproar //Removido
 			//toxic //Removido
@@ -20979,7 +20979,7 @@ kangaskhan: {
 			mudslap: ["9M"],
 			naturalgift: ["9M"],
 			outrage: ["9M"],
-			populationbomb: ["9M"], //Añadido
+			// populationbomb: ["9M"], //Añadido
 			poweruppunch: ["9M"],
 			protect: ["9M"],
 			rage: ["9M"],
@@ -21356,8 +21356,8 @@ kingdrafeudal: {
 			bulletseed: ["9M"], //Añadido
 			captivate: ["9M"],
 			chillingwater: ["9M"],
-			clangingscales: ["9M"],
-			clangoroussoul: ["9M"],
+			// clangingscales: ["9M"],
+			// clangoroussoul: ["9M"],
 			curse: ["9M"],
 			cut: ["9M"], //Añadido
 			delusionancientrite: ["9M"],
@@ -22066,7 +22066,7 @@ mrmime: {
 			suckerpunch: ["9M"],
 			sweetkiss: ["9M"], //Añadido
 			taunt: ["9M"], //Añadido
-			teatime: ["9M"], //Añadido
+			// teatime: ["9M"], //Añadido
 			teeterdance: ["9M"],
 			telekinesis: ["9M"],
 			teleport: ["9M"],
@@ -22215,7 +22215,7 @@ mrmimegalar: {
 			suckerpunch: ["9M"],
 			sweetkiss: ["9M"], //Añadido
 			taunt: ["9M"], //Añadido
-			teatime: ["9M"], //Añadido
+			// teatime: ["9M"], //Añadido
 			teeterdance: ["9M"],
 			terablast: ["9M"], //Añadido
 			thunderwave: ["9M"],
@@ -22946,7 +22946,7 @@ elekid: {
 			eerieimpulse: ["9M"],
 			electricterrain: ["9M"],
 			electroball: ["9M"],
-			electroshot: ["9M"], //Añadido
+			// electroshot: ["9M"], //Añadido
 			electroweb: ["9M"],
 			encore: ["9M"], //Añadido
 			endure: ["9M"],
@@ -23054,7 +23054,7 @@ electabuzz: {
 			eerieimpulse: ["9M"],
 			electricterrain: ["9M"],
 			electroball: ["9M"],
-			electroshot: ["9M"], //Añadido
+			// electroshot: ["9M"], //Añadido
 			electroweb: ["9M"],
 			encore: ["9M"], //Añadido
 			endure: ["9M"],
@@ -23883,7 +23883,7 @@ taurospaldeablaze: {
 			bodyslam: ["9M"],
 			bulkup: ["9M"],
 			bulldoze: ["9M"],
-			burningbulwark: ["9M"], //Añadido
+			// burningbulwark: ["9M"], //Añadido
 			captivate: ["9M"], //Añadido
 			closecombat: ["9M"],
 			curse: ["9M"],
@@ -28426,7 +28426,7 @@ meganium: {
 			facade: ["9M"],
 			faketears: ["9M"],
 			flash: ["9M"],
-			fleurcannon: ["9M"], //Añadido
+			// fleurcannon: ["9M"], //Añadido
 			focusblast: ["9M"], //Añadido
 			frenzyplant: ["9M"],
 			frustration: ["9M"],
@@ -29608,7 +29608,7 @@ furrip: {
 			astonish: ["9M"], //Añadido
 			attract: ["9M"],
 			batonpass: ["9M"],
-			bittermalice: ["9M"], //Añadido
+			// bittermalice: ["9M"], //Añadido
 			blizzard: ["9M"],
 			bodyslam: ["9M"],
 			brickbreak: ["9M"],
@@ -29838,7 +29838,7 @@ furrum: {
 			healingwish: ["9M"], //Añadido
 			healpulse: ["9M"], //Añadido
 			heartstamp: ["9M"], //Añadido
-			heartswap: ["9M"], //Añadido
+			// heartswap: ["9M"], //Añadido
 			helpinghand: ["9M"],
 			hiddenpower: ["9M"],
 			honeclaws: ["9M"],
@@ -29923,7 +29923,7 @@ furrum: {
 			tailslap: ["9M"], //Añadido
 			tailwhip: ["9M"], //Añadido
 			taunt: ["9M"], //Añadido
-			teatime: ["9M"], //Añadido
+			// teatime: ["9M"], //Añadido
 			terablast: ["9M"],
 			terrainpulse: ["9M"], //Añadido
 			thief: ["9M"], //Añadido
@@ -31203,7 +31203,7 @@ lanturn: {
 			eerieimpulse: ["9M"],
 			electricterrain: ["9M"],
 			electroball: ["9M"],
-			electroshot: ["9M"], //Añadido
+			// electroshot: ["9M"], //Añadido
 			electroweb: ["9M"],
 			facade: ["9M"],
 			faketears: ["9M"], //Añadido
@@ -31892,7 +31892,7 @@ xatu: {
 			trick: ["9M"],
 			trickroom: ["9M"],
 			trumpcard: ["9M"], //Añadido
-			twinbeam: ["9M"], //Añadido
+			// twinbeam: ["9M"], //Añadido
 			twister: ["9M"],
 			uturn: ["9M"],
 			weatherball: ["9M"], //Añadido
@@ -32046,7 +32046,7 @@ mareep: {
 			eerieimpulse: ["9M"],
 			electricterrain: ["9M"],
 			electroball: ["9M"],
-			electroshot: ["9M"], //Añadido
+			// electroshot: ["9M"], //Añadido
 			electroweb: ["9M"],
 			endure: ["9M"],
 			facade: ["9M"],
@@ -32141,7 +32141,7 @@ flaaffy: {
 			eerieimpulse: ["9M"],
 			electricterrain: ["9M"],
 			electroball: ["9M"],
-			electroshot: ["9M"], //Añadido
+			// electroshot: ["9M"], //Añadido
 			electroweb: ["9M"],
 			encore: ["9M"], //Añadido
 			endure: ["9M"],
@@ -32253,7 +32253,7 @@ ampharos: {
 			eerieimpulse: ["9M"],
 			electricterrain: ["9M"],
 			electroball: ["9M"],
-			electroshot: ["9M"], //Añadido
+			// electroshot: ["9M"], //Añadido
 			electroweb: ["9M"],
 			encore: ["9M"], //Añadido
 			endure: ["9M"],
@@ -32975,7 +32975,7 @@ disdowoodion: {
 			slam: ["9M"],
 			sleeptalk: ["9M"],
 			smackdown: ["9M"],
-			snaptrap: ["9M"],
+			// snaptrap: ["9M"],
 			snatch: ["9M"], //Añadido
 			snore: ["9M"],
 			spikes: ["9M"],
@@ -36578,7 +36578,7 @@ granbull: {
 			extremespeed: ["9M"],
 			facade: ["9M"],
 			faketears: ["9M"],
-			falsesurrender: ["9M"], //Añadido
+			// falsesurrender: ["9M"], //Añadido
 			finalgambit: ["9M"], //Añadido
 			firefang: ["9M"],
 			firepunch: ["9M"],
@@ -36784,7 +36784,7 @@ granbullfeudal: {
 			mudslap: ["9M"],
 			naturalgift: ["9M"],
 			nobleroar: ["9M"], //Añadido
-			noretreat: ["9M"], //Añadido
+			// noretreat: ["9M"], //Añadido
 			outrage: ["9M"],
 			overheat: ["9M"],
 			payback: ["9M"],
@@ -38796,7 +38796,7 @@ slastma: {
 			irondefense: ["9M"],
 			lavaplume: ["9M"],
 			lightscreen: ["9M"],
-			magmastorm: ["9M"], //Añadido
+			// magmastorm: ["9M"], //Añadido
 			metronome: ["9M"], //Añadido
 			mimic: ["9M"],
 			mudshot: ["9M"],
@@ -40714,7 +40714,7 @@ houndoom: {
 			endure: ["9M"],
 			facade: ["9M"],
 			feintattack: ["9M"],
-			fierywrath: ["9M"], //Añadido
+			// fierywrath: ["9M"], //Añadido
 			finalgambit: ["9M"], //Añadido
 			fireblast: ["9M"],
 			firefang: ["9M"],
@@ -41098,7 +41098,7 @@ donphanfeudal: {
 			headbutt: ["9M"],
 			headlongrush: ["9M"], //Añadido
 			healpulse: ["9M"], //Añadido
-			heartswap: ["9M"], //Añadido
+			// heartswap: ["9M"], //Añadido
 			heavyslam: ["9M"],
 			helpinghand: ["9M"],
 			hiddenpower: ["9M"],
@@ -41147,7 +41147,7 @@ donphanfeudal: {
 			psychic: ["9M"], //Añadido
 			psychicfangs: ["9M"], //Añadido
 			psychocut: ["9M"], //Añadido
-			psyshieldbash: ["9M"],
+			// psyshieldbash: ["9M"],
 			psywave: ["9M"], //Añadido
 			rage: ["9M"], //Añadido
 			rapidspin: ["9M"],
@@ -41203,7 +41203,7 @@ donphanfeudal: {
 			trailblaze: ["9M"],
 			triattack: ["9M"], //Añadido
 			trickroom: ["9M"], //Añadido
-			twinbeam: ["9M"], //Añadido
+			// twinbeam: ["9M"], //Añadido
 			watersport: ["9M"], //Añadido
 			wideguard: ["9M"], //Añadido
 			wonderroom: ["9M"], //Añadido
@@ -42564,7 +42564,7 @@ lugia: {
 			aquatail: ["9M"],
 			aurorabeam: ["9M"], //Añadido
 			avalanche: ["9M"],
-			bleakwindstorm: ["9M"], //Añadido
+			// bleakwindstorm: ["9M"], //Añadido
 			blizzard: ["9M"],
 			bodyslam: ["9M"],
 			bravebird: ["9M"],
@@ -55988,7 +55988,7 @@ sylveon: {
 			guardsplit: ["9L65", "9S12", "9L65", "9L46", "9L1", "9L75"],
 			healingwish: ["9L70", "9S12", "9L70", "9L1", "9L1", "9L85", "9L60"],
 			healpulse: ["9L50", "9L50", "9L16", "9L1", "6S6", "9L65", "9S5"],
-			heartswap: ["9L70", "9S12", "9L70", "9L1", "9L1", "9L85", "9L60"],
+			// heartswap: ["9L70", "9S12", "9L70", "9L1", "9L1", "9L85", "9L60"],
 			helpinghand: ["9M", "9L5", "9M", "9L5", "9T", "9L1", "9T", "9L1", "9T", "9L10", "9T", "9L10", "9L10"],
 			hiddenpower: ["9M", "9M", "9M", "9M", "9M"],
 			honeclaws: ["9M", "9M"],
@@ -62573,7 +62573,7 @@ sylveon: {
 	},
 	rotomjohtosharp: {
 		learnset: {
-			ceasselessedge: ["9R"],
+			ceaselessedge: ["9R"],
 		},
 	},
 	rotomjohtoash: {
@@ -76797,7 +76797,7 @@ sylveon: {
 	tornadus: {
 		learnset: {
 			acrobatics: ["9M", "9M", "9M", "9M", "9M"],
-			aeroblast: ["9M"],
+			// aeroblast: ["9M"],
 			aerialace: ["9M", "9M", "9M"],
 			agility: ["9M", "9L25", "9M", "9L25", "8S7", "9L31", "9L37", "6S3", "9L37", "5S0"],
 			aircutter: ["9M", "9L20", "9L20", "9L19", "9L25", "9L25", "5S0"],
@@ -77458,7 +77458,7 @@ sylveon: {
 			freezeshock: ["9L80", "9L80", "9L50", "7S4", "9L50", "6S2", "6S3", "9L43", "5S0", "9S1"],
 			frustration: ["9M", "9M", "9M"],
 			fusionbolt: ["9L48", "9S6", "9L48", "8S5", "9L43", "7S4", "9L43", "6S2", "6S3", "9L43", "9S1"],
-			glaciate: ["9M"],
+			// glaciate: ["9M"],
 			gigaimpact: ["9M", "9M", "9M", "9M", "9M"],
 			hail: ["9M", "9M", "9M", "9M"],
 			helpinghand: ["9M", "9M"],
@@ -96879,7 +96879,7 @@ sylveon: {
 			terablast: ["9M"],
 			thunder: ["9M", "9M"],
 			thunderbolt: ["9M", "9M"],
-			thunderclap: ["9M"],
+			// thunderclap: ["9M"],
 			thundershock: ["9M"],
 			thunderwave: ["9M", "9M"],
 			voltswitch: ["9M"],
@@ -96956,7 +96956,7 @@ sylveon: {
 			terablast: ["9M"],
 			thunder: ["9M", "9M"],
 			thunderbolt: ["9M", "9M"],
-			thunderclap: ["9M"],
+			// thunderclap: ["9M"],
 			thundershock: ["9M"],
 			thunderwave: ["9M", "9M"],
 			voltswitch: ["9M"],
