@@ -9809,10 +9809,18 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		num: -246,
 	},
 	ancestorscall: {
-		onDamagingHitOrder: 1,
-		onDamagingHit(damage, target, source, move) {
-			if (!target.hp) {
-				this.actions.useMove('revivalblessing', target);
+		onDamage(damage, target, source, effect) {
+			if (damage >= target.hp && effect?.effectType === 'Move') {
+				this.add('-ability', target, "Ancestor's Call");
+				target.swordBoost = true;
+				return target.hp - 1;
+			}
+		},
+		onResidual(pokemon){
+			if (pokemon.swordBoost){
+				pokemon.side.addSlotCondition(pokemon, 'revivalblessing')
+				pokemon.switchFlag = true;
+				this.faint(pokemon)
 			}
 		},
 		flags: { },

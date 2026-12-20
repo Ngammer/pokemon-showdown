@@ -2836,6 +2836,7 @@ export class Battle {
 			this.actions.switchIn(action.target, action.pokemon.position, action.sourceEffect);
 			break;
 		case 'revivalblessing':
+		case 'ancestorscall':
 			action.pokemon.side.pokemonLeft++;
 			if (action.target.position < action.pokemon.side.active.length && !action.target.hasAbility('ancestorscall')) {
 				this.queue.addChoice({

@@ -55,7 +55,7 @@ export interface MoveAction {
 /** A switch action */
 export interface SwitchAction {
 	/** action type */
-	choice: 'switch' | 'instaswitch' | 'revivalblessing';
+	choice: 'switch' | 'instaswitch' | 'revivalblessing' | 'ancestorscall';
 	order: 3 | 6 | 103;
 	/** priority of the action (higher first) */
 	priority: number;
