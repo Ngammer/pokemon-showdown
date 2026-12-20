@@ -19943,7 +19943,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 	urshifurapidstrikemega: {
 		num: 892,
 		name: "Urshifu-Rapid-Strike-Mega",
-		baseSpecies: "Urshifu",
+		baseSpecies: "Urshifu-Rapid-Strike",
 		forme: "Rapid-Strike-Mega",
 		types: ["Fighting", "Water"],
 		genderRatio: { M: 0.875, F: 0.125 },
