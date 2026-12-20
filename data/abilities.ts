@@ -9819,7 +9819,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		onResidual(pokemon){
 			if (pokemon.swordBoost){
 				pokemon.side.addSlotCondition(pokemon, 'revivalblessing')
-				pokemon.switchFlag = true;
+				pokemon.switchFlag = pokemon.ability;
 				this.faint(pokemon)
 			}
 		},
