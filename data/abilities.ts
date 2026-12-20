@@ -9809,25 +9809,19 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		num: -246,
 	},
 	ancestorscall: {
-		onDamage(damage, target, source, effect) {
-			if (damage >= target.hp && effect?.effectType === 'Move') {
-				this.add('-ability', target, "Ancestor's Call");
-				target.swordBoost = true;
-				return target.hp - 1;
-			}
-		},
-		onResidual(pokemon){
-			if (pokemon.swordBoost){
-				pokemon.side.addSlotCondition(pokemon, 'revivalblessing')
-				pokemon.switchFlag = pokemon.ability;
-				this.faint(pokemon)
-			}
-		},
-		flags: { },
-		name: "Ancestor's Call",
-		rating: 2,
-		num: -247,
+	onFaint(pokemon) {
+		const hasTarget = pokemon.side.pokemon.some(ally =>
+			ally !== pokemon && ally.fainted && ally.baseAbility !== 'ancestorscall'
+		);
+		if (!hasTarget) return;
+		this.add('-ability', pokemon, "Ancestor's Call");
+		pokemon.side.addSlotCondition(pokemon, 'revivalblessing', pokemon);
 	},
+	flags: {},
+	name: "Ancestor's Call",
+	rating: 2,
+	num: -247,
+},
 	poisoncoated: {
 		onSourceDamagingHit(damage, target, source, move) {
 			// Despite not being a secondary, Shield Dust / Covert Cloak block Poison Touch's effect

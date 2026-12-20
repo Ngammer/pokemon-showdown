@@ -973,8 +973,11 @@ export class Side {
 		const targetPokemon = this.pokemon[slot];
 
 		if (this.slotConditions[pokemon.position]['revivalblessing']) {
-			if (!targetPokemon.fainted || targetPokemon.hasAbility('ancestorscall')) {
+			if (!targetPokemon.fainted) {
 				return this.emitChoiceError(`Can't switch: You have to pass to a fainted Pokémon`);
+			}
+			if (targetPokemon.baseAbility === 'ancestorscall') {
+				return this.emitChoiceError(`Can't switch: ${targetPokemon.name} can't be revived`);
 			}
 			// Should always subtract, but stop at 0 to prevent errors.
 			this.choice.forcedSwitchesLeft = this.battle.clampIntRange(this.choice.forcedSwitchesLeft - 1, 0);
