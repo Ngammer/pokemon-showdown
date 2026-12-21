@@ -37,7 +37,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		name: "[Gen 9] OU",
 		mod: 'gen9',
 		ruleset: ['Standard NatDex', 'Terastal Clause', '!Evasion Clause', '!OHKO Clause', 'Form Item Clause'],
-		banlist: ['Uber', 'AG'],
+		banlist: ['Uber', 'AG', 'Last Blow', 'Mewtwonite X'],
 	},
 	{
 		name: "[Gen 9 Champions] OU",
@@ -799,7 +799,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 					];
 				}
 				itemTable.add(item.id);
-				
+
 			}
 		},
 		onBegin() {
