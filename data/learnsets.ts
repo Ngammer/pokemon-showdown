@@ -438,31 +438,6 @@ charmander: {
 			willowisp: ["9M"],
 			wingattack: ["9M"],
 			workup: ["9M"],
-			//toxic //Removido
-			//takedown //Removido
-			//swift //Removido
-			//swagger //Removido
-			//sunnyday //Removido
-			//strength //Removido
-			//skullbash //Removido
-			//seismictoss //Removido
-			//round //Removido
-			//rocksmash //Removido
-			//reflect //Removido
-			//quickattack //Removido
-			//megapunch //Removido
-			//howl //Removido
-			//furycutter //Removido
-			//focuspunch //Removido
-			//fling //Removido
-			//falseswipe //Removido
-			//endure //Removido
-			//echoedvoice //Removido
-			//defensecurl //Removido
-			//confide //Removido
-			//celebrate //Removido
-			//beatup //Removido
-			//acrobatics //Removido
 		},
 	},
 charmeleon: {
@@ -552,27 +527,6 @@ charmeleon: {
 			weatherball: ["9M"],
 			willowisp: ["9M"],
 			workup: ["9M"],
-			//toxic //Removido
-			//takedown //Removido
-			//swift //Removido
-			//swagger //Removido
-			//sunnyday //Removido
-			//strength //Removido
-			//skullbash //Removido
-			//seismictoss //Removido
-			//round //Removido
-			//rocksmash //Removido
-			//reflect //Removido
-			//megapunch //Removido
-			//furycutter //Removido
-			//focuspunch //Removido
-			//fling //Removido
-			//falseswipe //Removido
-			//endure //Removido
-			//echoedvoice //Removido
-			//defensecurl //Removido
-			//confide //Removido
-			//acrobatics //Removido
 		},
 	},
 charizard: {
@@ -1312,33 +1266,9 @@ butterfree: {
 			terablast: ["9M"], //Añadido
 			terrainpulse: ["9M"], //Añadido
 			trailblaze: ["9M"], //Añadido
-			// twinbeam: ["9M"], //Añadido
 			venoshock: ["9M"],
 			weatherball: ["9M"], //Añadido
 			wonderroom: ["9M"], //Añadido
-			//whirlwind //Removido
-			//uturn //Removido
-			//twister //Removido
-			//toxic //Removido
-			//thief //Removido
-			//takedown //Removido
-			//tackle //Removido
-			//swift //Removido
-			//swagger //Removido
-			//sunnyday //Removido
-			//skillswap //Removido
-			//signalbeam //Removido
-			//safeguard //Removido
-			//round //Removido
-			//raindance //Removido
-			//rage //Removido
-			//gigaimpact //Removido
-			//doubleteam //Removido
-			//confide //Removido
-			//captivate //Removido
-			//bide //Removido
-			//batonpass //Removido
-			//acrobatics //Removido
 		},
 	},
 weedle: {
@@ -5737,7 +5667,6 @@ nidorina: {
 	},
 nidoqueen: {
 		learnset: {
-			acidarmor: ["9M"], //Añadido
 			aquatail: ["9M"],
 			attract: ["9M"],
 			avalanche: ["9M"],
@@ -8640,7 +8569,6 @@ parasect: {
 	},
 venonat: {
 		learnset: {
-			acidspray: ["9M"],
 			agility: ["9M"],
 			bide: ["9M"],
 			bugbite: ["9M"],
@@ -8823,31 +8751,6 @@ venomoth: {
 			venomdrench: ["9M"], //Añadido
 			venoshock: ["9M"],
 			whirlwind: ["9M"],
-			//zenheadbutt //Removido
-			//uturn //Removido
-			//twister //Removido
-			//toxic //Removido
-			//thief //Removido
-			//teleport //Removido
-			//takedown //Removido
-			//tackle //Removido
-			//swift //Removido
-			//swagger //Removido
-			//sunnyday //Removido
-			//skittersmack //Removido
-			//skillswap //Removido
-			//signalbeam //Removido
-			//screech //Removido
-			//round //Removido
-			//rage //Removido
-			//psywave //Removido
-			//gigaimpact //Removido
-			//endeavor //Removido
-			//confide //Removido
-			//captivate //Removido
-			//batonpass //Removido
-			//attract //Removido
-			//acrobatics //Removido
 		},
 	},
 diglett: {
@@ -12644,7 +12547,6 @@ victreebel: {
 tentacool: {
 		learnset: {
 			acid: ["9M"],
-			acidarmor: ["9M"],
 			acidspray: ["9M"],
 			acupressure: ["9M"],
 			aquaring: ["9M"],
@@ -12762,7 +12664,6 @@ tentacool: {
 tentacruel: {
 		learnset: {
 			acid: ["9M"],
-			acidarmor: ["9M"],
 			acidspray: ["9M"],
 			barrier: ["9M"],
 			bide: ["9M"],
@@ -19186,7 +19087,6 @@ hitmonlee: {
 	},
 hitmonchan: {
 		learnset: {
-			acupressure: ["9M"], //Añadido
 			agility: ["9M"],
 			assurance: ["9M"], //Añadido
 			attract: ["9M"],
@@ -19758,7 +19658,6 @@ koffing: {
 	},
 weezing: {
 		learnset: {
-			acidarmor: ["9M"], //Añadido
 			acidspray: ["9M"],
 			assurance: ["9M"],
 			belch: ["9M"],
@@ -23253,7 +23152,6 @@ electivire: {
 	},
 magby: {
 		learnset: {
-			acidspray: ["9M"],
 			attract: ["9M"],
 			belch: ["9M"],
 			bellydrum: ["9M"],
@@ -23354,7 +23252,6 @@ magby: {
 	},
 magmar: {
 		learnset: {
-			acidspray: ["9M"],
 			attract: ["9M"],
 			bide: ["9M"],
 			bodyslam: ["9M"],
@@ -23467,7 +23364,6 @@ magmar: {
 	},
 magmortar: {
 		learnset: {
-			acidspray: ["9M"],
 			attract: ["9M"],
 			barrage: ["9M"],
 			bodyslam: ["9M"],
@@ -27150,18 +27046,6 @@ moltres: {
 			whirlwind: ["9M"],
 			willowisp: ["9M"],
 			wingattack: ["9M"],
-			//trailblaze //Removido
-			//toxic //Removido
-			//takedown //Removido
-			//swift //Removido
-			//swagger //Removido
-			//sunnyday //Removido
-			//sandstorm //Removido
-			//safeguard //Removido
-			//round //Removido
-			//raindance //Removido
-			//confide //Removido
-			//acrobatics //Removido
 		},
 	},
 moltresgalar: {
@@ -27252,18 +27136,6 @@ moltresgalar: {
 			weatherball: ["9M"], //Añadido
 			whirlwind: ["9M"], //Añadido
 			wingattack: ["9M"],
-			//trailblaze //Removido
-			//thief //Removido
-			//taunt //Removido
-			//takedown //Removido
-			//swift //Removido
-			//sunnyday //Removido
-			//spite //Removido
-			//sandstorm //Removido
-			//safeguard //Removido
-			//round //Removido
-			//raindance //Removido
-			//acrobatics //Removido
 		},
 	},
 dratini: {
@@ -29608,7 +29480,6 @@ furrip: {
 			astonish: ["9M"], //Añadido
 			attract: ["9M"],
 			batonpass: ["9M"],
-			// bittermalice: ["9M"], //Añadido
 			blizzard: ["9M"],
 			bodyslam: ["9M"],
 			brickbreak: ["9M"],
@@ -34014,7 +33885,6 @@ yanmega: {
 	},
 wooper: {
 		learnset: {
-			acidarmor: ["9M"], //Añadido
 			acidspray: ["9M"],
 			afteryou: ["9M"],
 			amnesia: ["9M"],
@@ -34121,7 +33991,6 @@ wooper: {
 	},
 wooperpaldea: {
 		learnset: {
-			acidarmor: ["9M"], //Añadido
 			acidspray: ["9M"],
 			amnesia: ["9M"],
 			ancientpower: ["9M"],
@@ -34202,7 +34071,6 @@ wooperpaldea: {
 	},
 quagsire: {
 		learnset: {
-			acidarmor: ["9M"], //Añadido
 			acidspray: ["9M"],
 			afteryou: ["9M"],
 			amnesia: ["9M"],
@@ -34321,7 +34189,6 @@ quagsire: {
 	},
 quagsirefeudal: {
 		learnset: {
-			acidarmor: ["9M"], //Añadido
 			acidspray: ["9M"],
 			afteryou: ["9M"],
 			amnesia: ["9M"],
@@ -36871,7 +36738,6 @@ granbullfeudal: {
 	},
 qwilfish: {
 		learnset: {
-			acidarmor: ["9M"], //Añadido
 			acidspray: ["9M"],
 			acupressure: ["9M"],
 			aquacutter: ["9M"], //Añadido
@@ -37123,7 +36989,6 @@ qwilfishfeudal: {
 	},
 qwilfishhisui: {
 		learnset: {
-			acidarmor: ["9M"], //Añadido
 			acidspray: ["9M"],
 			acupressure: ["9M"],
 			aquajet: ["9M"],
@@ -37521,7 +37386,6 @@ heracross: {
 	},
 sneasel: {
 		learnset: {
-			acupressure: ["9M"], //Añadido
 			aerialace: ["9M"],
 			agility: ["9M"],
 			assist: ["9M"],
@@ -37656,7 +37520,6 @@ sneasel: {
 sneaselhisui: {
 		learnset: {
 			acidspray: ["9M"],
-			acupressure: ["9M"], //Añadido
 			aerialace: ["9M"],
 			agility: ["9M"],
 			bite: ["9M"], //Añadido
@@ -38081,7 +37944,6 @@ teddiursa: {
 	},
 ursaring: {
 		learnset: {
-			acupressure: ["9M"], //Añadido
 			aerialace: ["9M"],
 			attract: ["9M"],
 			avalanche: ["9M"],
@@ -39783,7 +39645,6 @@ octillery: {
 	},
 octank: {
 		learnset: {
-			absorb: ["9M"], //Añadido
 			aquajet: ["9M"], //Añadido
 			assist: ["9M"], //Añadido
 			aurorabeam: ["9M"],
@@ -44904,7 +44765,6 @@ sylveon: {
 	beautifly: {
 		learnset: {
 			absorb: ["9L12", "9L1", "9L1", "9L1", "9L1"],
-			acrobatics: ["9M", "9M", "9M"],
 			aerialace: ["9M", "9M", "9M", "9M", "9M"],
 			attract: ["9M", "9L27", "9M", "9L27", "9M", "9L31", "9M", "9L31", "9M", "9L31"],
 			bugbite: ["9T", "9T", "9T", "9T"],
@@ -44972,7 +44832,6 @@ sylveon: {
 	},
 	dustox: {
 		learnset: {
-			acrobatics: ["9M", "9M", "9M"],
 			aerialace: ["9M", "9M", "9M", "9M", "9M"],
 			attract: ["9M", "9M", "9M", "9M", "9M"],
 			bugbite: ["9T", "9T", "9T", "9T"],
@@ -56823,11 +56682,6 @@ sylveon: {
 			worryseed: ["9E", "9T", "9E", "9T", "9E", "9T", "9E", "9T", "9E"],
 			zenheadbutt: ["9M"],
 		},
-		eventData: [
-			{generation: 5, level: 10, gender: "M", isHidden: true, moves: ["tackle", "withdraw", "absorb"]},
-			{generation: 5, level: 10, gender: "M", isHidden: true, moves: ["tackle", "withdraw", "absorb", "stockpile"]},
-			{generation: 9, level: 1, moves: ["tackle"], pokeball: "pokeball"},
-		],
 	},
 	grotle: {
 		learnset: {
@@ -59763,7 +59617,6 @@ sylveon: {
 	},
 	drifloon: {
 		learnset: {
-			acrobatics: ["9M", "9M", "9M", "9M", "9M"],
 			aerialace: ["9M"],
 			aircutter: ["9M", "9T"],
 			allyswitch: ["9M", "9T"],
@@ -59860,7 +59713,6 @@ sylveon: {
 	},
 	drifblim: {
 		learnset: {
-			acrobatics: ["9M", "9M", "9M", "9M", "9M"],
 			aerialace: ["9M"],
 			aircutter: ["9M", "9T"],
 			airslash: ["9M"],
@@ -74297,7 +74149,6 @@ sylveon: {
 		learnset: {
 			absorb: ["9L1", "9L1"],
 			acid: ["9L4", "9L4", "9L4", "9L4", "5D"],
-			acidarmor: ["9L24", "9L32", "9L32", "9L32"],
 			attract: ["9M", "9M", "9M", "9M"],
 			batonpass: ["9M", "9E", "9E", "9E", "5D"],
 			bide: ["9L8", "9L8", "9L8"],
@@ -74357,7 +74208,6 @@ sylveon: {
 		learnset: {
 			absorb: ["9L1", "9L1"],
 			acid: ["9L1"],
-			acidarmor: ["9L1"],
 			acidspray: ["9L1", "9L1", "9L1", "9L1"],
 			agility: ["9M", "9L24", "9L32", "9L32", "9L32"],
 			attract: ["9M", "9M", "9M", "9M"],
@@ -76363,7 +76213,6 @@ sylveon: {
 	larvesta: {
 		learnset: {
 			absorb: ["9E", "9E", "9L10"],
-			acrobatics: ["9M", "9M", "9M", "9M", "9M"],
 			amnesia: ["9M", "9L54", "9M", "9L54", "9L80", "9L80", "9L80"],
 			attract: ["9M"],
 			bodyslam: ["9M"],
@@ -79491,7 +79340,6 @@ sylveon: {
 	},
 	vivillon: {
 		learnset: {
-			acrobatics: ["9M", "9M", "9M"],
 			aerialace: ["9M", "9M"],
 			aircutter: ["9M"],
 			airslash: ["9M"],
@@ -79562,7 +79410,6 @@ sylveon: {
 	},
 	vivillonfancy: {
 		learnset: {
-			acrobatics: ["9M", "9M", "9M"],
 			aerialace: ["9M", "9M"],
 			aircutter: ["9M"],
 			airslash: ["9M"],
@@ -79635,7 +79482,6 @@ sylveon: {
 	},
 	vivillonpokeball: {
 		learnset: {
-			acrobatics: ["9M", "9M", "9M"],
 			aerialace: ["9M", "9M"],
 			aircutter: ["9M"],
 			airslash: ["9M"],
@@ -79708,7 +79554,6 @@ sylveon: {
 	},
 	litleo: {
 		learnset: {
-			acrobatics: ["9M"],
 			attract: ["9M", "9M"],
 			bodyslam: ["9M"],
 			bulldoze: ["9M", "9M", "9M"],
@@ -79779,7 +79624,6 @@ sylveon: {
 	},
 	pyroar: {
 		learnset: {
-			acrobatics: ["9M"],
 			attract: ["9M", "9M"],
 			barrage: ["9M"],
 			bodyslam: ["9M"],
@@ -86017,7 +85861,6 @@ sylveon: {
 	},
 	grubbin: {
 		learnset: {
-			acrobatics: ["9M", "9M", "9L19"],
 			attract: ["9M", "9M"],
 			batonpass: ["9M"],
 			bite: ["9L15", "9L15", "9L10"],
@@ -86073,7 +85916,6 @@ sylveon: {
 	},
 	charjabug: {
 		learnset: {
-			acrobatics: ["9M", "9M", "9L19"],
 			attract: ["9M", "9M"],
 			batonpass: ["9M"],
 			bite: ["9L15", "9L15", "9L1"],
@@ -89443,7 +89285,6 @@ sylveon: {
 	},
 	komala: {
 		learnset: {
-			acrobatics: ["9M", "9M"],
 			attract: ["9M"],
 			bodyslam: ["9M"],
 			brickbreak: ["9M", "9M"],
@@ -91539,7 +91380,6 @@ sylveon: {
 	kartana: {
 		learnset: {
 			aerialace: ["9L25", "9M", "9L23"],
-			aircutter: ["9L20", "8S2", "9L1"],
 			airslash: ["9M", "9L59", "7S0", "7S1"],
 			brickbreak: ["9M", "9M"],
 			calmmind: ["9M", "9M"],
@@ -91584,12 +91424,6 @@ sylveon: {
 			vacuumwave: ["9L1", "8S2", "9L1"],
 			xscissor: ["9M", "9M", "9L47", "7S0", "7S1"],
 		},
-		eventData: [
-			{generation: 7, level: 60, moves: ["leafblade", "xscissor", "detect", "airslash"]},
-			{generation: 7, level: 60, shiny: 1, moves: ["leafblade", "xscissor", "detect", "airslash"]},
-			{generation: 8, level: 70, shiny: 1, moves: ["vacuumwave", "aircutter", "leafblade", "swordsdance"]},
-		],
-		eventOnly: true,
 	},
 	guzzlord: {
 		learnset: {
@@ -92133,12 +91967,6 @@ sylveon: {
 			venomdrench: ["9M", "9L35", "9L23", "7S0", "7S1"],
 			venoshock: ["9M", "9L28", "9M", "9L13"],
 		},
-		eventData: [
-			{generation: 7, level: 40, shiny: 1, perfectIVs: 3, moves: ["charm", "venomdrench", "nastyplot", "poisonjab"], pokeball: "pokeball"},
-			{generation: 7, level: 40, shiny: true, nature: "Modest", perfectIVs: 3, moves: ["venomdrench", "nastyplot", "poisonjab", "dragonpulse"], pokeball: "cherishball"},
-			{generation: 8, level: 20, moves: ["helpinghand", "acid", "furyattack", "fellstinger"], pokeball: "beastball"},
-		],
-		eventOnly: true,
 	},
 	naganadel: {
 		learnset: {
@@ -95934,7 +95762,6 @@ sylveon: {
 	},
 	frosmoth: {
 		learnset: {
-			acrobatics: ["9M", "9M"],
 			airslash: ["9M", "9M"],
 			attract: ["9L1", "9M", "9L1"],
 			aurorabeam: ["9L24", "9L24"],

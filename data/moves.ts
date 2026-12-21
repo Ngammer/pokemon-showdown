@@ -176,7 +176,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Aerial Ace",
 		pp: 20,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, distance: 1, metronome: 1, slicing: 1 },
+		flags: { contact: 1, protect: 1, mirror: 1, distance: 1, metronome: 1},
 
 		target: "any",
 		type: "Flying",
@@ -505,7 +505,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Aqua Step",
 		pp: 10,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, dance: 1, metronome: 1, kick: 1, spin: 1 },
+		flags: { contact: 1, protect: 1, mirror: 1, dance: 1, metronome: 1, kick: 1, spin: 1, nosketch: 1 },
 		secondary: {
 			chance: 100,
 			self: {
@@ -545,7 +545,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Armor Cannon",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, bullet: 1, metronome: 1, pulse: 1 },
+		flags: { protect: 1, mirror: 1, bullet: 1, metronome: 1, pulse: 1, nosketch: 1, },
 		self: {
 			boosts: {
 				def: -1,
@@ -4056,7 +4056,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Doodle",
 		pp: 10,
 		priority: 0,
-		flags: { metronome: 1 },
+		flags: { metronome: 1, nosketch: 1 },
 		onTryHit(target, source) {
 			const targetAbility = target.getAbility();
 			const sourceAbility = source.getAbility();
@@ -6967,7 +6967,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Geomancy",
 		pp: 10,
 		priority: 0,
-		flags: { charge: 1, nonsky: 1, metronome: 1, nosleeptalk: 1, failinstruct: 1, field: 1 },
+		flags: { charge: 1, nonsky: 1, metronome: 1, nosleeptalk: 1, failinstruct: 1, field: 1, nosketch: 1, },
 		onTryMove(attacker, defender, move) {
 			if (attacker.removeVolatile(move.id)) {
 				return;
@@ -13605,7 +13605,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Oblivion Wing",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, distance: 1, heal: 1, metronome: 1, wing: 1, darkness: 1, destiny: 1 },
+		flags: { protect: 1, mirror: 1, distance: 1, heal: 1, metronome: 1, wing: 1, darkness: 1, destiny: 1, nosketch: 1, },
 		drain: [3, 4],
 
 		target: "any",
@@ -19205,7 +19205,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Stone Axe",
 		pp: 15,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, slicing: 1 },
+		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, slicing: 1, nosketch: 1, },
 		onAfterHit(target, source, move) {
 			if (!move.hasSheerForce) {
 				for (const side of source.side.foeSidesWithConditions()) {
@@ -22903,7 +22903,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Sticky Bomb",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1, sticky: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1, sticky: 1, nosketch: 1, },
 		onAfterHit(target, source, move) {
 			if (!move.hasSheerForce && source.hp) {
 				for (const side of source.side.foeSidesWithConditions()) {
@@ -23395,7 +23395,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Refined Ink Bomb",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, bullet: 1, sticky: 1 },
+		flags: { protect: 1, mirror: 1, bullet: 1, sticky: 1, nosketch: 1, },
 		secondary: {
 			chance: 100,
 			boosts: {
