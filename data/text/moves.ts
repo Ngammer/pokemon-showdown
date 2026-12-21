@@ -5619,8 +5619,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	rockslide: {
 		name: "Rock Slide",
-		desc: "Has a 30% chance to make the target flinch.",
-		shortDesc: "30% chance to make the foe(s) flinch.",
+		desc: "Has a 10% chance to make the target flinch.",
+		shortDesc: "10% chance to make the foe(s) flinch.",
 		gen1: {
 			desc: "No additional effect.",
 			shortDesc: "No additional effect.",
