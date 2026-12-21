@@ -8317,7 +8317,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	growl: {
 		num: 45,
-		accuracy: 90,
+		accuracy: 80,
 		basePower: 0,
 		category: "Status",
 		name: "Growl",
