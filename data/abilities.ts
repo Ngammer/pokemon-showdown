@@ -9400,7 +9400,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			}
 		},
 		flags: { },
-		name: "Charming",
+		name: "Spirit Of Jungle",
 		rating: 1.5,
 		num: -230,
 	},
