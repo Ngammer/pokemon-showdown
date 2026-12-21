@@ -9388,7 +9388,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			if (this.field.isTerrain('grassyterrain')) return this.chainModify(1.3);
 		},
 		flags: { breakable: 1 },
-		name: "Spirit of Jungle",
+		name: "Spirit Of Jungle",
 		rating: 3,
 		num: -232,
 	},
@@ -9400,7 +9400,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			}
 		},
 		flags: { },
-		name: "Spirit Of Jungle",
+		name: "Charming",
 		rating: 1.5,
 		num: -230,
 	},
