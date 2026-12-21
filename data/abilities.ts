@@ -8702,8 +8702,9 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			}
 		},
 		onSourceDamagingHit(damage, target, source, move) {
+			if (!source || source.hp <= 0) return;
 			if (source.hasType(move.type)) {
-				this.boost({ spe: 1 });
+				this.boost({ spe: 1 }, source);
 			}
 		},
 		onBasePower(basePower, pokemon, target, move) {
