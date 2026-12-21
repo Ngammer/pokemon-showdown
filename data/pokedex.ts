@@ -21827,7 +21827,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		types: ["Grass", "Dark"],
 		gender: "N",
 		baseStats: { hp: 111, atk: 127, def: 99, spa: 79, spd: 99, spe: 55 },
-		abilities: { 0: "Protosynthesis", 1: "Intimidate", H: "Forewarm" },
+		abilities: { 0: "Protosynthesis", 1: "Intimidate", H: "Forewarn" },
 		heightm: 1.2,
 		weightkg: 21,
 		color: "White",
