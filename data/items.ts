@@ -656,27 +656,40 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			this.add('-activate', pokemon, 'item: Blue Orb');
 			if (pokemon.baseSpecies.name === 'Cradily' && !pokemon.transformed) {
 				this.effectState.wTimer = 0;
+				this.add('-message', `${pokemon.name}'s Challenge: Survive under the rain for 3 turns.`);
 			}
 			if (pokemon.baseSpecies.name === 'Regice' && !pokemon.transformed) {
 				this.effectState.rCounter = 0;
+				this.add('-message', `${pokemon.name}'s Challenge: Activate the Regicode's effect 2 times.`);
 			}
 			if (pokemon.baseSpecies.name === 'Kyogre' && !pokemon.transformed) {
 				this.effectState.cTimer = 2;
+				this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Origin Pulse.`);
 			} else if (!pokemon.transformed) {
 				this.effectState.cTimer = 3;
+				if (pokemon.baseSpecies.name === 'Luvdisc'){
+					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with a Steel-type move.`);
+				} else if (pokemon.baseSpecies.name === 'Castform'){
+					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Water Weather Ball.`);
+				} else {
+					this.add('-message', `${pokemon.name} can't contain the power.`);
+				}
 			}
 		},
 		onAfterMoveSecondarySelf(source, target, move) {
 			if ((source.isActive && source.baseSpecies.name === 'Kyogre' && !source.transformed) &&
 				(!target || target.fainted || target.hp <= 0) && move.id === 'originpulse') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Kyogre-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Luvdisc' && !source.transformed) &&
 				(!target || target.fainted || target.hp <= 0) && move.type === 'Fairy') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Luvdisc-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Castform' && source.species.forme === 'Rainy') &&
 				move.id === 'weatherball') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Castform-Rainy-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Regice' && !source.transformed) &&
@@ -685,6 +698,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 					move.id !== 'regicode') {
 				this.effectState.rCounter += 1; // TODO: no permitir repetidos
 				if (this.effectState.rCounter >= 2) {
+					this.add('-message', `${source.name} is rewarded.`);
 					source.formeChange('Regice-Primal', this.effect, true);
 				}
 			}
@@ -696,6 +710,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			}
 			if ((pokemon.isActive && pokemon.baseSpecies.name === 'Cradily' && !pokemon.transformed) &&
 				this.effectState.wTimer >= 3) {
+				this.add('-message', `${pokemon.name} is rewarded.`);
 				pokemon.formeChange('Cradily-Primal', this.effect, true);
 			}
 			if (pokemon.activeTurns && !pokemon.transformed) {
@@ -703,7 +718,15 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			}
 			if (!pokemon.transformed && this.effectState.cTimer <= 0) {
 				this.damage(pokemon.baseMaxhp / 5, pokemon, pokemon, this.dex.items.get('blueorb'));
+				this.add('-message', `${pokemon.name} is punished.`);
 				this.effectState.cTimer = 3;
+			}
+		},
+		onSwitchOut(pokemon) {
+			if (pokemon.baseSpecies.name === 'Cradily' && !pokemon.transformed) {
+				this.effectState.wTimer = 0;
+				this.damage(pokemon.baseMaxhp / 5, pokemon, pokemon, this.dex.items.get('blueorb'));
+				this.add('-message', `${pokemon.name} is punished.`);
 			}
 		},
 		onTakeItem(item, source) {
@@ -6116,7 +6139,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			}
 			if (pokemon.baseSpecies.name === 'Regirock' && !pokemon.transformed) {
 				this.effectState.rCounter = 0;
-				this.add('-message', `${pokemon.name}'s Challenge: Activate the Regicodes effect 2 times.`);
+				this.add('-message', `${pokemon.name}'s Challenge: Activate the Regicode's effect 2 times.`);
 			}
 			if (pokemon.baseSpecies.name === 'Groudon' && !pokemon.transformed) {
 				this.effectState.cTimer = 2;
@@ -6176,6 +6199,13 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 				this.damage(pokemon.baseMaxhp / 5, pokemon, pokemon, this.dex.items.get('redorb'));
 				this.add('-message', `${pokemon.name} is punished.`);
 				this.effectState.cTimer = 3;
+			}
+		},
+		onSwitchOut(pokemon) {
+			if (pokemon.baseSpecies.name === 'Armaldo' && !pokemon.transformed) {
+				this.effectState.wTimer = 0;
+				this.damage(pokemon.baseMaxhp / 5, pokemon, pokemon, this.dex.items.get('redorb'));
+				this.add('-message', `${pokemon.name} is punished.`);
 			}
 		},
 		onTakeItem(item, source) {
@@ -10237,27 +10267,40 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			this.add('-activate', pokemon, 'item: Jade Orb');
 			if (pokemon.baseSpecies.name === 'Relicanth' && !pokemon.transformed) {
 				this.effectState.wTimer = 0;
+				this.add('-message', `${pokemon.name}'s Challenge: Survive under the rain for 3 turns.`);
 			}
 			if (pokemon.baseSpecies.name === 'Registeel' && !pokemon.transformed) {
 				this.effectState.rCounter = 0;
+				this.add('-message', `${pokemon.name}'s Challenge: Activate the Regicode's effect 2 times.`);
 			}
 			if (pokemon.baseSpecies.name === 'Rayquaza' && !pokemon.transformed) {
 				this.effectState.cTimer = 2;
+				this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Dragon Ascent.`);
 			} else if (!pokemon.transformed) {
 				this.effectState.cTimer = 3;
+				if (pokemon.baseSpecies.name === 'Tropius'){
+					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with a Steel-type move.`);
+				} else if (pokemon.baseSpecies.name === 'Castform'){
+					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Ice Weather Ball.`);
+				} else {
+					this.add('-message', `${pokemon.name} can't contain the power.`);
+				}
 			}
 		},
 		onAfterMoveSecondarySelf(source, target, move) {
 			if ((source.isActive && source.baseSpecies.name === 'Rayquaza' && !source.transformed) &&
 				(!target || target.fainted || target.hp <= 0) && move.id === 'dragonascent') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Rayquaza-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Tropius' && !source.transformed) &&
 				(!target || target.fainted || target.hp <= 0) && move.type === 'Dragon') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Tropius-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Castform' && source.species.forme === 'Snowy') &&
 				move.id === 'weatherball') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Castform-Snowy-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Registeel' && !source.transformed) &&
@@ -10266,6 +10309,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 					move.id !== 'regicode') {
 				this.effectState.rCounter += 1; // TODO: no permitir repetidos
 				if (this.effectState.rCounter >= 2) {
+					this.add('-message', `${source.name} is rewarded.`);
 					source.formeChange('Registeel-Primal', this.effect, true);
 				}
 			}
@@ -10284,7 +10328,15 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			}
 			if (!pokemon.transformed && this.effectState.cTimer <= 0) {
 				this.damage(pokemon.baseMaxhp / 5, pokemon, pokemon, this.dex.items.get('jadeorb'));
+				this.add('-message', `${pokemon.name} is punished.`);
 				this.effectState.cTimer = 3;
+			}
+		},
+		onSwitchOut(pokemon) {
+			if (pokemon.baseSpecies.name === 'Relicanth' && !pokemon.transformed) {
+				this.effectState.wTimer = 0;
+				this.damage(pokemon.baseMaxhp / 5, pokemon, pokemon, this.dex.items.get('jadeorb'));
+				this.add('-message', `${pokemon.name} is punished.`);
 			}
 		},
 		onTakeItem(item, source) {
