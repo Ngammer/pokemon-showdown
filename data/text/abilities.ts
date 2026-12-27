@@ -3023,4 +3023,9 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "This Pokémon's moves have their power boosted by 7% for each opposing Pokémon that is still alive.",
 		shortDesc: "+7% move power per alive opposing Pokémon.",
 	},
+	bugsoul: {
+		name: "Bugs Soul",
+		desc: "This Pokemon's Normal-type moves become Bug-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
+		shortDesc: "This Pokemon's Normal-type moves become Bug type and have 1.2× power.",
+	},
 };

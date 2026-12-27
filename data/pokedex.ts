@@ -21755,9 +21755,9 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		types: ["Normal", "Fire"],
 		baseStats: { hp: 80, atk: 150, def: 90, spa: 70, spd: 80, spe: 50 },
 		abilities: { 0: "Serene Grace", 1: "Magma Armor", H: "Adaptability" },
-		heightm: 3.6, // cambiar
-		weightkg: 39.2, // cambiar
-		color: "Yellow", // cambiar
+		heightm: 5, 
+		weightkg: 120.5, 
+		color: "Yellow", 
 		prevo: "Dunsparce",
 		evoType: "levelMove", // cambiar
 		evoMove: "Hyper Drill", // cambiar

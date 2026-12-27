@@ -665,7 +665,6 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		pp: 10,
 		priority: -1,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
-
 		target: "normal",
 		type: "Dark",
 		contestType: "Clever",
@@ -6041,7 +6040,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Flash Cannon",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, light: 1, beam: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, light: 1, beam: 1, pulse: 1 },
 		secondary: {
 			chance: 10,
 			boosts: {
@@ -12599,7 +12598,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Mind Blown",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, explosion: 1, light: 1 },
+		flags: { protect: 1, mirror: 1, explosion: 1, light: 1, head: 1 },
 		mindBlownRecoil: true,
 		onMoveFail(target, source, move) {
 			if (move.multihit) return;
@@ -12962,7 +12961,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Moongeist Beam",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, darkness: 1, cosmic: 1 },
+		flags: { protect: 1, mirror: 1, darkness: 1, cosmic: 1, light: 1, beam: 1 },
 		ignoreAbility: true,
 
 		target: "normal",
@@ -15054,12 +15053,14 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		onTryHit(target, source, move) {
-			if (!source.status) return false;
+			if (!source.status) return;
 			move.status = source.status;
 		},
 		self: {
 			onHit(pokemon) {
-				pokemon.cureStatus();
+				if (pokemon.status) {
+					pokemon.cureStatus();
+				}
 			},
 		},
 
@@ -19598,7 +19599,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Sunsteel Strike",
 		pp: 5,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, cosmic: 1, slamming: 1 },
+		flags: { contact: 1, protect: 1, mirror: 1, cosmic: 1, slamming: 1, light: 1 },
 		ignoreAbility: true,
 
 		target: "normal",
@@ -23647,7 +23648,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Archaic Noise",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, sound: 1, bypasssub: 1, metronome: 1 },
+		flags: { protect: 1, mirror: 1, sound: 1, bypasssub: 1, metronome: 1, destiny: 1 },
 
 		target: "normal",
 		type: "Rock",
