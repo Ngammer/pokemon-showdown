@@ -670,7 +670,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 				if (pokemon.baseSpecies.name === 'Luvdisc'){
 					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with a Steel-type move.`);
 				} else if (pokemon.baseSpecies.name === 'Castform'){
-					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Water Weather Ball.`);
+					this.add('-message', `${pokemon.name}'s Challenge: Use Water Weather Ball.`);
 				} else {
 					this.add('-message', `${pokemon.name} can't contain the power.`);
 				}
@@ -6149,7 +6149,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 				if (pokemon.baseSpecies.name === 'Torkoal') {
 					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with a Steel-type move.`);
 				} else if (pokemon.baseSpecies.name === 'Castform'){
-					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Fire Weather Ball.`);
+					this.add('-message', `${pokemon.name}'s Challenge: Use Fire Weather Ball.`);
 				} else {
 					this.add('-message', `${pokemon.name} can't contain the power.`);
 				}
@@ -10281,7 +10281,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 				if (pokemon.baseSpecies.name === 'Tropius'){
 					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with a Steel-type move.`);
 				} else if (pokemon.baseSpecies.name === 'Castform'){
-					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Ice Weather Ball.`);
+					this.add('-message', `${pokemon.name}'s Challenge: Use Ice Weather Ball.`);
 				} else {
 					this.add('-message', `${pokemon.name} can't contain the power.`);
 				}
