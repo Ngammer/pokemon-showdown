@@ -10589,7 +10589,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		forme: "Mega",
 		types: ["Water", "Dark"],
 		baseStats: { hp: 90, atk: 154, def: 86, spa: 98, spd: 100, spe: 107 },
-		abilities: { 0: "Tyranical Overlord" },
+		abilities: { 0: "Tyrannical Overlord" },
 		heightm: 1.5,
 		weightkg: 58.2,
 		color: "Blue",
