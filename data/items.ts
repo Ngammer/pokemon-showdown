@@ -653,6 +653,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		spritenum: 41,
 		onSwitchInPriority: -1,
 		onSwitchIn(pokemon) {
+			this.add('-activate', pokemon, 'item: Blue Orb');
 			if (pokemon.baseSpecies.name === 'Cradily' && !pokemon.transformed) {
 				this.effectState.wTimer = 0;
 			}
@@ -6108,29 +6109,43 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		spritenum: 390,
 		onSwitchInPriority: -1,
 		onSwitchIn(pokemon) {
+			this.add('-activate', pokemon, 'item: Red Orb');
 			if (pokemon.baseSpecies.name === 'Armaldo' && !pokemon.transformed) {
 				this.effectState.wTimer = 0;
+				this.add('-message', `${pokemon.name}'s Challenge: Survive under the rain for 3 turns.`);
 			}
 			if (pokemon.baseSpecies.name === 'Regirock' && !pokemon.transformed) {
 				this.effectState.rCounter = 0;
+				this.add('-message', `${pokemon.name}'s Challenge: Activate the Regicodes effect 2 times.`);
 			}
 			if (pokemon.baseSpecies.name === 'Groudon' && !pokemon.transformed) {
 				this.effectState.cTimer = 2;
+				this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Precipice Blades.`);
 			} else if (!pokemon.transformed) {
 				this.effectState.cTimer = 3;
+				if (pokemon.baseSpecies.name === 'Torkoal') {
+					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with a Steel-type move.`);
+				} else if (pokemon.baseSpecies.name === 'Castform'){
+					this.add('-message', `${pokemon.name}'s Challenge: Defeat a Pokémon with Fire Weather Ball.`);
+				} else {
+					this.add('-message', `${pokemon.name} can't contain the power.`);
+				}
 			}
 		},
 		onAfterMoveSecondarySelf(source, target, move) {
 			if ((source.isActive && source.baseSpecies.name === 'Groudon' && !source.transformed) &&
 				(!target || target.fainted || target.hp <= 0) && move.id === 'precipiceblades') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Groudon-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Torkoal' && !source.transformed) &&
 				(!target || target.fainted || target.hp <= 0) && move.type === 'Steel') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Torkoal-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Castform' && source.species.forme === 'Sunny') &&
 				move.id === 'weatherball') {
+					this.add('-message', `${source.name} is rewarded.`);
 				source.formeChange('Castform-Sunny-Primal', this.effect, true);
 			}
 			if ((source.isActive && source.baseSpecies.name === 'Regirock' && !source.transformed) &&
@@ -6139,6 +6154,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 					move.id !== 'regicode') {
 				this.effectState.rCounter += 1; // TODO: no permitir repetidos
 				if (this.effectState.rCounter >= 2) {
+					this.add('-message', `${source.name} is rewarded.`);
 					source.formeChange('Regirock-Primal', this.effect, true);
 				}
 			}
@@ -6150,6 +6166,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			}
 			if ((pokemon.isActive && pokemon.baseSpecies.name === 'Armaldo' && !pokemon.transformed) &&
 				this.effectState.wTimer >= 3) {
+					this.add('-message', `${pokemon.name} is rewarded.`);
 				pokemon.formeChange('Armaldo-Primal', this.effect, true);
 			}
 			if (pokemon.activeTurns && !pokemon.transformed) {
@@ -6157,6 +6174,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			}
 			if (!pokemon.transformed && this.effectState.cTimer <= 0) {
 				this.damage(pokemon.baseMaxhp / 5, pokemon, pokemon, this.dex.items.get('redorb'));
+				this.add('-message', `${pokemon.name} is punished.`);
 				this.effectState.cTimer = 3;
 			}
 		},
@@ -10216,6 +10234,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		spritenum: 390,
 		onSwitchInPriority: -1,
 		onSwitchIn(pokemon) {
+			this.add('-activate', pokemon, 'item: Jade Orb');
 			if (pokemon.baseSpecies.name === 'Relicanth' && !pokemon.transformed) {
 				this.effectState.wTimer = 0;
 			}
