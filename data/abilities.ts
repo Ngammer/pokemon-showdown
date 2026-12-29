@@ -419,14 +419,26 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			if (source.bondTriggered) return;
 			if (effect?.effectType !== 'Move') return;
 			if (source.hp && !source.transformed && source.side.foePokemonLeft()) {
-				this.boost({ atk: 1, spa: 1, spe: 1 }, source, source, this.effect);
+				if (source.species.id === 'greninja' || source.species.id === 'greninjabond') {
+					source.formeChange('Greninja-Ash', this.effect, true);
+					source.formeRegression = true;
+				} else {
+					this.boost({ atk: 1, spa: 1, spe: 1 }, source, source, this.effect);
+				}
 				this.add('-activate', source, 'ability: Battle Bond');
 				source.bondTriggered = true;
 			}
 		},
 		onStart(pokemon) {
 			if (pokemon.getItem().name === 'Strange Ball') {
-				this.boost({ spe: 1, spa: 1, atk: 1 }, pokemon);
+				if (pokemon.species.id === 'greninja' || pokemon.species.id === 'greninjabond') {
+					pokemon.formeChange('Greninja-Ash', this.effect, true);
+					pokemon.formeRegression = true;
+				} else {
+					this.boost({ spe: 1, spa: 1, atk: 1 }, pokemon);
+				}
+				this.add('-activate', pokemon, 'ability: Battle Bond');
+				pokemon.bondTriggered = true;
 				pokemon.useItem();
 			}
 		},
