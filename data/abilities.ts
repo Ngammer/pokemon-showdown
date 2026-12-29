@@ -430,16 +430,18 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			}
 		},
 		onStart(pokemon) {
+			if (pokemon.bondTriggered) return;
 			if (pokemon.getItem().name === 'Strange Ball') {
 				if (pokemon.species.id === 'greninja' || pokemon.species.id === 'greninjabond') {
+					pokemon.useItem();
 					pokemon.formeChange('Greninja-Ash', this.effect, true);
 					pokemon.formeRegression = true;
 				} else {
+					pokemon.useItem();
 					this.boost({ spe: 1, spa: 1, atk: 1 }, pokemon);
 				}
 				this.add('-activate', pokemon, 'ability: Battle Bond');
 				pokemon.bondTriggered = true;
-				pokemon.useItem();
 			}
 		},
 		flags: { failroleplay: 1, noreceiver: 1, noentrain: 1, notrace: 1, failskillswap: 1, cantsuppress: 1 },
